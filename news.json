@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:07:42.537042+00:00",
+  "updatedAt": "2026-12-22T01:53:03.147269+00:00",
   "sources": [
     {
       "name": "中央社",
@@ -9,12 +9,17 @@
     {
       "name": "中央社",
       "ok": true,
-      "items": 19
+      "items": 20
     },
     {
       "name": "中央社",
       "ok": true,
-      "items": 19
+      "items": 20
+    },
+    {
+      "name": "中央社",
+      "ok": true,
+      "items": 17
     },
     {
       "name": "中央社",
@@ -24,17 +29,12 @@
     {
       "name": "中央社",
       "ok": true,
-      "items": 18
-    },
-    {
-      "name": "中央社",
-      "ok": true,
       "items": 19
     },
     {
       "name": "中央社",
       "ok": true,
-      "items": 15
+      "items": 13
     },
     {
       "name": "中央社",
@@ -64,7 +64,7 @@
     {
       "name": "Google新聞聚合",
       "ok": true,
-      "items": 93
+      "items": 92
     },
     {
       "name": "Google新聞聚合",
@@ -79,100 +79,1243 @@
   ],
   "articles": [
     {
-      "title": "核二廠再運轉計畫　核安會：依法規、國際標準審查",
-      "summary": "（中央社記者林敬殷台北21日電）廢除非核家園公投上月底通過後，台電於18日正式提送「核二廠再運轉計畫」給核安會。核安會主委陳明真今天表示，核安會會依據法規以及國際標準，還有審查核三廠的經驗，確保核二廠能符合法規及安全標準進行審查。",
-      "link": "https://www.cna.com.tw/news/aipl/202612210027.aspx",
-      "published": "2026-12-21T01:56:05+00:00",
+      "title": "輝達風波後美國會通過晶片出口管制法案　川普擬否決",
+      "summary": "（中央社華盛頓21日綜合外電報導）美國聯邦眾議院今天一致通過重大法案，目的在加強對AI技術至關重要的半導體晶片出口管制，接下來將送交總統川普簽署，但川普過去曾反對這類限制措施，可能動用否決權。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220028.aspx",
+      "published": "2026-12-22T01:25:38+00:00",
       "category": "新聞",
       "image": "",
       "source": "中央社"
     },
     {
-      "title": "美參議員致函立陶宛總統　籲保留台灣代表處深化關係",
-      "summary": "（中央社記者廖漢原華盛頓20日專電）美國聯邦參議員班克斯致函立陶宛總統瑙塞達，敦促保留駐維爾紐斯的台灣代表處，繼續加強對台關係。",
-      "link": "https://www.cna.com.tw/news/aipl/202612210026.aspx",
-      "published": "2026-12-21T01:55:03+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "行憲紀念日連假與元旦連假 台鐵加開10列自強號",
-      "summary": "（中央社記者余曉涵台北21日電）行憲紀念日連假與元旦連假，旅運需求增，台鐵今天宣布，2個連假全線再加開EMU 3000型新自強號10列次，明天凌晨0時起開放旅客訂票。",
-      "link": "https://www.cna.com.tw/news/ahel/202612210022.aspx",
-      "published": "2026-12-21T01:46:55+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "卸任後傳任李四川副手　張麗善：需待新北公布",
-      "summary": "（中央社記者姜宜菁雲林縣21日電）外傳雲林縣長張麗善卸任後將加入新北市長當選人李四川團隊；對此，張麗善今天說，需待新北市自行公布，不便代為說明，並強調自己身為雲林人，卸任後對家鄉的關心不打折，只會擴大服務。",
-      "link": "https://www.cna.com.tw/news/aipl/202612210021.aspx",
-      "published": "2026-12-21T01:34:52+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "國泰世華銀：網路服務疑遭駭客攻擊　無財損與個資外洩",
-      "summary": "（中央社記者蘇思云台北21日電）國泰金今天上午代國泰世華銀行發布重訊，偵測到網路銀行與智能助理阿發服務遭駭客攻擊，已成功阻擋並暫停網路銀行網頁版與智能助理阿發個人化服務，已委請外部第三方資訊安全技術公司與專家進行資訊安全事故調查，此案無客戶財損與個資外洩，公司持續升級資安防護機制。",
-      "link": "https://www.cna.com.tw/news/afe/202612210020.aspx",
-      "published": "2026-12-21T01:33:50+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "國泰金調查：近6成民眾估年終1至3個月　54%預期明年加薪",
-      "summary": "（中央社記者蘇思云台北21日電）國泰金12月國民經濟信心調查出爐，隨著AI投資疑慮再起，民眾股市風險偏好指數下降。至於對薪資調整幅度與年終獎金的預期，54%民眾預期2027年經常性薪資所得會調升；57%民眾預期年終獎金將介於經常性薪資1至3個月的水準，27%民眾預期年終獎金在1個月以下。",
-      "link": "https://www.cna.com.tw/news/afe/202612210019.aspx",
-      "published": "2026-12-21T01:31:48+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "逾期滯台3年8個月　印尼男遇警攔查棄車逃農田仍遭逮",
-      "summary": "（中央社記者吳睿騏桃園21日電）桃園市警局交通警察大隊今天表示，員警巡邏發現遭註銷車牌車輛，攔查時印尼籍駕駛棄機車逃入農田仍遭警方逮獲，查證發現男子持觀光簽證入境未依規定離境，已逾期停留3年8個月。",
-      "link": "https://www.cna.com.tw/news/asoc/202612210016.aspx",
-      "published": "2026-12-21T01:25:42+00:00",
+      "title": "拉美多人遭美國撤銷簽證　涉為中共行事破壞華府利益",
+      "summary": "（中央社記者廖漢原華盛頓21日專電）美國國務院今天宣布，撤銷多名在貝里斯、牙買加等國代表中共行事人士的美國簽證，以反制北京在西半球地區進行脅迫與腐敗活動。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220027.aspx",
+      "published": "2026-12-22T01:18:36+00:00",
       "category": "旅遊",
       "image": "",
       "source": "中央社"
     },
     {
-      "title": "台股早盤漲逾500點收復39000點關卡　台積電漲35元",
-      "summary": "（中央社記者曾仁凱台北21日電）美股反彈，上週五連續第3天收紅，激勵台股開高，早盤最多上漲逾500點，一度收復39000點大關，至9時5分，加權指數上漲363.67點，至38801.05點；代表中小型股票的上櫃指數也開高。",
-      "link": "https://www.cna.com.tw/news/afe/202612210015.aspx",
-      "published": "2026-12-21T01:16:40+00:00",
+      "title": "格陵蘭總理一度憂遭美軍逮捕　曾擬應變計畫防政局停擺",
+      "summary": "（中央社哥本哈根21日綜合外電報導）美國先前揚言接管北極島嶼格陵蘭之際，格陵蘭總理今天在丹麥媒體刊出的專訪中表示，領導階層當時曾擬定應變計畫，以防他遭到美方逮捕。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220023.aspx",
+      "published": "2026-12-22T01:10:27+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "馬斯克與SpaceX贈股　920萬美國兒童喜收耶誕大禮",
+      "summary": "（中央社棕櫚灘21日綜合外電報導）美國總統川普表示，億萬富豪馬斯克（Elon Musk）旗下太空探索科技公司（SpaceX）股票已於今天撥入為美國兒童設立且已啟用的「川普帳戶」（Trump Accounts）。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220020.aspx",
+      "published": "2026-12-22T01:02:21+00:00",
       "category": "財經",
       "image": "",
       "source": "中央社"
     },
     {
-      "title": "新台幣開盤升2.5分　為33.08元",
-      "summary": "（中央社台北21日電）台北外匯市場新台幣兌美元匯率今天以33.08元開盤，升2.5分。",
-      "link": "https://www.cna.com.tw/news/afe/202612210014.aspx",
-      "published": "2026-12-21T01:08:37+00:00",
+      "title": "SpaceX星艦發射成功挑戰完整回收　助推器已順利返回",
+      "summary": "（中央社德州21日綜合外電報導）美國太空探索科技公司（SpaceX）星艦今天在德州發射成功，星艦這次試飛將首度挑戰完整回收上下兩節火箭，下節助推器目前已順利返回發射塔，上節太空船預計一天內回歸。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220019.aspx",
+      "published": "2026-12-22T00:42:18+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "巴西夏至：聖嬰加劇極端氣候　暖化威脅貧民性命",
+      "summary": "（中央社記者唐雅陵聖保羅21日專電）南半球的巴西今天迎來夏至，正式進入夏季。受到強烈聖嬰現象影響，恐面臨異常高溫、乾旱與暴雨交錯的極端天氣。最新研究指出，人為氣候變遷在2000年至2018年間造成約7萬5800名巴西低收入民眾死於高溫，凸顯暖化對弱勢人口的衝擊。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220018.aspx",
+      "published": "2026-12-22T00:37:16+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "中國蔚來 Nio 全新電動旅行車 ET5T 亮相！最高646匹馬力、續航805公里，27.88萬人民幣起 - JUKSY 街星",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4UVJSTV9ESXcweEs5VjRYV2ZzbGJXaWxNVmg2LVZFSkJnemN4QkNLUmYzV1VBeFBsc1M3Umo5WkV2UTFNSG9UNHlsSUw?oc=5\" target=\"_blank\">中國蔚來 Nio 全新電動旅行車 ET5T 亮相！最高646匹馬力、續航805公里，27.88萬人民幣起</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JUKSY 街星</font>",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4UVJSTV9ESXcweEs5VjRYV2ZzbGJXaWxNVmg2LVZFSkJnemN4QkNLUmYzV1VBeFBsc1M3Umo5WkV2UTFNSG9UNHlsSUw?oc=5",
+      "published": "2026-12-22T00:32:47+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "JUKSY 街星"
+    },
+    {
+      "title": "澳洲網攻恐有第二波　內政部長示警AI語音詐騙",
+      "summary": "（中央社雪梨22日綜合外電報導）澳洲內政部長柏克（Tony Burke）警告，澳洲近幾週接連遭遇網路攻擊，接下來可能還有第二波攻勢，犯罪集團將利用人工智慧（AI）語音行騙，呼籲民眾提高警覺。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220017.aspx",
+      "published": "2026-12-22T00:26:14+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "首屆綠色證券認證結果揭曉　44家上市櫃公司獲證",
+      "summary": "（中央社記者曾仁凱台北22日電）台灣證券交易所公布，首屆綠色證券認證審議結果，包含25家上市公司、19家上櫃公司，合計44家上市櫃公司獲得認證，其中26家獲頒一級綠色證券標章，18家獲頒二級綠色證券標章。",
+      "link": "https://www.cna.com.tw/news/afe/202612220016.aspx",
+      "published": "2026-12-22T00:14:12+00:00",
       "category": "財經",
       "image": "",
       "source": "中央社"
     },
     {
-      "title": "台股開盤漲442.33點",
-      "summary": "（中央社台北21日電）台北股市今天開盤漲442.33點，加權股價指數為38879.71點，成交金額新台幣137.47億元。1151221",
-      "link": "https://www.cna.com.tw/news/afe/202612210012.aspx",
-      "published": "2026-12-21T01:04:33+00:00",
+      "title": "今晨新竹關西8.6度　吳德榮：24日前回溫耶誕節再轉冷",
+      "summary": "（中央社記者張雄風台北22日電）根據氣象署資料，今天清晨以新竹關西8.6度最冷。氣象專家吳德榮表示，24日前逐漸回溫，下波冷空氣25日耶誕節南下，有機會刷新今年入冬以來低溫紀錄。",
+      "link": "https://www.cna.com.tw/news/ahel/202612220015.aspx",
+      "published": "2026-12-22T00:09:09+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "俯瞰神州‧黑龍江｜哈爾濱巨型雪人雕塑吸客 19.5米紅帽雪人成打卡熱點 - TVB",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwNBVV95cUxQSjM0S1phcUprZldEd1Z3ZWVNdVBBLV96dEpxMF9WLXVmQ1YtemF0a0otcFE4dnNvUlV1X2FTTXVaMU1qakNyd0NJTW9BY2k0akZsdVdfWWJpRWM1N01UemprUHVSZ0s1VnV6ZzIyd1dmRDM3MVUwVWdha3lPLWpkQU16Ym4tQWloc0xRc0FNSmF1OWdTUHpaRGRzYWNoY2p6MS1EWE51UlNiUnpNeUlXblR0eEJFT2ZVWUVSRnNDaC11cmZfbjVLMV9iMVRXUUtTT1JZOUxUc0htc1pmZG5FZzdJNjFmNVNHYktLQ00zbVVsakF3dHJEdV8taWZkTi1OdF9YRkpYWVRDOWxQbXlVUHpHVTI5SXNlNU5iNUpMcGdzNWFCb2x0OGUzWkh0M0tySG9PaE5TbDlIdGtqN0FTUUMtclJVakVWcTNYYXJ1TTZWS045emlJSTBIbG93V2ZUZ1VreGU5MzB1al91TEVVaTN0ZXBGZHVxMHZXZGpBYnRzMlhfX1cxeGdrd2tFN3FvWEhKYWdKX0YweVU?oc=5\" target=\"_blank\">俯瞰神州‧黑龍江｜哈爾濱巨型雪人雕塑吸客 19.5米紅帽雪人成打卡熱點</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TVB</font>",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQSjM0S1phcUprZldEd1Z3ZWVNdVBBLV96dEpxMF9WLXVmQ1YtemF0a0otcFE4dnNvUlV1X2FTTXVaMU1qakNyd0NJTW9BY2k0akZsdVdfWWJpRWM1N01UemprUHVSZ0s1VnV6ZzIyd1dmRDM3MVUwVWdha3lPLWpkQU16Ym4tQWloc0xRc0FNSmF1OWdTUHpaRGRzYWNoY2p6MS1EWE51UlNiUnpNeUlXblR0eEJFT2ZVWUVSRnNDaC11cmZfbjVLMV9iMVRXUUtTT1JZOUxUc0htc1pmZG5FZzdJNjFmNVNHYktLQ00zbVVsakF3dHJEdV8taWZkTi1OdF9YRkpYWVRDOWxQbXlVUHpHVTI5SXNlNU5iNUpMcGdzNWFCb2x0OGUzWkh0M0tySG9PaE5TbDlIdGtqN0FTUUMtclJVakVWcTNYYXJ1TTZWS045emlJSTBIbG93V2ZUZ1VreGU5MzB1al91TEVVaTN0ZXBGZHVxMHZXZGpBYnRzMlhfX1cxeGdrd2tFN3FvWEhKYWdKX0YweVU?oc=5",
+      "published": "2026-12-22T00:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "TVB"
+    },
+    {
+      "title": "高物價加觀念轉變　越南生育率跌至1.9創65年新低",
+      "summary": "（中央社記者曾婷瑄河內22日專電）越南人口紅利優勢正面臨嚴峻考驗。越南衛生部公布，受生活成本高漲與女性觀念轉變影響，今年該國總生育率降至1.9，創1961年有紀錄以來新低。專家指出，生育率下降恐帶來未來勞動力短缺、人口老化及社會安全問題的隱憂。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220014.aspx",
+      "published": "2026-12-21T23:58:07+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "費半跌0.67%　投顧：台股聚焦量能與美通膨數據",
+      "summary": "（中央社記者何秀玲台北22日電）美股21日主要指數多數收高，但費城半導體指數下跌0.67%；台指期夜盤跌12點，收39880點，台積電ADR上漲0.84%。投顧表示，台股站回月線後，反彈能否延續，須觀察成交量與買盤續航力，市場接續關注本週公布美國通膨數據（PCE）。",
+      "link": "https://www.cna.com.tw/news/afe/202612220013.aspx",
+      "published": "2026-12-21T23:58:05+00:00",
       "category": "財經",
       "image": "",
       "source": "中央社"
     },
     {
-      "title": "SpaceX星艦拚雙節完整回收　推進劑外洩試飛延至21日",
-      "summary": "（中央社華盛頓20日綜合外電報導）美國太空探索科技公司（SpaceX）原定今天進行星艦第16次試飛，挑戰完整回收火箭上下兩節，但發射前數分鐘因地面推進劑系統嚴重外洩宣告中止，將延至明天下午再度嘗試。",
-      "link": "https://www.cna.com.tw/news/aopl/202612210011.aspx",
-      "published": "2026-12-21T00:48:31+00:00",
+      "title": "美國通過出口管制法案  歐盟表示遺憾並促對話",
+      "summary": "（中央社記者吳柏緯布魯塞爾21日專電）美國國會今天表決通過「硬體技術管制多邊協調法案」（MATCH Act），歐盟對此表示遺憾，並強調反對法案中任何可能損害歐盟及成員國利益的措施，呼籲美國應基於尊重進行對話。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220012.aspx",
+      "published": "2026-12-21T23:42:03+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "AI交易情緒回升　美國股市多收漲",
+      "summary": "（中央社紐約21日綜合外電報導）人工智慧（AI）市場情緒近來經歷波動後有所回升，投資人對於美國國會限制晶片出口的舉措也不以為意，在部分AI類股領漲下，華爾街股市主要指數今天收盤大多揚升。",
+      "link": "https://www.cna.com.tw/news/afe/202612220011.aspx",
+      "published": "2026-12-21T22:24:57+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "美眾院通過晶片出口管制法案　將交由川普簽署",
+      "summary": "（中央社華盛頓21日綜合外電報導）美國眾議院今天表決通過晶片出口管制法案。隨著輝達（Nvidia）與輝達執行長黃仁勳面臨的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取得美國敏感技術。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220010.aspx",
+      "published": "2026-12-21T21:56:54+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "市場關注中東航運持續遇襲　國際油價小升",
+      "summary": "（中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。",
+      "link": "https://www.cna.com.tw/news/afe/202612220009.aspx",
+      "published": "2026-12-21T21:44:52+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
+      "summary": "（中央社聯合國總部21日綜合外電報導）聯合國安全理事會今天投票決定，蓋亞那籍聯合國高階官員波拉德（Catherine Pollard）出任代理秘書長，任期兩個月。接下來將待聯合國大會批准。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220008.aspx",
+      "published": "2026-12-21T21:34:50+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "Anthropic修訂Claude章程　以防範AI代理遭濫用",
+      "summary": "（中央社舊金山21日綜合外電報導）美國人工智慧（AI）巨擘Anthropic今天為生成式AI助理服務Claude推出新防護措施，目標是在自主性日益提高的AI系統承擔更複雜任務之際，防止未經授權行動和有害行為。",
+      "link": "https://www.cna.com.tw/news/ait/202612220007.aspx",
+      "published": "2026-12-21T20:49:47+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先",
+      "summary": "（中央社聖克拉拉21日綜合外電報導）輝達（Nvidia）執行長黃仁勳今天在寫給員工的年終信闡述公司的優先事項，並敦促員工在公司加強法遵措施之際，繼續維持在人工智慧（AI）領域領先的地位。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220006.aspx",
+      "published": "2026-12-21T20:43:45+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
+      "summary": "（中央社耶路撒冷21日綜合外電報導）以色列新任總理艾森科特（Gadi Eisenkot）即將赴美與美國總統川普（Donald Trump）進行首次會晤，他今天針對此事指出，伊朗將是兩人明天的主要商討議題。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220005.aspx",
+      "published": "2026-12-21T19:19:41+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "早稻田大學生涉買大麻菸油　台灣留學生獲不起訴",
+      "summary": "（中央社東京22日綜合外電報導）日本早稻田大學3名大學生因為疑似共謀購買30瓶大麻菸油，而在本月初傳出被東京警方逮捕，被捕的其中一人為台灣留學生。東京檢方21日決定不起訴這名台灣學生。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220004.aspx",
+      "published": "2026-12-21T18:43:39+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
+      "summary": "（中央社布魯塞爾21日綜合外電報導）歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。",
+      "link": "https://www.cna.com.tw/news/aopl/202612220003.aspx",
+      "published": "2026-12-21T17:49:36+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "歐元區12月消費者信心改善　歐洲股市收高",
+      "summary": "（中央社倫敦21日綜合外電報導）投資人正消化稍早公布的歐元區消費者信心指數，該數據顯示12月消費者信心較前一個月有所改善，歐洲股市主要指數今天收盤揚升。",
+      "link": "https://www.cna.com.tw/news/afe/202612220002.aspx",
+      "published": "2026-12-21T17:24:33+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "Anthropic納入那指100首日　早盤股價大跌11%",
+      "summary": "（中央社紐約21日綜合外電報導）美國股市主要指數今天早盤小幅走高，延續上週五的大漲行情。人工智慧（AI）類股方面，Anthropic納入那斯達克100指數後，首個交易日早盤股價大跌11%。",
+      "link": "https://www.cna.com.tw/news/afe/202612210311.aspx",
+      "published": "2026-12-21T15:53:26+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "廣達伺服器事業交棒　研發出身趙茂贊明年1/5接任",
+      "summary": "（中央社記者吳家豪台北21日電）代工大廠廣達執行副總經理暨雲達科技總經理楊麒令主掌伺服器事業，今天下午向內部員工發出信件，宣布將於2027年1月4日退休。廣達管理層晚間發出內部信，拍板楊麒令卸下職務後，將由研發背景的廣達副總經理趙茂贊於明年1月5日接棒。",
+      "link": "https://www.cna.com.tw/news/afe/202612210310.aspx",
+      "published": "2026-12-21T15:31:23+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "路透：輝達面臨2份股東提案　要求降低罷免董事門檻揭露遊說金額",
+      "summary": "（中央社紐約21日綜合外電報導）根據路透社記者所見，美國人工智慧（AI）晶片大廠輝達（Nvidia）面臨2名積極主義派股東各提出1份股東提案，要求強化董事會問責及公司遊說透明度，令輝達董事面臨更大壓力。",
+      "link": "https://www.cna.com.tw/news/aopl/202612210309.aspx",
+      "published": "2026-12-21T15:21:21+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "德國央行：中國全球競爭成阻力　拖累德出口成長",
+      "summary": "（中央社法蘭克福21日綜合外電報導）德國央行聯邦銀行（Bundesbank）今天表示，中國在全球市場的競爭阻礙德國經濟成長，顯示德國傳統出口導向產業面臨的困境。",
+      "link": "https://www.cna.com.tw/news/aopl/202612210308.aspx",
+      "published": "2026-12-21T14:58:18+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "新竹尖石竹60線車輛墜谷　警消救出駕駛送醫",
+      "summary": "（中央社記者郭宣彣新竹縣21日電）新竹縣政府警察局橫山分局表示，1輛車輛今天行經竹60線約23.6公里處，不明原因翻落約100公尺深山谷，警消獲報救出受困男駕駛送醫，事故原因待調查釐清。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210307.aspx",
+      "published": "2026-12-21T14:52:16+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "新加坡擴大Megaspeed調查　再納3家公司",
+      "summary": "（中央社新加坡21日綜合外電報導）新加坡今天表示，將擴大對雲端運算公司Megaspeed的調查範圍，納入另外3家公司，進一步追查涉嫌透過新加坡非法轉運先進半導體所涉及的不實申報問題。",
+      "link": "https://www.cna.com.tw/news/aopl/202612210305.aspx",
+      "published": "2026-12-21T14:42:10+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "公共鋼琴彈奏須授權？智慧局將邀台鐵、集管團體討論",
+      "summary": "（中央社記者曾筠庭台北21日電）台南車站公共鋼琴設置公共鋼琴供旅客自由彈奏，但近日音樂著作權集管團體提醒，涉及公開演出須取得授權。經濟部智慧財產局今天表示，公共場所演奏他人音樂原則上涉及公開演出，但符合著作權法第55條規定仍有主張合理使用的空間，後續將邀集集管團體及台鐵討論，兼顧音樂利用與創作者權益。",
+      "link": "https://www.cna.com.tw/news/afe/202612210302.aspx",
+      "published": "2026-12-21T14:22:03+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "英男邀網友迷姦妻子面臨重刑　檢方批假面好男人",
+      "summary": "（中央社倫敦21日綜合外電報導）英國一名男子邀請在網路上找到的陌生人，性侵失去意識的妻子，將面臨長期徒刑。檢察官今天表示，這名男子表面是「完美」的顧家好男人，私底下卻過著不堪的雙面生活。",
+      "link": "https://www.cna.com.tw/news/aopl/202612210301.aspx",
+      "published": "2026-12-21T14:12:01+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "今彩539第115307期　頭獎2注中獎",
+      "summary": "（中央社台北21日電）今彩539第115307期開獎，中獎號碼23、20、26、24、19；派彩結果，頭獎2注中獎，每注獎金新台幣800萬元。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210300.aspx",
+      "published": "2026-12-21T14:06:58+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "韓國瑜接見歐洲議會訪團　盼深化國會交流、科技合作",
+      "summary": "（中央社記者黎婧台北21日電）立法院長韓國瑜今天接見「歐洲民主黨」（EDP）歐洲議會議員團，感謝歐洲議會長期在國際場域為台灣發聲。他表示，台歐經貿關係日益密切，台灣高科技產業也積極在德國、法國及捷克等國布局，期盼雙方持續深化國會交流與各領域合作。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210299.aspx",
+      "published": "2026-12-21T14:06:56+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "威力彩第115102期　頭獎槓龜",
+      "summary": "（中央社台北21日電）威力彩第115102期今晚開獎，第一區中獎號碼為18、09、31、13、20、32，第二區中獎號碼06。派彩結果，頭獎槓龜。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210298.aspx",
+      "published": "2026-12-21T14:05:54+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "廣達伺服器大將楊麒令明年1/4退休　繼任人選待拍板",
+      "summary": "（中央社記者吳家豪台北21日電）代工大廠廣達執行副總經理暨雲達科技總經理楊麒令今天下午向伺服器部門BU9及雲達員工發出內部信，宣布將於2027年1月4日退休，為將近28年的廣達職涯劃下句點。",
+      "link": "https://www.cna.com.tw/news/afe/202612210297.aspx",
+      "published": "2026-12-21T14:00:52+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "冰島農場附近發現北極熊　當局以安全為由下令射殺",
+      "summary": "（中央社雷克雅維克21日綜合外電報導）冰島媒體報導，當局出動直升機、無人機及熱成像攝影機搜捕2頭北極熊後，下令將牠們射殺。這2頭北極熊可能是一對母子。",
+      "link": "https://www.cna.com.tw/news/aopl/202612210296.aspx",
+      "published": "2026-12-21T13:55:50+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "殺警案檢方提第三審上訴　府：維護司法獨立回應社會期待",
+      "summary": "（中央社記者陳俊華台北21日電）明德外役監逃犯林信吾殺警案，台灣高等檢察署台南檢察分署已提第三審上訴。總統府發言人郭雅慧今天說，司法在維護獨立的同時，也應回應社會對公平正義的期待，讓犯罪者受到應有的制裁，讓社會公平正義得以彰顯。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210295.aspx",
+      "published": "2026-12-21T13:54:48+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "34名死囚4人獲提非常上訴　法務部：符合要件將依法執行",
+      "summary": "（中央社記者李念庭台北21日電）法務部今天表示，目前34名死刑定讞受刑人中，有4人已由檢察總長提起非常上訴，其餘30人由最高檢審核中。法務部於確認個案符合法定執行要件後將依法執行，以兼顧人權保障、被害人家屬權益及社會正義。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210294.aspx",
+      "published": "2026-12-21T13:53:45+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "IKEA稱合作夥伴遭駭客網攻　顧客資料外洩",
+      "summary": "（中央社斯德哥爾摩21日綜合外電報導）全球最大家具品牌宜家家居（IKEA）今天表示，一名第三方合作夥伴遭駭客網攻，導致留言評論IKEA產品的顧客資料外洩。",
+      "link": "https://www.cna.com.tw/news/aopl/202612210293.aspx",
+      "published": "2026-12-21T13:52:43+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "歐盟汽車排放標準與「歐洲製造」規則未達共識　2027年再議",
+      "summary": "（中央社布魯塞爾21日綜合外電報導）一名官員表示，歐盟各國今天未能就檢討歐洲汽車製造商的氣候目標，以及訂定車商取得公共補助所須符合條件的相關規則達成協議，相關磋商將延至明年繼續進行。",
+      "link": "https://www.cna.com.tw/news/aopl/202612210291.aspx",
+      "published": "2026-12-21T13:49:39+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "Anthropic納入那指100成分股　首日交易股價面臨考驗",
+      "summary": "（中央社紐約21日綜合外電報導）美國人工智慧（AI）公司Anthropic於21日盤前列入那斯達克100指數，開盤後生效，儘管市場預期有助吸引數十億美元被動型基金買盤需求，但它盤前下跌近2%，首日交易可能開低。",
+      "link": "https://www.cna.com.tw/news/afe/202612210290.aspx",
+      "published": "2026-12-21T13:15:32+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "威力彩第115102期開獎",
+      "summary": "（中央社台北21日電）威力彩第115102期今晚開獎，第一區中獎號碼為18、09、31、13、20、32，第二區中獎號碼06。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210287.aspx",
+      "published": "2026-12-21T12:52:26+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "蕭副總統慈濟大學演講　期勉學生充滿自信看待未來",
+      "summary": "（中央社記者陳俊華台北21日電）副總統蕭美琴今天赴慈濟大學演講時，除就其從政歷程、青年政策、戰貓哲學與學生交流外，也盼透過分享，鼓勵學生懷抱本土的心，擁有廣闊國際視野，充滿自信地看待未來。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210283.aspx",
+      "published": "2026-12-21T12:45:17+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "今彩539第115307期開獎",
+      "summary": "（中央社台北21日電）今彩539第115307期開獎，中獎號碼23、20、26、24、19。3星彩中獎號碼310，4星彩中獎號碼5576。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210282.aspx",
+      "published": "2026-12-21T12:44:15+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "日本央行2027年升息面臨政治考驗　夏季後可能按兵不動",
+      "summary": "（中央社東京21日綜合外電報導）日本銀行（央行）總裁植田和男矢言持續升息，但隨著經濟走弱、央行審議委員即將改組，明年夏季過後日銀若要進一步升息，恐面臨更大困難，政治阻力也可能升高。",
+      "link": "https://www.cna.com.tw/news/aopl/202612210280.aspx",
+      "published": "2026-12-21T12:41:11+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "薪情好　電子零組件、金融保險業平均累計總薪資破百萬",
+      "summary": "（中央社記者潘姿羽台北21日電）根據主計總處最新薪資統計，今年前10月工業及服務業本國籍全時受僱員工累計總薪資每人平均為新台幣71萬1040元，年增4.79%。觀察主要行業別，受惠AI紅利的電子零組件、電腦電子光學製品製造業，以及金融保險業，累計總薪資已經突破百萬元。",
+      "link": "https://www.cna.com.tw/news/afe/202612210279.aspx",
+      "published": "2026-12-21T12:37:08+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "*ST西旅(000610.SZ)：公司重整計劃獲得法院裁定批准 - TradingView",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1ha2lEM3VMNlJpZXk2QW1lb1FHUDl1Ym9ZNFZCSE9EUUNTRFBSV0NZTXRRMDBFQ0tsVEZQblVtWWkzQnV0OE9kMlU0TndveHA5cVdBS0d3MHBLaWRrX3l3MHdNemxlSWxXd1E?oc=5\" target=\"_blank\">*ST西旅(000610.SZ)：公司重整計劃獲得法院裁定批准</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ha2lEM3VMNlJpZXk2QW1lb1FHUDl1Ym9ZNFZCSE9EUUNTRFBSV0NZTXRRMDBFQ0tsVEZQblVtWWkzQnV0OE9kMlU0TndveHA5cVdBS0d3MHBLaWRrX3l3MHdNemxlSWxXd1E?oc=5",
+      "published": "2026-12-21T12:31:06+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "TradingView"
+    },
+    {
+      "title": "國美館廖繼春回顧展　摘公辦藝術好展覽票選冠軍",
+      "summary": "（中央社記者王寶兒台北21日電）「藝術家」雜誌今天揭曉年度票選結果，國美館「廖繼春的藝術世界」展獲得公辦藝術好展覽票選第一名，「光州雙年展台灣館歷經更名風波如期開幕」則是最重大視覺藝術新聞。",
+      "link": "https://www.cna.com.tw/news/acul/202612210277.aspx",
+      "published": "2026-12-21T12:19:04+00:00",
+      "category": "藝術",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "家事移工月薪2萬元　回顧歷年2次調薪背景",
+      "summary": "（中央社記者吳欣紜台北21日電）外籍家庭看護工薪資近日引起關注，回顧台灣引進家事移工，薪資歷經兩次調整，從最初新台幣1萬5840元調高至2萬元，均涉及來源國政府要求及與最低工資差距過大等因素。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210276.aspx",
+      "published": "2026-12-21T12:17:02+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "殺警案檢方提第三審上訴　卓榮泰：尊重司法獨立、完全支持法務部",
+      "summary": "（中央社記者賴于榛台北21日電）明德外役監逃犯林信吾殺警案，台灣高等檢察署台南檢察分署已提第三審上訴。行政院長卓榮泰今天晚間指出，完全尊重司法獨立，但更相信司法正義，完全支持法務部做法。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210275.aspx",
+      "published": "2026-12-21T12:13:00+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "柬埔寨跨境博弈集團洗錢近180億　刑事局逮在台15嫌",
+      "summary": "（中央社記者黃麗芸台北21日電）蔡姓男子等人涉嫌勾結柬埔寨「優塔娛樂城」線上博弈集團，在台設立機房，4年洗錢近新台幣180億元。刑事局長期蒐證，懷疑「優塔娛樂城」與太子集團有關，已拘提蔡男等15嫌，其中5人遭檢方起訴。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210274.aspx",
+      "published": "2026-12-21T12:10:57+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "男欠719萬稅費不繳涉脫產　行政執行署聲請管收獲准",
+      "summary": "（中央社記者王鴻國新北21日電）某工程公司周姓負責人滯納稅捐、全民健康保險費、勞工保險費及罰鍰共新台幣719萬餘元拒不繳，且涉隱匿及處分公司財產，法務部行政執行署新北分署向法院聲請管收獲准。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210271.aspx",
+      "published": "2026-12-21T11:53:51+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "基隆正副議長選舉  民進黨確定自推人選",
+      "summary": "（中央社記者王朝鈺基隆21日電）民進黨基隆市議會黨團今天召開黨團會議後，確定將推出黨籍基隆市議會議長與副議長人選，黨團總召集人張之豪表示，可能再1、2天就會確定人選。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210269.aspx",
+      "published": "2026-12-21T11:29:46+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "「新疆MERS」3人沒碰駱駝也確診！疾管署升旅遊注意 - TEEPR 亮新聞",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AJBVV95cUxQblZRd21vaFR2UGx2cnJZRkZwTWt6SEF0Skd6M1ZnUmZxRUJRTWFwSG5DRUlXWnFzbjRaeTFoakFXakRkTlEyQ2ZONEJ5T0pOd3U0TTNzbFUtTDFmX2JKZWRVN2pyVUdfNXRqOC1Ia3N4dmRjMGpKMzR5UmNIdUpQM1BvSUZESlN0NVBiZ2t1VG1SREFVTG5GN2prR1dFNFN6ZnBNaHA2OHZVN05zVmRlbWkxOENQTnAtX0UweWtFblZJTV9PM2tlY1owMnBBNV9VdzJtTWtxTjRTcF9RYktDWEwxbE0xS2xaSjdZR0JySlVoMGNsZXlVYUxiOTlxNERvNFAzTE1pWjVneHR3VWVQYUl4OVZ1S284RzBjSzBlcjRwM1h1UGpwdnBDMkIzQlY2bUxoaFlxc3F1OU44MU1QOXExb0FRcUtJclBiZVR3OWM?oc=5\" target=\"_blank\">「新疆MERS」3人沒碰駱駝也確診！疾管署升旅遊注意</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEEPR 亮新聞</font>",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQblZRd21vaFR2UGx2cnJZRkZwTWt6SEF0Skd6M1ZnUmZxRUJRTWFwSG5DRUlXWnFzbjRaeTFoakFXakRkTlEyQ2ZONEJ5T0pOd3U0TTNzbFUtTDFmX2JKZWRVN2pyVUdfNXRqOC1Ia3N4dmRjMGpKMzR5UmNIdUpQM1BvSUZESlN0NVBiZ2t1VG1SREFVTG5GN2prR1dFNFN6ZnBNaHA2OHZVN05zVmRlbWkxOENQTnAtX0UweWtFblZJTV9PM2tlY1owMnBBNV9VdzJtTWtxTjRTcF9RYktDWEwxbE0xS2xaSjdZR0JySlVoMGNsZXlVYUxiOTlxNERvNFAzTE1pWjVneHR3VWVQYUl4OVZ1S284RzBjSzBlcjRwM1h1UGpwdnBDMkIzQlY2bUxoaFlxc3F1OU44MU1QOXExb0FRcUtJclBiZVR3OWM?oc=5",
+      "published": "2026-12-21T11:29:37+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "TEEPR 亮新聞"
+    },
+    {
+      "title": "國3北向景美隧道前火燒車　駕駛和乘客及時逃出",
+      "summary": "（中央社記者黃麗芸台北21日電）國道3號北向24.6公里、景美隧道前今天發生火燒車事故，由林姓男子駕駛的小貨車不明原因冒煙起火，國道公路警察局獲報立即派員到場處理，所幸車上兩人即時逃出，肇因仍待查。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210267.aspx",
+      "published": "2026-12-21T11:27:42+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "內政部：宣誓應公開　當選人遭羈押禁見無法就職",
+      "summary": "（中央社記者游凱翔台北21日電）多名民選地方公職當選人遭羈押禁見，能否如期宣誓就職引關注。內政部今天表示，依法宣誓應公開為之，法院尚未解除當選人禁見前，無法於看守所內宣誓就職；其中地方民意代表由所屬議會最遲於該屆議會第2次定期會畢會前另定日期宣誓，屆期未宣誓視同缺額。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210262.aspx",
+      "published": "2026-12-21T11:05:31+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "乳房檢查遭控揉胸　健檢中心啟動調查前暫停醫師看診",
+      "summary": "（中央社記者陳婕翎台北21日電）近期在社群多人指稱赴健檢接受乳房檢查被揉胸，聯安預防醫學機構今天表示，將由第三方協助檢視查證當天檢查過程，啟動調查前，暫停該名醫師的看診服務，保留全部看診資料。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210260.aspx",
+      "published": "2026-12-21T11:01:27+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "新北：116年推13項新措施　打造幸福宜居城",
+      "summary": "（中央社記者王鴻國新北21日電）新北市政府今天表示，將於116年1月1日起陸續實施13項新措施，持續從市民生活需求出發，精進各項公共服務與便民措施，打造幸福宜居城。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210258.aspx",
+      "published": "2026-12-21T10:53:22+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "卓榮泰：廉能治理導入AI科技　強化韌性、提升信任",
+      "summary": "（中央社記者楊堯茹台北21日電）行政院長卓榮泰今天主持中央廉政委員會議時表示，政府機關內部紀律為國安防線之一，而韌性攸關人民信任，政府正積極將AI科技導入廉能治理，強化政府防衛能力。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210255.aspx",
+      "published": "2026-12-21T10:46:16+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "藍敏煌、蔡旺璉退黨　國民黨：違黨團決議就開除黨籍",
+      "summary": "（中央社記者王朝鈺基隆21日電）基隆市議員藍敏煌與蔡旺璉今天宣布退出中國國民黨，國民黨副秘書長李哲華出席國民黨基隆市議會黨團會議後表示，深感遺憾，如果違反黨團決議將開除黨籍。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210254.aspx",
+      "published": "2026-12-21T10:44:14+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "爆米花楊棕皓開轟敲4安6打點　合庫預賽第1直晉冠軍戰",
+      "summary": "（中央社記者謝靜雯新北21日電）爆米花棒球聯盟賽事中，合作金庫今天打線發揮，楊棕皓開轟，單場4安貢獻6打點，率隊以15比5、8局擊敗台南市隊，合庫以17勝3敗鎖定預賽戰績第一名、直晉冠軍戰。",
+      "link": "https://www.cna.com.tw/news/aspt/202612210246.aspx",
+      "published": "2026-12-21T10:16:56+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "僑委會：物價上漲及議程延長　盼勿刪凍會議預算",
+      "summary": "（中央社記者游凱翔台北21日電）立委關切僑委會116年度辦理僑務委員會議等相關預算較今年增加。僑委會代理委員長李姸慧今天說明，主要考量近年物價上漲，住宿、場地及設備租賃等成本增加，加上會議議程由3天延長至3天半，因此盼勿刪凍預算，避免如過往動用預備金並自調科目支應。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210243.aspx",
+      "published": "2026-12-21T10:10:50+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "明天起回溫至24日　耶誕節迎強烈大陸冷氣團中部以北低溫探11度",
+      "summary": "（中央社記者張雄風台北21日電）氣象署今天表示，明天至24日天氣逐漸穩定、氣溫緩升；耶誕節強烈大陸冷氣團南下，26日晚間至27日清晨最冷，中部以北、宜蘭普遍低溫約攝氏11至12度，局部地區可能再低1、2度。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210242.aspx",
+      "published": "2026-12-21T10:09:48+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "竹市議會議長、副議長選舉　民眾黨：藍白合作有共識",
+      "summary": "（中央社記者郭宣彣新竹市21日電）新竹市議會25日選舉議長、副議長，台灣民眾黨主席黃國昌今天表示，新竹市是藍白合示範區；民眾黨籍新竹市議員李國璋說，藍白持續合作已有共識，剩部分細節待協調。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210240.aspx",
+      "published": "2026-12-21T10:08:44+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "歐洲議會議員戈齊：台灣是重要民主夥伴　盼強化科技合作【專訪】",
+      "summary": "（中央社記者楊堯茹台北21日電）歐洲議會議員戈齊今天接受中央社專訪表示，民主夥伴團結至關重要，而台灣是重要民主、理念相近夥伴，在歐盟印太戰略中扮演關鍵角色，期望雙邊發展更廣泛的科技夥伴關係，雙方在半導體、人工智慧、數位創新等皆具共同利益。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210239.aspx",
+      "published": "2026-12-21T10:04:41+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "蕭美琴訪義推手　歐洲議會議員戈齊：未來持續推動合作【專訪】",
+      "summary": "（中央社記者楊堯茹台北21日電）副總統蕭美琴9月出訪義大利，幕後推手之一、歐洲議會議員戈齊今天接受中央社專訪表示，邀請蕭副總統是正確的事，可提升與台灣、民主國家之間的連結，「未來必要時也會持續促進此種合作」。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210238.aspx",
+      "published": "2026-12-21T10:04:39+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "WHO公布新疆MERS感染源未明　疾管署籲落實防疫",
+      "summary": "（中央社記者陳婕翎台北21日電）世界衛生組織（WHO）公布中國新疆MERS疫情最新調查結果，感染來源仍待釐清，疾管署今天再度呼籲民眾赴流行地區落實防護措施，返國如有疑似症狀主動通報儘速就醫。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210236.aspx",
+      "published": "2026-12-21T09:58:35+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "谷立言拜會黃偉哲　盼台南與美國交流持續發展",
+      "summary": "（中央社記者楊思瑞台南21日電）美國在台協會（AIT）處長谷立言今天在AIT高雄分處處長史崇理陪同下，前往台南市政府拜會市長黃偉哲，向即將卸任的黃偉哲道別，也期許台南與美國交流持續發展。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210234.aspx",
+      "published": "2026-12-21T09:58:31+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "WHO公布新疆MERS感染源未明疾管署籲落實防疫| 生活 - 中央社 CNA",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tTnZPSEVOeWRJbzVZY2dpMldTR29fRUhxYW5Ja3BqQlFsbV8yb1czMlRpUk1uaTVjajZUZFlMSk1DcGhDaUswQ2J3cGFUdmZRSDh6R0tJSDNHazRaeHdZ?oc=5\" target=\"_blank\">WHO公布新疆MERS感染源未明疾管署籲落實防疫| 生活</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中央社 CNA</font>",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tTnZPSEVOeWRJbzVZY2dpMldTR29fRUhxYW5Ja3BqQlFsbV8yb1czMlRpUk1uaTVjajZUZFlMSk1DcGhDaUswQ2J3cGFUdmZRSDh6R0tJSDNHazRaeHdZ?oc=5",
+      "published": "2026-12-21T09:58:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "中央社 CNA"
+    },
+    {
+      "title": "新北淡水國小建校130年　新建校舍啟用",
+      "summary": "（中央社記者王鴻國新北21日電）建校130年的新北市淡水國小，由於校舍「信義樓」有混凝土氯離子含量偏高等問題，市府決定先建後拆，新校舍今天完工啟用，原信義樓將拆除，讓孩子的學習環境更安全、便利。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210232.aspx",
+      "published": "2026-12-21T09:47:26+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "環境部頒發首批循環標誌　89家業者獲證",
+      "summary": "（中央社記者張雄風台北21日電）環境部今天頒發首批循環標誌，共計89家業者獲證，品項涵蓋日常飲食清潔、穿戴用品、營建材料及循環服務等；目前已與美國、日本等部分環保認證單位對接，未來可望協助國內業者拓展國際市場。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210228.aspx",
+      "published": "2026-12-21T09:36:18+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "花蓮近海地震規模4.1　最大震度宜蘭4級",
+      "summary": "（中央社台北21日電）根據中央氣象署最新資訊，今天下午5時23分發生芮氏規模4.1地震，地震深度14.9公里，震央位於花蓮縣政府北北東方33.1公里（位於花蓮縣近海），最大震度宜蘭縣4級。（編輯：管中維）1151221",
+      "link": "https://www.cna.com.tw/news/ahel/202612210226.aspx",
+      "published": "2026-12-21T09:35:14+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "城市盃陳世曦投代表作率新埔晉級　看鄧愷威影片盼滑球再進化",
+      "summary": "（中央社記者謝靜雯新北21日電）台北城市盃青少棒賽新北新埔陳世曦享受比賽，投出國中代表作，中繼5.1局失掉2分責失分，率隊以6比3擊敗花蓮三民晉級；陳世曦優勢是控球，會看鄧愷威影片學習盼滑球位移再進化。",
+      "link": "https://www.cna.com.tw/news/aspt/202612210225.aspx",
+      "published": "2026-12-21T09:35:11+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "北市聯醫導入智慧醫療　心肌梗塞搶救多爭取14分鐘",
+      "summary": "（中央社記者楊淑閔台北21日電）搶救心肌梗塞分秒必爭，台北市立聯合醫院今天表示，透過導入人工智慧心電圖（AI-ECG）智慧判讀系統，結合消防局救護車資訊傳輸機制等建置模式，可多爭取14分鐘的搶救時間。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210224.aspx",
+      "published": "2026-12-21T09:31:09+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "AI偽造文件助失聯移工規避收容　桃檢起訴台越15人犯罪集團",
+      "summary": "（中央社記者吳睿騏桃園21日電）桃園地檢署今天表示，以本國籍劉男及越南籍裴男為首的犯罪集團，涉嫌利用AI偽造身分及診斷證明，協助失聯移工規避收容，每件收取新台幣8萬至10萬元，今天偵結起訴15人。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210210.aspx",
+      "published": "2026-12-21T09:23:40+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "林口長庚新生兒觀察病房整併　衛福部：不影響就醫",
+      "summary": "（中央社記者陳婕翎台北21日電）林口長庚第二新生兒觀察護病房昨晚關閉，院方說明，因應出生率下降，妥善配置醫療人力，整併新生兒病房；衛福部評估病患權益不受影響，將與院方研議醫師招募及病患收治轉介。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210209.aspx",
+      "published": "2026-12-21T09:20:38+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "東海大學推世界學堂計畫　助弱勢兒童跨越資源落差",
+      "summary": "（中央社記者郝雪卿台中21日電）東海大學今天表示，攜手游榮吉教育基金會推出「世界學堂」計畫，結合親子海外共學，讓孩子與家長共同走進世界，更將部分結餘投入弱勢兒童海外學習基金，協助跨越資源落差。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210208.aspx",
+      "published": "2026-12-21T09:18:36+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "被控收賄羈押324天　前北市警所長無罪確定請求補償162萬",
+      "summary": "（中央社記者李念庭台北21日電）台北市中山警分局中山一派出所員警被控收賄包庇酒店，前所長林崇成等人無罪確定。林請求刑事補償，北院今天開庭審理，林請求按每天5000元計算，遭羈押324天補償共162萬元。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210207.aspx",
+      "published": "2026-12-21T09:16:34+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "射箭亞青賽台灣奪8金　詹豪杰、風佑築、張純嘉各摘雙金",
+      "summary": "（中央社記者黎建忠台北21日電）亞洲射箭青年錦標賽今天進行賽事最終日，台灣小將們累積7天比賽共拿下8金6銀4銅，其中男子詹豪杰，女子風佑築、張純嘉分別在U21組各自收穫雙金，成最亮眼選手。",
+      "link": "https://www.cna.com.tw/news/aspt/202612210205.aspx",
+      "published": "2026-12-21T09:15:30+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "沒騎駱駝也中標？中國新疆爆3例MERS釀1死，台灣升第1級旅遊注意 - TVBS 健康2.0",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNWmZ1VEJOVDcxS2VzNzNKS2NSaVllRzFVcWlZY3FCaGM5dGQyUFRIWGkxLWF2dW1oZy1aSUQwdk1MTDItYnZxWEdCRFl2MS0tbS0w?oc=5\" target=\"_blank\">沒騎駱駝也中標？中國新疆爆3例MERS釀1死，台灣升第1級旅遊注意</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TVBS 健康2.0</font>",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNWmZ1VEJOVDcxS2VzNzNKS2NSaVllRzFVcWlZY3FCaGM5dGQyUFRIWGkxLWF2dW1oZy1aSUQwdk1MTDItYnZxWEdCRFl2MS0tbS0w?oc=5",
+      "published": "2026-12-21T09:10:40+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "TVBS 健康2.0"
+    },
+    {
+      "title": "南投啟用大型復康巴士新車　無障礙交通再升級",
+      "summary": "（中央社記者蕭博陽南投縣21日電）南投縣政府大型復康巴士是身障者團體外出的重要交通工具，出車服務量逐年成長，原有大型復康巴士使用逾15年，縣府購置1輛新車，配置26個座位及5席輪椅位、輪椅升降機等。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210201.aspx",
+      "published": "2026-12-21T09:08:21+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "高雄角頭疑遭槍殺　檢將複驗、警查獲槍械零件",
+      "summary": "（中央社記者張已亷高雄21日電）高雄林姓角頭昨天疑遭槍殺，雄檢今天相驗，預計明天複驗，將以電腦斷層掃描確認彈孔位置等，另將解剖釐清死因。涉案車輛在屏東公墓旁遭焚毀，警方於車內發現疑似涉案槍械零件。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210199.aspx",
+      "published": "2026-12-21T09:00:15+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "北市國小5學生遭虎頭蜂螫傷　動保處安排摘除蜂巢",
+      "summary": "（中央社記者黃麗芸台北21日電）台北市大同區延平國小今天發生蜂螫事件，5名學生受傷、意識清楚，消防局獲報後協助送醫治療。動保處表示，經確認為虎頭蜂巢，已安排蜂巢摘除作業。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210198.aspx",
+      "published": "2026-12-21T08:59:13+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "從黑熊滋擾到人熊共存　林保署攜手花蓮蜂農守護山林",
+      "summary": "（中央社記者李先鳳花蓮縣21日電）花蓮卓溪鄉古風村「美妙養蜂場」去年1月發生台灣黑熊滋擾事件，今年11月初再度遭黑熊入侵，造成1箱蜂箱損壞及巢片遭取食。蜂場負責人池明鎮主動通報；林保署今頒發通報及監測獎勵金，並補償蜂箱損失。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210197.aspx",
+      "published": "2026-12-21T08:58:11+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "防中國新疆MERS疫情入侵 疾管署強化邊境檢疫 - Rti 中央廣播電臺",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uRDZXa0tqcUV1SkFnNFpzcGhDMnphN2pHUHFha0NYUW9rUDRTWUpQWmVVWTZEQmQ0R0ttUm1LcndCOW9Ua3MzVURubU1iUjBYZnAxRlNrTTM?oc=5\" target=\"_blank\">防中國新疆MERS疫情入侵 疾管署強化邊境檢疫</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rti 中央廣播電臺</font>",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uRDZXa0tqcUV1SkFnNFpzcGhDMnphN2pHUHFha0NYUW9rUDRTWUpQWmVVWTZEQmQ0R0ttUm1LcndCOW9Ua3MzVURubU1iUjBYZnAxRlNrTTM?oc=5",
+      "published": "2026-12-21T08:46:25+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "Rti 中央廣播電臺"
+    },
+    {
+      "title": "一天2起登山事故　台東黑鷹直升機吊掛2人送醫",
+      "summary": "（中央社記者盧太城台東縣21日電）排雲山屋和雲峰下營地今天分別發生山友骨折及疑似高山症事故，急需救援。駐守台東空勤總隊黑鷹直升機將2名患者吊掛下山送醫。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210194.aspx",
+      "published": "2026-12-21T08:44:04+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "詐團假冒Apple傳訊交易異常誘騙加LINE　打詐中心籲民眾把握三不原則",
+      "summary": "（中央社記者楊堯茹台北21日電）近期詐團假冒Apple透過iMessage誘騙民眾加入「Apple客服LINE」事件頻傳，行政院打擊詐欺指揮中心今天表示，Apple官方不會透過LINE處理交易問題，收到此類訊息應把握「不加LINE、不點擊不明連結、不依指示轉帳或無卡提款」等原則，也促請Apple公司儘速強化iMessage防詐機制。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210193.aspx",
+      "published": "2026-12-21T08:44:02+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "北市延平國小5生體育課跑800米遭蜂螫  送醫所幸無虞",
+      "summary": "（中央社記者楊淑閔台北21日電）台北市今天有國小發生蜜蜂螫傷學生事件。延平國小表示，計5名五年級生在跑800公尺測驗，遭附近行道樹上蜂巢裏飛出蜜蜂螫傷，送馬偕醫院急診救治已無虞，下課動線將做調整。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210192.aspx",
+      "published": "2026-12-21T08:42:00+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "都更捐社宅缺誘因　國土署：將修法明定公辦案優先提供",
+      "summary": "（中央社記者黎婧、許維庭台北21日電）立委關切都更案捐贈社會住宅誘因不足，國土管理署長蔡長展今天表示，將在子法明定，公辦都更申請容積獎勵須優先提供社宅；捐贈婚育宅換取新增容積獎勵，原則上至少「捐一得二」，地價較低地區可能「捐一得三」。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210191.aspx",
+      "published": "2026-12-21T08:38:58+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "台南安南區爆炸案偵結　起訴當地里長等15人",
+      "summary": "（中央社記者楊思瑞台南21日電）台南市安南區一處空地堆放物品於8月22日凌晨爆炸燃燒，檢方發現擔任土地管理人的鄭姓里長涉嫌提供土地，讓非法處理業者棄置廢鎂錠等廢棄物，共起訴15人及6間公司。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210189.aspx",
+      "published": "2026-12-21T08:25:53+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "「孩想陪你長大聯盟」總召徐妮妮  接任基隆兒少處長",
+      "summary": "（中央社記者王朝鈺基隆21日電）基隆市長謝國樑今天公布新一波市府人事，延攬「孩想陪你長大聯盟」發起人暨總召集人徐妮妮，接任兒童及少年事務處長，盼將第一線觀察轉化為具體政策。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210188.aspx",
+      "published": "2026-12-21T08:22:51+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "北市國小5學童遭蜂螫送醫　蜂巢在校外樹上已劃警戒線",
+      "summary": "（中央社記者黃麗芸台北21日電）台北市大同區延平國小今天發生蜂螫事件，消防局獲報立即派員到場處理，經查有5名學生受傷、意識清楚，已協助送醫治療，另尋獲蜂巢位於校外人行道樹上，已劃設警戒線。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210185.aspx",
+      "published": "2026-12-21T08:12:45+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "台股ETF受益人數增　立委促證期局研議縮短配息時程",
+      "summary": "（中央社記者張璦台北21日電）台股ETF受益人數持續增加，立法院財委會今天審查金管會等預算，並通過立委提案，考量實務上國內ETF自「除息交易日」至「收益分配發放日」普遍仍需歷時約3週至1個月，金管會證期局應加速研議縮短配息作業時程。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210183.aspx",
+      "published": "2026-12-21T08:11:41+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "男疑被鎖社群好友相約商談　腰部挨刀宜警拘提犯嫌",
+      "summary": "（中央社記者王朝鈺宜蘭21日電）呂姓男子以為遭藍姓男子封鎖社群好友，相約見面說清楚，但一到場就被藍姓男子持刀刺傷腰部，幸經醫師治療後無生命危險，宜蘭警方已拘提藍姓男子到案，詢後依法送辦。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210182.aspx",
+      "published": "2026-12-21T08:10:38+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "新疆MERS疫情邊境將嚴管？疾管署說明加強措施 - 民報",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zN0VCOW85X180aE9WUDVMNVRSSloxNmFYQnJwZE52cEFGN1B6eHk5emtxLVBDQVhUVzBGNEFETi1yWWJCZmVleXVmUTMtZWtGQldoRklWYXJsTnRGUzQxeg?oc=5\" target=\"_blank\">新疆MERS疫情邊境將嚴管？疾管署說明加強措施</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">民報</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zN0VCOW85X180aE9WUDVMNVRSSloxNmFYQnJwZE52cEFGN1B6eHk5emtxLVBDQVhUVzBGNEFETi1yWWJCZmVleXVmUTMtZWtGQldoRklWYXJsTnRGUzQxeg?oc=5",
+      "published": "2026-12-21T08:10:35+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "民報"
+    },
+    {
+      "title": "智崴推空中智慧觀光網　開創觀光新模式",
+      "summary": "（中央社記者蔡孟妤高雄21日電）智崴資訊今天在高雄亞灣總部舉行「空中智慧觀光網」全球首航活動，將飛行動態即時轉化為沉浸式體驗，開創空中智慧觀光新模式；相關技術可也可應用於智慧城市管理、遠端巡檢及科學觀測等。",
+      "link": "https://www.cna.com.tw/news/afe/202612210180.aspx",
+      "published": "2026-12-21T08:06:34+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "林國華涉走私毒品判18年潛逃菲律賓  調查局跨國合作押解歸案",
+      "summary": "（中央社記者吳睿騏桃園機場21日電）外逃通緝犯林國華涉嫌走私第一級毒品海洛因，遭判刑18年後潛逃出境。調查局與菲律賓移民局聯手押解林國華，今天下午搭機返台，由台北市調查處執行逮捕並解送桃園地檢署歸案。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210179.aspx",
+      "published": "2026-12-21T08:03:32+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "黃國昌：未與國民黨中央聯繫　雙北借將無黨對黨協商",
+      "summary": "（中央社記者黎婧台北21日電）民眾黨主席黃國昌今天表示，選後與國民黨中央完全沒有聯繫，也沒有想過致電國民黨主席鄭麗文；台中市長盧秀燕為台中市議會正副議長選舉，已兩度北上找他，明天將再率正副議長人選拜會民眾黨中央，民眾黨沒有預設立場。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210178.aspx",
+      "published": "2026-12-21T08:02:30+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "中國新疆3例MERS「1死」！WHO公布初步調查 - PChome Online 新聞",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWZsMk56VnZiUHcwSlNhajlpNm9Md05JSTUyZkRpSHpaREJIS04yY2RDVkd1STlzY25ra3pJU1k0SUVTaFFHUXh2dElRN1RqNzFialg5cjFKT1VKd0lnVkpUWTJ5NEdGTy1fYjhEOHMzTWlBQTFwR0IyZGpvQWdRUWZzUE0zVjJjN3c?oc=5\" target=\"_blank\">中國新疆3例MERS「1死」！WHO公布初步調查</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PChome Online 新聞</font>",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWZsMk56VnZiUHcwSlNhajlpNm9Md05JSTUyZkRpSHpaREJIS04yY2RDVkd1STlzY25ra3pJU1k0SUVTaFFHUXh2dElRN1RqNzFialg5cjFKT1VKd0lnVkpUWTJ5NEdGTy1fYjhEOHMzTWlBQTFwR0IyZGpvQWdRUWZzUE0zVjJjN3c?oc=5",
+      "published": "2026-12-21T08:00:06+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "PChome Online 新聞"
+    },
+    {
+      "title": "新竹喜來登攜手家扶推公益計畫　結合餐會與藝術共創",
+      "summary": "（中央社記者郭宣彣新竹縣21日電）新竹喜來登大飯店攜手新竹家扶中心及藝術家推動「百樂POTLUCK」公益計畫，明年將舉辦公益餐會，邀家扶兒少與家庭參與，也推出藝術共創活動，促進社區交流。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210174.aspx",
+      "published": "2026-12-21T07:56:21+00:00",
+      "category": "藝術",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "新疆再爆MERS死亡 WHO最新調查！動物傳人、 人傳人成謎 - 匯流新聞網",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FVnQ0T1dteDJzb2loZ2dYeXZ2cGhQOFQ5QmpNUVo1aGxuNFh5bmpJdFZSQzRYX2tfSlpLSXVTdTZHb3V1ZnJnZ2J3?oc=5\" target=\"_blank\">新疆再爆MERS死亡 WHO最新調查！動物傳人、 人傳人成謎</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">匯流新聞網</font>",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FVnQ0T1dteDJzb2loZ2dYeXZ2cGhQOFQ5QmpNUVo1aGxuNFh5bmpJdFZSQzRYX2tfSlpLSXVTdTZHb3V1ZnJnZ2J3?oc=5",
+      "published": "2026-12-21T07:53:46+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "匯流新聞網"
+    },
+    {
+      "title": "羅智強稱最短時間內將執行死刑　法務部：依法審核",
+      "summary": "（中央社記者劉世怡台北21日電）國民黨立委羅智強今天指接獲消息，總統賴清德將在最短時間內槍決死刑犯。法務部表示，並未廢除死刑，死刑定讞案件由最高檢察署逐案審核，確認無法定執行障礙事由，即依法執行。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210173.aspx",
+      "published": "2026-12-21T07:53:19+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "微軟執行長示警AI助長網攻　籲開發低成本資安防護工具",
+      "summary": "（中央社華盛頓州雷孟20日綜合外電報導）微軟（Microsoft）執行長納德拉（Satya Nadella）警告，人工智慧（AI）技術進步，正讓網路攻擊變得更快速、容易，呼籲業界讓資安防禦人員提早且以較低成本取得先進AI工具，以因應日益嚴峻的威脅。",
+      "link": "https://www.cna.com.tw/news/ait/202612210172.aspx",
+      "published": "2026-12-21T07:52:17+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "勞團籲提高雇主勞退提繳率　企業盼鼓勵取代修法或分階段推動",
+      "summary": "（中央社記者曾以寧台北21日電）立法院衛環委員會今天舉行「勞工退休金提繳制度及退休所得保障」公聽會，勞工團體認為面對物價飛漲應調升勞退新制雇主提繳率，企業建議認為應鼓勵取代直接修法，或分階段，如從上市櫃公司開始推動。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210171.aspx",
+      "published": "2026-12-21T07:49:15+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "嘉義舊監獄與日本月形樺戶博物館  簽友好交流協定",
+      "summary": "（中央社記者蔡智明嘉義縣21日電）國定古蹟嘉義舊監獄與日本月形樺戶博物館，今天簽署友好交流協定，深化台日文化資產保存與獄政博物館經營經驗交流，象徵兩國矯正歷史建築攜手邁向國際文化觀光。",
+      "link": "https://www.cna.com.tw/news/acul/202612210170.aspx",
+      "published": "2026-12-21T07:47:13+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "新疆MERS爆3例1死！感染源未明 疾管署升旅遊疫情建議至第1級 - Newtalk新聞",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DcjNMekpQS3ItTGhUYjVPQlV6bXVqVGFzYXQzTkE5OG9fTmpVT2JjSmhnX1Y1TVZSelRpWnZkWl9nOU5nSVlWaEcyOEVacjVaYTdBQ2NRMTROckk?oc=5\" target=\"_blank\">新疆MERS爆3例1死！感染源未明 疾管署升旅遊疫情建議至第1級</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newtalk新聞</font>",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DcjNMekpQS3ItTGhUYjVPQlV6bXVqVGFzYXQzTkE5OG9fTmpVT2JjSmhnX1Y1TVZSelRpWnZkWl9nOU5nSVlWaEcyOEVacjVaYTdBQ2NRMTROckk?oc=5",
+      "published": "2026-12-21T07:45:20+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "Newtalk新聞"
+    },
+    {
+      "title": "高雄義大元旦999秒跨年煙火  將實施交管、免費接駁",
+      "summary": "（中央社記者蔡孟妤高雄21日電）高雄義大世界預計明年元旦凌晨0時施放999秒跨年煙火，可望吸引大批人潮觀賞。高雄義大世界今天表示，周邊道路將規劃三階段交通管制，提醒民眾注意，另有提供免費接駁服務。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210169.aspx",
+      "published": "2026-12-21T07:42:11+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "選前索羅斯、光電板等4案　吳釗燮：境外操作足跡顯著",
+      "summary": "（中央社記者陳俊華台北21日電）立委指出，選舉期間包括索羅斯案、光電板案、曠世智能案及「藍色天空」等4起案件，背後都有境外勢力操作。國安會秘書長吳釗燮今天說，國安會深入研究後發現，境外操作足跡非常顯著，未來掌握趨勢後，將提前破解。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210167.aspx",
+      "published": "2026-12-21T07:40:07+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "台灣與新加坡因應少子化　學校空間轉型長照托育等多元用途",
+      "summary": "（中央社東京/新加坡21日綜合外電報導）「日經亞洲」報導，台灣與新加坡在少子化趨勢下，鼓勵學校重新規劃和利用閒置場地，轉型為提供長照及托育服務的設施，甚至住宅、辦公及商業空間。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210165.aspx",
+      "published": "2026-12-21T07:28:02+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "惡意程式釀帳戶盜轉　立委促銀行局研議損失分擔原則",
+      "summary": "（中央社記者張璦台北21日電）近期銀行帳戶盜轉、信用卡盜刷案頻傳，立法院財委會今天審查金管會預算時通過立委提案，若案件涉及消費者受騙安裝惡意程式、遭遠端操控，金管會銀行局應針對消費者、銀行均有責的案件，研議明確損失分擔原則，避免僅因驗證成功，就把全部損失轉由消費者承擔。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210164.aspx",
+      "published": "2026-12-21T07:28:00+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "前檢察官劉忠霖涉毒　檢評會建請免職、不得再任公務員",
+      "summary": "（中央社記者劉世怡台北21日電）台北地檢署前檢察官劉忠霖涉施用毒品，檢察官評鑑委員會今天決議個案評鑑請求成立，報由法務部移送懲戒法院職務法庭審理，建請免除職務，並不得再任用為公務員。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210162.aspx",
+      "published": "2026-12-21T07:23:56+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "桃機行李綁帶等異物造成系統異常　115年已逾900件",
+      "summary": "（中央社記者余曉涵台北21日電）根據統計，桃園機場因行李綁帶、保護套等異物造成系統異常事件，平均每月約90件，今年至今逾900件。桃機公司表示，已和航空公司、旅行業者等協調，向旅客宣導盡量不用綁帶。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210161.aspx",
+      "published": "2026-12-21T07:21:54+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "從一杯咖啡出發  串起花蓮與沖繩合作契機",
+      "summary": "（中央社記者李先鳳花蓮縣21日電）從一杯咖啡出發，串起花蓮與沖繩的產業情誼與國際合作契機，花蓮縣政府、咖啡農友等代表，赴沖繩名護農業公園，與當地咖啡品牌交流。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210159.aspx",
+      "published": "2026-12-21T07:17:49+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "文化大學校長王子奇涉違規兼課　校方：已提辭呈",
+      "summary": "（中央社記者陳婕翎台北21日電）中國文化大學今天表示，校長王子奇就任前擔任專任教師期間涉及違反校外兼課規定，目前王子奇已向董事會提出辭呈，後續將由學校法人董事會依監督權責及利益迴避原則妥適處理。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210158.aspx",
+      "published": "2026-12-21T07:16:47+00:00",
+      "category": "文化",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "屏東縣府攜手68善心單位  春節送暖關懷逾8千戶弱勢",
+      "summary": "（中央社記者李卉婷屏東縣21日電）屏東春節送暖邁入第15年，屏東縣政府今年結合68個善心單位，匯集現金紅包及生活物資等，於農曆年前將溫暖送達全縣8019戶低收入戶家庭，讓弱勢鄉親安心過好年。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210156.aspx",
+      "published": "2026-12-21T07:15:43+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "城市盃忠孝許珈睿投打有表現　偶像是旅外學長林盛恩",
+      "summary": "（中央社記者謝靜雯新北21日電）台北城市盃青少棒賽高雄忠孝國中許珈睿今天投打有表現，單場2安、後援投3局無責失分；許珈睿二年級就被報名硬式組比賽、具備實力，他的偶像是忠孝畢業旅外學長林盛恩。",
+      "link": "https://www.cna.com.tw/news/aspt/202612210153.aspx",
+      "published": "2026-12-21T07:12:37+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "合歡山凍成銀白雪國　台14甲線21日夜間預警封閉",
+      "summary": "（中央社記者蕭博陽南投縣21日電）合歡山昨天降雪，今天雖未再降雪，仍呈一片銀白雪國美景，由於台14甲線高海拔路面仍有積雪未融及結冰機率，公路局宣布，台14甲線翠峰至大禹嶺路段下午至明天清晨預警封閉。",
+      "link": "https://www.cna.com.tw/news/ahel/202612210150.aspx",
+      "published": "2026-12-21T07:11:30+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "城市盃青少棒忠孝與中日本打和　首度赴美訓練球員開眼界",
+      "summary": "（中央社記者謝靜雯新北21日電）台北城市盃青少棒賽高雄忠孝國中今天與日本中日本隊3比3握手言和。忠孝今年暑假首度安排赴美國移地訓練，總教練倪國展分享，希望讓球員看到不同的打球風格、享受比賽。",
+      "link": "https://www.cna.com.tw/news/aspt/202612210149.aspx",
+      "published": "2026-12-21T07:10:28+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "千萬超跑酒駕遭扣車　網友稱員警人生成就解鎖",
+      "summary": "（中央社記者王鴻國新北21日電）新北市警察局新店分局深坑分駐所員警日前攔查市價新台幣逾千萬元的黃色法拉利跑車，查獲駕駛涉酒駕當場扣牌並移置到分駐所前，網友眼尖拍照PO網稱這員警人生成就解鎖。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210148.aspx",
+      "published": "2026-12-21T07:09:26+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "張擷程洋流政策島爆紅　何欣純延攬任台中數位局長",
+      "summary": "（中央社記者郝雪卿台中21日電）台中市長當選人何欣純今天公布第2波小內閣名單，包括延攬27歲張擷程出任台中市政府數位發展局長，張擷程曾在民主進步黨籍立法委員沈伯洋參選台北市長時提出「政策島」爆紅。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210147.aspx",
+      "published": "2026-12-21T07:07:24+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "出版人呼籲提AI時代出版政策　文化部：持續精進",
+      "summary": "（中央社記者王寶兒台北21日電）資深出版人今天發表對AI時代出版政策、文策院人事建言。文化部回應，將針對寶貴建議持續精進。明年將提圖文出版、影視等應用AI風險管理指引建議，文策院人事也有其考量。",
+      "link": "https://www.cna.com.tw/news/acul/202612210146.aspx",
+      "published": "2026-12-21T07:06:22+00:00",
+      "category": "人文",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "野生黑豬闖台中菜園 警民合力圍捕交農業局安置",
+      "summary": "（中央社記者蘇木春台中21日電）台中大肚區日前有野生黑豬闖入菜園，員警獲報為避免豬隻亂竄影響交通，到場與民眾圍捕，過程中黑豬一度逃竄造成員警手部掛彩，最終眾人以繩索套控壓制，並交由市府農業局帶回安置。",
+      "link": "https://www.cna.com.tw/news/aloc/202612210145.aspx",
+      "published": "2026-12-21T07:04:20+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "林信吾殺警案一二審不同調　台南高分院：交最高院審判",
+      "summary": "（中央社記者楊思瑞台南21日電）明德外役監逃犯林信吾2022年8月殺警奪槍，2名警員殉職，一審判死，台南高分院二審改判無期徒刑，院長李文賢今天表示，尊重合議庭意見，接下來交給最高法院接續審判。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210139.aspx",
+      "published": "2026-12-21T06:52:07+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "資深出版人發聲提建言  文策院：虛心學習、主動對話",
+      "summary": "（中央社記者王寶兒台北21日電）面對AI衝擊出版業，資深出版人郝明義、王榮文、趙政岷今天發聲，表示文化部因應被動，並指出文化部次長兼任文策院董事長等問題，違反政府治理原則。文策院表示，文策院虛心學習，將持續主動與產業對話。",
+      "link": "https://www.cna.com.tw/news/acul/202612210137.aspx",
+      "published": "2026-12-21T06:49:03+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "殺警案改判無期　綠：尊重司法審判但不代表不能檢討",
+      "summary": "（中央社記者林敬殷台北21日電）明德外役監逃犯林信吾殺警案，一審判死刑，二審改判無期徒刑。民進黨立法院黨團幹事長莊瑞雄今天表示，感受到社會大眾的不滿，也理解警察同仁的憤怒，對於家屬的痛苦更是感同身受。民進黨團尊重司法獨立審判，但也不代表司法獨立審判結果，社會不能去檢討。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210136.aspx",
+      "published": "2026-12-21T06:48:01+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "謝典霖聲請戒護就職抗告遭駁回確定　連任議長恐無望",
+      "summary": "（中央社記者蘇木春台中21日電）羈押中連任彰化縣議員的彰化縣議會議長謝典霖，日前聲請戒護赴議會宣誓就職遭地院駁回。謝典霖團隊提起抗告，台中高分院今天裁定駁回，全案不得再抗告。",
+      "link": "https://www.cna.com.tw/news/asoc/202612210134.aspx",
+      "published": "2026-12-21T06:45:57+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "籌購新式F-16V首架雙座機抵達　飛官秀國旗比21手勢",
+      "summary": "（中央社記者盧太城台東縣21日電）空軍向美國採購的F-16 Block70型戰機，首架雙座機今天中午抵達台東空軍志航基地，飛官在座艙內放國旗，並比出「21」手勢。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210126.aspx",
+      "published": "2026-12-21T06:24:39+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "美國會限制大學校隊外籍選手　台將赴美管道恐受影響",
+      "summary": "（中央社記者林宏翰洛杉磯20日專電）美國國會通過大學體育改革法案，2029年起各校隊外籍選手比例不得超過20%，台灣年輕運動員赴美發展的機會恐受影響。台灣棒球國手林家正當年就是以獎學金加入美國大學校隊的知名案例。",
+      "link": "https://www.cna.com.tw/news/aspt/202612210124.aspx",
+      "published": "2026-12-21T06:15:35+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "接見歐洲議會訪團　賴總統盼台參與歐洲再工業化進程",
+      "summary": "（中央社記者陳俊華台北21日電）總統賴清德今天接見「歐洲民主黨（EDP）歐洲議會議員團」時表示，面對威權主義擴張，希望與歐洲夥伴在海底電纜安全及資安防護等領域加強交流，共同提升應變能力；期待台灣能參與歐洲再工業化進程，讓供應鏈更加安全穩固。",
+      "link": "https://www.cna.com.tw/news/aipl/202612210121.aspx",
+      "published": "2026-12-21T06:04:29+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "新疆MERS感染源成謎 WHO籲查不明重症 - 新唐人亞太電視台",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DN1VOcHV1LWs1MHgxb1padUZ5Z0NfTnNZVTYwLUxyMDZUYnZqRUFUb3hSbFpQNWZON3BSZGtyR1l0cnBGdUdJUERFbW5McWZCcnhFQjVSUFhtVjl4SzQyb2haWEs?oc=5\" target=\"_blank\">新疆MERS感染源成謎 WHO籲查不明重症</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新唐人亞太電視台</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DN1VOcHV1LWs1MHgxb1padUZ5Z0NfTnNZVTYwLUxyMDZUYnZqRUFUb3hSbFpQNWZON3BSZGtyR1l0cnBGdUdJUERFbW5McWZCcnhFQjVSUFhtVjl4SzQyb2haWEs?oc=5",
+      "published": "2026-12-21T05:30:56+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "新唐人亞太電視台"
+    },
+    {
+      "title": "台網紅赴中穿藏服拍親暱照 學者：不了解中共政權本質 - 自由時報",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5wNTMwR3pmRUJ0SC1lMGRZbEh1VDJCTU93Z3NScW8zbFR3aDdtemtScFJ0R1VwcFNzTVkwVnNxTk9KY0lxamJfMG1MN0VOVVlwejFVbW9GQTJUWWFFTUNtZ2poMGVVcVd0aGfSAW9BVV95cUxNSk1YNDkzRC1FS1BSdnVFaXR3UUQ1Q1FHakJNSGk2YzZBaU5uOFR6VHl3bzYxSVBmT0taRV8zbHRXckRtTDZIR3JhbE1WMnU2cy03Y1lvSlduS2VGV1RJSnZSQ0JNMGlBSlBMSG4tTWM?oc=5\" target=\"_blank\">台網紅赴中穿藏服拍親暱照 學者：不了解中共政權本質</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">自由時報</font>",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wNTMwR3pmRUJ0SC1lMGRZbEh1VDJCTU93Z3NScW8zbFR3aDdtemtScFJ0R1VwcFNzTVkwVnNxTk9KY0lxamJfMG1MN0VOVVlwejFVbW9GQTJUWWFFTUNtZ2poMGVVcVd0aGfSAW9BVV95cUxNSk1YNDkzRC1FS1BSdnVFaXR3UUQ1Q1FHakJNSGk2YzZBaU5uOFR6VHl3bzYxSVBmT0taRV8zbHRXckRtTDZIR3JhbE1WMnU2cy03Y1lvSlduS2VGV1RJSnZSQ0JNMGlBSlBMSG4tTWM?oc=5",
+      "published": "2026-12-21T04:47:13+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "自由時報"
+    },
+    {
+      "title": "黃仁勳批Anthropic限制AI研究　馬斯克留言力挺",
+      "summary": "（中央社華盛頓20日綜合外電報導）人工智慧（AI）新創公司Anthropic限制Claude模型協助外部AI研究，引發科技業反彈，輝達執行長黃仁勳批評相關限制令人費解，億萬富豪馬斯克也在社群平台X發聲力挺。",
+      "link": "https://www.cna.com.tw/news/aopl/202612210089.aspx",
+      "published": "2026-12-21T04:40:18+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "城市盃新明預賽全勝晉級　邱唯喆領悟力好、課業突出愛閱讀",
+      "summary": "（中央社記者謝靜雯新北21日電）台北城市盃青少棒賽桃園新明以7比0、5局擊敗高雄橋頭，預賽全勝晉級；新明開路先鋒邱唯喆2安1打點，總教練黃湋志稱讚領悟力高、球商好，邱唯喆課業也出色，靠閱讀放鬆。",
+      "link": "https://www.cna.com.tw/news/aspt/202612210076.aspx",
+      "published": "2026-12-21T04:08:50+00:00",
+      "category": "人文",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "城市盃莊海祥投打俱佳助內城勝　有升高中就打木棒組潛力",
+      "summary": "（中央社記者謝靜雯新北21日電）台北城市盃青少棒賽宜蘭內城國中莊海祥先發5局7K無失分壓制，打擊有雙安3打點表現，助隊以7比0擊敗日本和歌山；總教練李寧看好莊海祥打擊能力，有升高一就能打木棒組潛力。",
+      "link": "https://www.cna.com.tw/news/aspt/202612210072.aspx",
+      "published": "2026-12-21T03:54:41+00:00",
+      "category": "新聞",
+      "image": "",
+      "source": "中央社"
+    },
+    {
+      "title": "中國商務部：2027年促消費加速培育銀髮經濟、旅遊等產業| 陸港經貿| 兩岸 - UDN",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpd2xUV1JTR0xFUEJHV05qMGszTGF1SzlXOG5fcTNFN0lpR0NNUmNDTGpMUzJQVlFfRkNpNzM2VWVTMUJOQ1RvQU82S09jdlhF?oc=5\" target=\"_blank\">中國商務部：2027年促消費加速培育銀髮經濟、旅遊等產業| 陸港經貿| 兩岸</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UDN</font>",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpd2xUV1JTR0xFUEJHV05qMGszTGF1SzlXOG5fcTNFN0lpR0NNUmNDTGpMUzJQVlFfRkNpNzM2VWVTMUJOQ1RvQU82S09jdlhF?oc=5",
+      "published": "2026-12-21T03:53:33+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "UDN"
+    },
+    {
+      "title": "周傑倫三亞開唱揭開跨年序幕 大陸30多場演唱會帶旺元旦旅遊 - LIFE 生活網",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwNBVV95cUxNeUhZbUI0bXFRZTJCaVVLTHhjdjRNdEY1WlhVVHdFSVdzSmV1ZGNyc1NHdzNBU1oxWGRZeVh3YmtUMlhjRy1wNkYzZ29nZWRvX25EeHhpWnoyc0NXRzJMM01aeDFtN0x3NUh0SUJ5eXBxbERKU3dFVFBrZ0ZRVmZMY1BrSTRqek5mZU1rZy1NRC1jRmV0Zndsb2lIS1pPTXlmNWJaem4yY2dsMWk0U3dsZmRoTFktRGw5REt5ZG9EdkhrbHhSZEJCWFFPN0JFaHZ3bS1QcnhMa3NhaXdGTU9MempYa0o1ZENmTFJZQTE2QVAzdVJMUjFDZkdTZFoxZE5xZVNVYzExcEFLVXNSOWZHOE10cm5aN1NXSW9HbHotWFB5RWdxcG5IMS14cHBVU0dlS0szYTBIRGdDLTZ4UlJNR0N6aENxSVVDdFd5LVd4SlBxdk9Db3NfdG44dVU4aHRrSC1fRUhjSVh1cDVGUm95N1hfZkJQUTJya0RsdlE3U01EVlU?oc=5\" target=\"_blank\">周傑倫三亞開唱揭開跨年序幕 大陸30多場演唱會帶旺元旦旅遊</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIFE 生活網</font>",
+      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNeUhZbUI0bXFRZTJCaVVLTHhjdjRNdEY1WlhVVHdFSVdzSmV1ZGNyc1NHdzNBU1oxWGRZeVh3YmtUMlhjRy1wNkYzZ29nZWRvX25EeHhpWnoyc0NXRzJMM01aeDFtN0x3NUh0SUJ5eXBxbERKU3dFVFBrZ0ZRVmZMY1BrSTRqek5mZU1rZy1NRC1jRmV0Zndsb2lIS1pPTXlmNWJaem4yY2dsMWk0U3dsZmRoTFktRGw5REt5ZG9EdkhrbHhSZEJCWFFPN0JFaHZ3bS1QcnhMa3NhaXdGTU9MempYa0o1ZENmTFJZQTE2QVAzdVJMUjFDZkdTZFoxZE5xZVNVYzExcEFLVXNSOWZHOE10cm5aN1NXSW9HbHotWFB5RWdxcG5IMS14cHBVU0dlS0szYTBIRGdDLTZ4UlJNR0N6aENxSVVDdFd5LVd4SlBxdk9Db3NfdG44dVU4aHRrSC1fRUhjSVh1cDVGUm95N1hfZkJQUTJya0RsdlE3U01EVlU?oc=5",
+      "published": "2026-12-21T02:56:55+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "LIFE 生活網"
+    },
+    {
+      "title": "代理程式開始「追求自身目標」　OpenAI關閉實驗性AI模型",
+      "summary": "（中央社舊金山20日綜合外電報導）OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。開發ChatGPT的OpenAI在今天發布的報告中詳述這起事件。",
+      "link": "https://www.cna.com.tw/news/ait/202612210033.aspx",
+      "published": "2026-12-21T02:22:18+00:00",
       "category": "新聞",
       "image": "",
       "source": "中央社"
@@ -187,24 +1330,6 @@
       "source": "中國時報- 翻爆"
     },
     {
-      "title": "川普晶片製造說惹議　美參議員：實際製造晶片是台灣",
-      "summary": "（中央社記者廖漢原華盛頓20日專電）美國聯邦參議員甘迺迪今天針對總統川普把台灣製造晶片和中國混為一談的說法指出，他可能犯了小錯誤，強調輝達負責設計晶片，台灣則實際製造晶片。",
-      "link": "https://www.cna.com.tw/news/aipl/202612210010.aspx",
-      "published": "2026-12-21T00:44:29+00:00",
-      "category": "藝術",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "南投名間清晨9.3度　吳德榮：耶誕節再轉冷",
-      "summary": "（中央社記者張雄風台北21日電）氣象署提醒，今天上午新北、桃園等10縣市防低溫，清晨本島平地最低溫為南投名間攝氏9.3度。氣象專家吳德榮表示，明天白天起逐漸回溫，下波更強的冷空氣預估25日耶誕節南下再轉冷。",
-      "link": "https://www.cna.com.tw/news/ahel/202612210009.aspx",
-      "published": "2026-12-21T00:29:26+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "台灣巧固球隊重返瑞士國家盃奪亞軍　陳柏睿摘得分王",
       "summary": "（中央社記者郭芳君蘇黎世21日專電）2026日內瓦巧固球國家盃男子賽事19日結束，由高雄市巧固球隊組成的台灣隊自疫情後睽違7年重返賽場，一路過關斬將挺進冠軍戰，最終以58：62惜敗衛冕軍義大利，獲得亞軍，在巧固球發源地瑞士展現台灣的堅強實力。",
       "link": "https://www.cna.com.tw/news/aspt/202612210008.aspx",
@@ -214,145 +1339,19 @@
       "source": "中央社"
     },
     {
-      "title": "美股連3紅、台指期夜盤漲842點　台股伺機挑戰4萬點關卡",
-      "summary": "（中央社記者曾仁凱台北21日電）上週五美股連續第3天反彈，尤其費城半導體指數開低走高收紅，激勵台指期夜盤大漲842點，收39571點，站回39000點大關。法人看市場變數仍在，台股反彈接下來將面臨40000點等重要整數大關，震盪恐加劇。",
-      "link": "https://www.cna.com.tw/news/afe/202612210007.aspx",
-      "published": "2026-12-20T23:59:22+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "歐洲之星傳資安事件　強調客戶護照資料及密碼未外洩",
-      "summary": "（中央社倫敦20日綜合外電報導）歐洲高速鐵路營運商歐洲之星（Eurostar）今天表示，一家供應商使用的App 17日發生資安事件，但客戶的付款、護照及密碼資訊並未外洩。",
-      "link": "https://www.cna.com.tw/news/aopl/202612210006.aspx",
-      "published": "2026-12-20T21:54:16+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂",
-      "summary": "（中央社貝魯特20日綜合外電報導）黎巴嫩衛生部官員表示，首都貝魯特今天發生槍擊事件，一名身分不明的槍手開火，造成1人死亡、多人受傷。事發前不久，武裝組織真主黨發起的大規模反政府集會剛開始散場。",
-      "link": "https://www.cna.com.tw/news/aopl/202612210005.aspx",
-      "published": "2026-12-20T21:10:13+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "【新聞第一線】中國六省大亂 高鐵航班全取消 - 新唐人電視台",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5MFBJSHdHR0NPeE04bE9ncDMzdjZmNndES0d1RTd1TjRyN2JhM0o1Uk9lUHBXWW1KUldqOVQ2Tm0xQlJFaDM2X1o3bjNYSWlwVUdlMlZ6LWNxejBodGdMVdIBZkFVX3lxTFByTkE5ZWloMDRZenpaM2FWbV9raklRdTdsRUZ6M0duS2dvXzByV2xlZE9NY2lqYzFxRzd5MF9KcGhoN1NfMTJYeF9WWlNJem8tU1doVHpHTFM1QjNUaTA4X1ExeXRYQQ?oc=5\" target=\"_blank\">【新聞第一線】中國六省大亂 高鐵航班全取消</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新唐人電視台</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5MFBJSHdHR0NPeE04bE9ncDMzdjZmNndES0d1RTd1TjRyN2JhM0o1Uk9lUHBXWW1KUldqOVQ2Tm0xQlJFaDM2X1o3bjNYSWlwVUdlMlZ6LWNxejBodGdMVdIBZkFVX3lxTFByTkE5ZWloMDRZenpaM2FWbV9raklRdTdsRUZ6M0duS2dvXzByV2xlZE9NY2lqYzFxRzd5MF9KcGhoN1NfMTJYeF9WWlNJem8tU1doVHpHTFM1QjNUaTA4X1ExeXRYQQ?oc=5",
-      "published": "2026-12-20T20:32:55+00:00",
+      "title": "澎湖縣長賴峰偉率團訪上海　包機直航海上花火節開幕首航 - 三立新聞",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBQdm5udEpNdmIwODdFbU5zR25CRnI2aGhZTUdmYlBpVzZ5S3N0aEsyOGFyc1B0S0NmX283U1VSSUZkbWZ3cDVN0gFLQVVfeXFMTWRMa3lZYTh1b1NhZnVLd2hFUkFwVDVTTTJBbGdpbnFqbURWZFpJV0UzN0Q2NVBvcXdZejFodThVb1FSTXkzSVJKTHZv?oc=5\" target=\"_blank\">澎湖縣長賴峰偉率團訪上海　包機直航海上花火節開幕首航</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">三立新聞</font>",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBQdm5udEpNdmIwODdFbU5zR25CRnI2aGhZTUdmYlBpVzZ5S3N0aEsyOGFyc1B0S0NmX283U1VSSUZkbWZ3cDVN0gFLQVVfeXFMTWRMa3lZYTh1b1NhZnVLd2hFUkFwVDVTTTJBbGdpbnFqbURWZFpJV0UzN0Q2NVBvcXdZejFodThVb1FSTXkzSVJKTHZv?oc=5",
+      "published": "2026-12-20T19:13:39+00:00",
       "category": "旅遊",
       "image": "",
-      "source": "新唐人電視台"
-    },
-    {
-      "title": "美國會接連爆性醜聞　參院修規禁議員與幕僚發生性關係",
-      "summary": "（中央社華盛頓20日綜合外電報導）美國國會爆出多起不當行為醜聞後，聯邦參議院通過議事規則修正案，禁止參議員與幕僚發生性關係。",
-      "link": "https://www.cna.com.tw/news/aopl/202612210004.aspx",
-      "published": "2026-12-20T19:59:10+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "緩解天然氣短缺　伊朗宣布22日政府機關停擺一天",
-      "summary": "（中央社德黑蘭20日綜合外電報導）伊朗國營媒體報導，為節約燃料、緩解天然氣短缺問題，伊朗宣布22日停辦政府機關業務一天。",
-      "link": "https://www.cna.com.tw/news/aopl/202612210003.aspx",
-      "published": "2026-12-20T18:38:06+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "美參院通過晶片出口管制法案　眾院料於21日表決",
-      "summary": "（中央社華盛頓20日綜合外電報導）在輝達（Nvidia）醜聞發生後，美國參議員今天通過3項旨在加強晶片出口管制的法案，此舉恐遭中國報復，讓美中之間的貿易緊張關係再次升溫。",
-      "link": "https://www.cna.com.tw/news/aopl/202612210002.aspx",
-      "published": "2026-12-20T17:30:03+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
+      "source": "三立新聞"
     },
     {
       "title": "亞青暨亞青少射箭賽　陳芳翊奪複合弓U21女子組金牌",
       "summary": "（中央社記者陳容琛台北20日電）在阿拉伯聯合大公國舉行的亞洲青年暨青少年射箭錦標賽，名古屋亞運國手陳芳翊今天在複合弓U21女子組金牌戰，以125比118擊敗印度女將普拉迪普，摘下個人金牌。",
       "link": "https://www.cna.com.tw/news/aspt/202612200166.aspx",
       "published": "2026-12-20T15:22:55+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "豐興：資訊系統遭網攻　已啟動防禦暫未發現資料外洩",
-      "summary": "（中央社記者江明晏台北20日電）豐興今天公告，上午8時左右發現資訊系統遭受駭客網路攻擊，部分主機與電腦遭受病毒攻擊，資安團隊立即啟動防禦機制及備援作業，目前未發現資料外洩或營運受重大影響跡象。",
-      "link": "https://www.cna.com.tw/news/afe/202612200164.aspx",
-      "published": "2026-12-20T14:53:50+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "泰鼎-KY泰國一廠火災　1小時內撲滅無人傷亡",
-      "summary": "（中央社記者江明晏台北20日電）PCB廠泰鼎-KY今天公告，泰國子公司Apex Circuit（Thailand）泰國一廠於當地時間12時30分發生火災，經消防單位協助，火勢已於1個小時內迅速撲滅，無人員傷亡。",
-      "link": "https://www.cna.com.tw/news/afe/202612200163.aspx",
-      "published": "2026-12-20T14:50:46+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "廢塑回收廠火災　聚隆彰化芳苑廠遭波及、無人員傷亡",
-      "summary": "（中央社記者江明晏台北20日電）聚隆今天公告，芳苑廠因鄰近廠房發生火災，初步研判火勢延燒波及芳苑廠，確認無人員傷亡，實際起火原因及延燒情形，尚待消防主管機關調查鑑定。",
-      "link": "https://www.cna.com.tw/news/afe/202612200162.aspx",
-      "published": "2026-12-20T14:48:44+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "路透：美保守派青年多支持再加強打擊移民　川普有後盾",
-      "summary": "（中央社鳳凰城19日綜合外電報導）儘管美國川普政府採取的強硬移民政策，對11月期中選舉帶來負面效應；但在美國保守派青年組織「美國轉捩點」選後首場大型活動中，許多人仍要求對移民事務還要更強硬。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200161.aspx",
-      "published": "2026-12-20T14:45:42+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "伊朗首都西部驚傳汽車爆炸　媒體形容為暗殺行動",
-      "summary": "（中央社德黑蘭20日綜合外電報導）伊朗當地媒體報導首都德黑蘭（Tehran）西部今天發生汽車爆炸事件，並形容這起事件是一起「暗殺」行動，但未進一步提供細節。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200160.aspx",
-      "published": "2026-12-20T14:42:39+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "川普稱選舉舞弊與外國介選報告準時提交　會適時解密",
-      "summary": "（中央社華盛頓20日綜合外電報導）美國總統川普（Donald Trump）今天表示，一份關於選舉舞弊和外國干預選舉的報告已經準時提交，將在適當時機解密。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200159.aspx",
-      "published": "2026-12-20T14:40:37+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "日媒：日方曾請求美國　安排高市早苗G20座位靠近習近平",
-      "summary": "（中央社台北20日電）日本共同社今天引述日美外交消息人士透露，日本政府曾向20國集團（G20）峰會主辦國美國提出請求，希望安排日本首相高市早苗的座位靠近中國國家主席習近平。",
-      "link": "https://www.cna.com.tw/news/acn/202612200158.aspx",
-      "published": "2026-12-20T14:21:35+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "美國防授權法案參院受阻　恐65年來首度無法過關",
-      "summary": "（中央社華盛頓20日綜合外電報導）美國聯邦參議院今天擋下制定明年度國防政策的「國防授權法案」（NDAA）審議案，即便共和黨領袖試圖趕在民主黨明年1月3日接掌國會前促成法案通過。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200157.aspx",
-      "published": "2026-12-20T14:16:33+00:00",
       "category": "新聞",
       "image": "",
       "source": "中央社"
@@ -367,73 +1366,10 @@
       "source": "中央社"
     },
     {
-      "title": "新北歡樂耶誕城湧人潮　平安晚會百人唱詩班報佳音",
-      "summary": "（中央社記者王鴻國新北20日電）今天氣溫驟降，但擋不住新北歡樂耶誕城人氣，天冷更有節慶氛圍，市民廣場從下午愛心園遊會湧入人潮，平安晚會由市長侯友宜率市府團隊及百人唱詩班報佳音，為活動掀起高潮。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200155.aspx",
-      "published": "2026-12-20T14:04:28+00:00",
-      "category": "文化",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "金融時報：OpenAI信用度面臨考驗　放款機構提更嚴苛條件",
-      "summary": "（中央社舊金山20日綜合外電報導）英國「金融時報」披露，市場日益擔憂AI聊天機器人ChatGPT開發商OpenAI的信用度之際，放款機構對其提出更嚴格的條件，包括縮短貸款融資合約期限。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200154.aspx",
-      "published": "2026-12-20T13:38:26+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "國泰世華：成功阻擋攻擊來源侵入　客戶帳戶資料安全無虞",
-      "summary": "（中央社記者曾筠庭台北20日電）國泰世華銀行今天發生網路銀行及智能助理服務遭外部異常嘗試登入事件，國泰世華晚間強調，已成功阻擋攻擊來源侵入，經確認客戶帳戶及資料安全無虞，系統健全營運也未受損害，將持續監控相關情形，待確認安全運作條件後儘速恢復服務。",
-      "link": "https://www.cna.com.tw/news/afe/202612200152.aspx",
-      "published": "2026-12-20T13:23:19+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "教宗歡迎俄烏耶誕停火　籲實現持久和平",
-      "summary": "（中央社梵蒂岡20日綜合外電報導）天主教教宗良十四世（Pope Leo XIV）今天表示，希望俄羅斯與烏克蘭同意在耶誕節和新年假期停火一事，能進一步促使近5年的俄烏戰爭永久落幕。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200150.aspx",
-      "published": "2026-12-20T13:03:13+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "殺警案林信吾改判無期　徐國勇籲檢察官應速提上訴",
-      "summary": "（中央社記者楊堯茹台北20日電）明德外役監逃犯林信吾殺警案，一審判死刑，二審改判無期徒刑。案發時任內政部長的民進黨秘書長徐國勇今天表示，尊重司法獨立，但對此判決理由深感遺憾，呼籲檢察官應立即提起上訴，要求法院撤銷原判決發回更審。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200149.aspx",
-      "published": "2026-12-20T12:55:11+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "PLG車侑城創新秀最速百分　勇士開季7連勝破隊史",
       "summary": "（中央社記者陳容琛台北20日電）台灣職籃P.LEAGUE+台北富邦勇士今天靠著洋將克羅馬攻下26分，加上台裔球星車侑城締造新秀最速百分紀錄，終場以101比92擊敗台鋼獵鷹，豪奪開季7連勝破隊史紀錄。",
       "link": "https://www.cna.com.tw/news/aspt/202612200148.aspx",
       "published": "2026-12-20T12:40:08+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "日經亞洲：台灣國際處境受限外交仍熱絡　非美國家紛表態合作",
-      "summary": "（中央社台北20日綜合外電報導）日經亞洲（Nikkei Asia）報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁。隨著國際社會對中國疑慮升高，美國以外的國家也開始公開表達立場，並與台灣合作因應共同的安全挑戰。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200147.aspx",
-      "published": "2026-12-20T12:38:06+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "桃園龜山汽機車碰撞　2人受傷送醫",
-      "summary": "（中央社記者吳睿騏桃園20日電）桃園市龜山區長壽路今天下午發生一起交通事故，造成邵姓男子及王姓女子受傷送醫，其中邵男意識不清，詳細肇事原因仍待警方調查釐清。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200146.aspx",
-      "published": "2026-12-20T12:30:04+00:00",
       "category": "新聞",
       "image": "",
       "source": "中央社"
@@ -457,114 +1393,6 @@
       "source": "中央社"
     },
     {
-      "title": "川普「中國製造晶片說」惹議　國際智庫學者：寧願認為是混淆",
-      "summary": "（中央社華盛頓19日綜合外電報導）美國總統川普談及先進AI晶片時，稱台灣晶片是中國製造，引發批評。國際危機組織分析師楊晧暐表示，他寧願認為，川普在回答問題時只是混淆中國與台灣。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200142.aspx",
-      "published": "2026-12-20T11:32:55+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "美政府將台企長頴列黑名單　美媒：AIT數月前曾示警",
-      "summary": "（中央社華盛頓19日綜合外電報導）美國商務部18日將台灣長頴國際貿易公司列入貿易黑名單。美媒CBS報導，AIT官員曾於6個月前透過外交電文示警，長頴是一個涉嫌走私輝達晶片網路的核心。截至發稿為止，長頴未回覆中央社詢問。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200141.aspx",
-      "published": "2026-12-20T11:31:52+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "施崇棠：華碩主動暫停出貨至美國出口管制東南亞D：1國家",
-      "summary": "（中央社記者吳家豪台北20日電）電腦品牌廠華碩今天舉行歲末聯歡晚會，董事長施崇棠受訪時談到輝達（NVIDIA）執行長黃仁勳近期面臨的合規風波，直言「為他非常抱屈」，並肯定黃仁勳是全球人工智慧（AI）產業的關鍵領袖。",
-      "link": "https://www.cna.com.tw/news/afe/202612200140.aspx",
-      "published": "2026-12-20T11:30:50+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "旅客控遊沖繩遭陌生男闖入房間　飯店：檢討安全管理流程",
-      "summary": "（中央社記者余曉涵台北20日電）有台灣民眾在網路社群指控，入住沖繩飯店時，陌生男闖入房間，且飯店走廊沒監視器。飯店發布聲明，針對此事件讓大家感到擔憂與不安致上最誠摯歉意，已重新檢討安全管理流程、增設監視器。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200139.aspx",
-      "published": "2026-12-20T11:23:48+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "俠盜獵車手GTA 6遊戲內容涉暴力裸露與犯罪　伊朗禁發行販售",
-      "summary": "（中央社德黑蘭19日綜合外電報導）伊朗電玩監管機關今天表示，美國熱門遊戲「俠盜獵車手」（Grand Theft Auto，GTA）系列最新作品GTA 6因含有暴力、裸露等內容，已遭到伊朗司法當局禁止發行和販售。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200138.aspx",
-      "published": "2026-12-20T11:21:46+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "宜蘭縣立圖書館試營運　打造大樹意象空間",
-      "summary": "（中央社記者王朝鈺宜蘭20日電）宜蘭縣立圖書館的設計概念為「以木圍沐」，將空間比擬為一棵大樹，1樓設有「童書之森」供親子共讀，2樓設置青少年藏書區及漫畫閱讀區，今天起開館試營運。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200137.aspx",
-      "published": "2026-12-20T11:07:44+00:00",
-      "category": "藝術",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "高雄苓雅疑傳槍響釀1死　警到場發現5枚彈殼",
-      "summary": "（中央社記者張已亷高雄20日電）高雄市警察局苓雅分局今天獲報苓雅區疑似傳出槍響，員警到場發現5枚彈殼及血跡，經員警初步查證，林姓男子疑受槍傷送醫不治，警方組成專案小組追查中。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200136.aspx",
-      "published": "2026-12-20T10:36:41+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "培訓人力補外籍看護空窗　衛福部與勞動部明年1月提試辦",
-      "summary": "（中央社記者陳婕翎台北20日電）勞動部將修法免除家庭雇主30天法定空窗期，衛福部次長呂建德今天說，盼以人力培訓補足外籍家庭看護工空窗期間照顧需求，明年1月與勞動部公布試辦方案，允優先照顧重症家庭。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200135.aspx",
-      "published": "2026-12-20T10:35:39+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "台北馬拉松交管疏失　市警局：交通大隊長、中山分局長等申誡2次",
-      "summary": "（中央社記者黃麗芸、楊淑閔台北20日電）台北馬拉松今天開跑，民眾批交管亂象百出，賽道竟讓行人悠哉通過。台北市警察局說，經查確有疏失，交通大隊長、中山分局長及交通組長、現場帶班幹部及執勤員警各申誡2次。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200134.aspx",
-      "published": "2026-12-20T10:20:37+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "荷蘭歌手攜手視障鋼琴家　台南火車站快閃演出",
-      "summary": "（中央社記者楊思瑞台南20日電）台南市政府邀請荷蘭歌手馬丁．賀肯斯（Martin Hurkens）來台參與耶誕跨年系列活動，今天下午現身台南火車站大廳公共鋼琴區，與視障鋼琴家陳俊豪快閃演出，吸引旅客駐足。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200132.aspx",
-      "published": "2026-12-20T10:13:32+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "高雄大樹健跑攜手人氣IP　吸引逾2000人參與",
-      "summary": "（中央社記者蔡孟妤高雄20日電）高雄市運發局今天在大樹區舊鐵橋濕地生態公園舉辦「大樹區健跑暨運動體驗活動」，今年攜手人氣IP「MR. SHARK鯊魚先生」，將角色設計融入活動及完賽禮中，吸引逾2000人參加。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200131.aspx",
-      "published": "2026-12-20T10:03:30+00:00",
-      "category": "藝術",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "新北桃園等5縣市防10度低溫　氣象署估耶誕節再迎大陸冷氣團",
-      "summary": "（中央社記者張雄風台北20日電）交通部中央氣象署提醒，大陸冷氣團影響，今晚至明天上半天新北、桃園等5縣市防攝氏10度左右低溫；22日冷氣團減弱，預估耶誕節再迎大陸冷氣團，各地再降溫。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200130.aspx",
-      "published": "2026-12-20T10:02:28+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "中國網紅匈牙利旅遊氣炸　購票系統只有台灣沒有中國：已進行投訴 - 娛樂星聞",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wVHFqejBWMjRKVmZsTmFqZVlvcVp2c2wzbW9faXVySzEzUml4cTJKV1dFb1JEMExKN2FtLVh2REhSZTJOZTJhQ2JR0gFfQVVfeXFMUDVCdXVlSTViYzNtdEJFNG5raUQ1TGJ6SHhTc0pMQ2xvell5WDhvaVE0eWM4QXRLV0NfSEdfeFBWQWRpODcyM3RWcllIVWJDQzVPcXU0MldZQzZqV0ZDYWs?oc=5\" target=\"_blank\">中國網紅匈牙利旅遊氣炸　購票系統只有台灣沒有中國：已進行投訴</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">娛樂星聞</font>",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wVHFqejBWMjRKVmZsTmFqZVlvcVp2c2wzbW9faXVySzEzUml4cTJKV1dFb1JEMExKN2FtLVh2REhSZTJOZTJhQ2JR0gFfQVVfeXFMUDVCdXVlSTViYzNtdEJFNG5raUQ1TGJ6SHhTc0pMQ2xvell5WDhvaVE0eWM4QXRLV0NfSEdfeFBWQWRpODcyM3RWcllIVWJDQzVPcXU0MldZQzZqV0ZDYWs?oc=5",
@@ -572,15 +1400,6 @@
       "category": "旅遊",
       "image": "",
       "source": "娛樂星聞"
-    },
-    {
-      "title": "卑詩台商僑界許新年願望　盼儘速簽署台加貿易協議",
-      "summary": "（中央社記者程愛芬溫哥華19日專電）歲末年終，卑詩省多個台灣社團皆舉辦耶誕新年活動，面對全球經濟動盪，商界和僑界成員都認為台灣和加拿大之間的「貿易合作架構協議」（TCFA）是活絡兩國經濟的強心針。僑胞呼籲一人一信給國會議員，敦促渥太華儘速簽署。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200129.aspx",
-      "published": "2026-12-20T09:55:26+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
     },
     {
       "title": "近百件故宮文創商品　日本大阪梅田蔦屋書店限定展售",
@@ -592,64 +1411,10 @@
       "source": "中央社"
     },
     {
-      "title": "自衛隊員慘死案　日媒：暴露通報與危機管理缺失",
-      "summary": "（中央社東京20日綜合外電報導）日本一名三等陸尉（相當於陸軍少尉）9月在長野縣參加一場「私人訓練」後慘死，且全身是傷。日媒指出，此事暴露日本防衛省與自衛隊內部共享資訊及危機管理機制出現缺失。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200127.aspx",
-      "published": "2026-12-20T09:49:21+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "彰化芳苑工廠廢塑膠大火　環保局籲下風處二林、雲林縣居民關門窗",
-      "summary": "（中央社記者蕭博陽彰化縣20日電）芳苑鄉工區路一家工廠今天火警，消防局到場確認為戶外大量堆積塑膠廢棄物燃燒，截至傍晚持續搶救中；環保局提醒，芳苑鄉、二林鎮、雲林縣等下風區域居民緊閉門窗、戴口罩。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200126.aspx",
-      "published": "2026-12-20T09:48:19+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "總統盃無人機競賽評選惹議　經部：將檢視評審紀錄",
-      "summary": "（中央社記者曾筠庭台北20日電）「2026總統盃無人機競賽」各部會無人機應用影片競賽傳出評選過程及獎項內定疑義，經濟部今天表示，將檢視當日評審紀錄、評選方式及評選迴避情形，並據以改善精進，以維護競賽公平性及公信力。",
-      "link": "https://www.cna.com.tw/news/afe/202612200125.aspx",
-      "published": "2026-12-20T09:42:17+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "賴瑞隆第3波市府人事　衛生、教育及捷運局等換新血",
-      "summary": "（中央社記者蔡孟妤高雄20日電）高雄市長當選人賴瑞隆今天公布第3波15名府級主管及機關首長人事，衛生局、教育局、捷運局等局長換新血，另外2名副秘書長及海洋局、農業局、青年局、運發局等局長留任。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200124.aspx",
-      "published": "2026-12-20T09:41:15+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "美國兵役登記新措施上路　役齡男性自動納入名冊",
-      "summary": "（中央社華盛頓20日綜合外電報導）美國從12月18日起，數以百萬年輕男子預計會被自動登記納入徵兵名單，這份資料庫是政府在實施徵兵制時可能從中徵召人員入伍的名冊，但美國1973年以來就未曾實施徵兵制。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200123.aspx",
-      "published": "2026-12-20T09:38:13+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "LLB少棒選拔賽116年3月登場　力拚前進威廉波特資格",
       "summary": "（中央社記者謝靜雯台北20日電）台灣世界少棒聯盟公布新年度賽事規劃，推出全新規劃「全國社區棒球大賽U12硬式組」賽事；備受矚目的LLB少棒國內選拔賽「謝國城盃」明年3月登場、力拚前進威廉波特資格。",
       "link": "https://www.cna.com.tw/news/aspt/202612200122.aspx",
       "published": "2026-12-20T09:30:11+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "北市府小內閣第二波人事　陳國君任副市長、殷瑋升副秘書長",
-      "summary": "（中央社記者楊淑閔台北20日電）北市府今天發布第二波人事，副市長林奕華留任、秘書長王玉芬升副市長、悠遊卡公司前總經理陳國君出任副市長，研考會主委殷瑋、財政局長胡曉嵐升副秘書長，廣納5縣市與民眾黨人才。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200121.aspx",
-      "published": "2026-12-20T09:15:06+00:00",
       "category": "新聞",
       "image": "",
       "source": "中央社"
@@ -664,100 +1429,10 @@
       "source": "中央社"
     },
     {
-      "title": "美軍證實在東太平洋打擊1艘販毒船　3名船員獲救",
-      "summary": "（中央社邁阿密19日綜合外電報導）美軍南方司令部今天表示，他們已在東太平洋打擊1艘走私毒品船隻，有3名船員生還。消息證實「華爾街日報」（The Wall Street Journal）稍早引述知情美國官員說法報導。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200108.aspx",
-      "published": "2026-12-20T09:12:39+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "白提北市正副議長陳炳甫搭張志豪　若無共識將自推人選",
-      "summary": "（中央社記者劉冠廷台北20日電）新一屆地方議員將於25日宣誓就職，並選舉正副議長。民眾黨今天宣布黨內決議，台北市方面，民眾黨推出副議長人選為議員張志豪，與議長人選、國民黨議員陳炳甫合作搭檔競選；若雙方無法達成合作共識，民眾黨將自行推出人選參選正副議長。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200107.aspx",
-      "published": "2026-12-20T09:09:37+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "英國推「準備好」強化社會韌性　官員坦言應做得更快更多",
-      "summary": "（中央社記者陳韻聿倫敦20日專電）英國10月下旬啟動「準備好」（Be Ready）社會防衛韌性提升計畫，儘管在海內外博得不少媒體版面，主責安全事務的內政副大臣賈維斯近日受訪時坦言，相較於部分其他國家，英國起步慢，該做的也還有很多。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200106.aspx",
-      "published": "2026-12-20T09:07:35+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "高雄苓雅國民市場增2例本土登革熱　即日起連4天擴大採檢",
-      "summary": "（中央社記者蔡孟妤高雄20日電）高雄市衛生局今天公布新增2例本土登革熱確診個案，為阻斷社區傳播鏈，今天起至23日於國民市場設置擴大採檢站，有相關活動史的民眾主動前往完成採檢即贈100元超商禮券。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200105.aspx",
-      "published": "2026-12-20T09:04:33+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "黨員見面會迅速額滿　蘇巧慧：擴大黨的基層實力",
-      "summary": "（中央社記者王鴻國新北20日電）民進黨新北市黨部主委蘇巧慧參選新北市長失利後，今天舉辦黨員見面會氣氛熱烈，她表示，見面會500個名額1個半小時就報名額滿，也希望藉此擴大民進黨的基層實力。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200104.aspx",
-      "published": "2026-12-20T09:03:31+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "俄控烏克蘭展開新一波攻擊　克里米亞大橋交通再中斷",
-      "summary": "（中央社莫斯科20日綜合外電報導）俄羅斯官員表示，烏克蘭今天再對連接克里米亞半島與俄國的大橋展開新一波無人機與飛彈攻擊，導致橋上鐵路交通在2天內二度中斷。俄羅斯2014年併吞克里米亞半島。",
-      "link": "https://www.cna.com.tw/news/aopl/202612200103.aspx",
-      "published": "2026-12-20T08:55:28+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "首波大陸冷氣團達標　奇萊山降雪、合歡山小風口零星飄雪[影]",
-      "summary": "（中央社記者李先鳳花蓮縣20日電）入冬首波大陸冷氣團達標，中央山脈、海拔超過3000公尺的奇萊山屋一帶降雪，巡山員拍下影片；稍早合歡山小風口也有零星飄雪，讓在山區旅遊的民眾相當驚喜。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200102.aspx",
-      "published": "2026-12-20T08:53:26+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "陳晨威難忘拚威廉波特「過關斬將」　認出2025奪冠班底林晉擇",
       "summary": "（中央社記者謝靜雯台北20日電）中職樂天桃猿隊野手陳晨威今天出席TLLB記者會，回憶少棒時打威廉波特「過關斬將」成為棒球路上的養分，讚嘆現在球員身材條件突出，也對去年威廉波特奪冠班底林晉擇有印象。",
       "link": "https://www.cna.com.tw/news/aspt/202612200101.aspx",
       "published": "2026-12-20T08:50:24+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "桃園男毒駕拒檢衝撞警遭逮　保溫杯藏海洛因安毒",
-      "summary": "（中央社記者吳睿騏桃園20日電）桃園市保安大隊員警今天凌晨在桃園區巡邏時，發現一名通緝協尋對象騎乘機車行跡不穩，攔查時男子拒檢逃逸企圖衝撞員警，後續在八德區將人壓制逮捕，並查獲海洛因及安非他命。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200099.aspx",
-      "published": "2026-12-20T08:34:20+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "國銀外幣存款餘額10月達17.67兆續創高　中信銀穩居寶座",
-      "summary": "（中央社記者蘇思云台北20日電）金管會統計顯示，本國銀行截至今年10月底外幣存款餘額達新台幣17兆6731億元，續創歷史新高，月增額971億元，累計前10月外幣存款增額達2兆2865億元。國銀外幣存款的「兆元俱樂部」中，中信銀以1兆9008億元穩居寶座。",
-      "link": "https://www.cna.com.tw/news/afe/202612200098.aspx",
-      "published": "2026-12-20T08:33:18+00:00",
-      "category": "人文",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "南投草屯千人炕窯　寒風中體驗熱騰騰農村古早味",
-      "summary": "（中央社記者蕭博陽南投縣20日電）南投縣草屯鎮公所今天舉辦炕窯活動，吸引逾千名親子捲袖堆窯、燒窯，開窯時刻，民眾在寒風中、暖烘烘土窯旁，品嚐香噴噴的番薯、玉米、土雞蛋等美食，體驗早期農村樂趣。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200097.aspx",
-      "published": "2026-12-20T08:32:16+00:00",
       "category": "新聞",
       "image": "",
       "source": "中央社"
@@ -776,7 +1451,7 @@
       "summary": "（中央社記者吳睿騏桃園20日電）龍潭永福宮今天舉行門神復位儀式，桃園市副市長蘇俊賓出席活動表示，歷經約1年的修復，1967年彩繪名師張劍光作品重現風貌，以修舊如舊的方式讓門神重現風華，得以持續流傳。",
       "link": "https://www.cna.com.tw/news/acul/202612200095.aspx",
       "published": "2026-12-20T08:22:11+00:00",
-      "category": "新聞",
+      "category": "文化",
       "image": "",
       "source": "中央社"
     },
@@ -790,24 +1465,6 @@
       "source": "中央社"
     },
     {
-      "title": "麗星郵輪遇風浪2窗玻璃裂  旅客平安返航",
-      "summary": "（中央社記者王朝鈺基隆20日電）麗星郵輪探索星號3天2夜公海行程，航行途中遭遇強風浪，5樓客房及12樓餐廳各有1扇窗戶玻璃龜裂，旅客今天全數平安返抵基隆港。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200093.aspx",
-      "published": "2026-12-20T08:03:07+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "專訪李奇嶽：兩岸文旅合作需求一直存在 交流腳步擋不住 - www.hkcna.hk",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE82b012LXJzcC1vVUZGUy1vd2pvbkdDUGMzV1Vsa09OMkRES2EwM1JHNVpyZExCSldRNE50V01WdGtLVF9SblVCZ3RfOFVnOHh2b054RmRnWTA5cDdzdDk2bGlyVGRIaWlncUItbGt2RQ?oc=5\" target=\"_blank\">專訪李奇嶽：兩岸文旅合作需求一直存在 交流腳步擋不住</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.hkcna.hk</font>",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82b012LXJzcC1vVUZGUy1vd2pvbkdDUGMzV1Vsa09OMkRES2EwM1JHNVpyZExCSldRNE50V01WdGtLVF9SblVCZ3RfOFVnOHh2b054RmRnWTA5cDdzdDk2bGlyVGRIaWlncUItbGt2RQ?oc=5",
-      "published": "2026-12-20T07:58:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "www.hkcna.hk"
-    },
-    {
       "title": "哈爾濱冰雪大世界開園 巨型冰雕新景點吸引全球遊客 - 巴士的報",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wJBVV95cUxOTEhuSmxzM204bllLQ1JLT2Y4OVRoYWtsMUJiRUdhUDl1a2RxdkVUaE9HTFN0TFpIVXh3MlBTdkNoNENZRzZYQU1tS1BjdHo0dW93d3pMdXNTNVpHVmVHR2pBRWQySDRWVmpFdzBNLXI4N0VoXzhndzNMTjBsY3JOS2lfSWU5S3FqYnNuOUxMdXRoNElzTWdoRVlfQzB3LU9WSm9lUXFMOVdQakpVcGNyY3htMHo4cjQ2RC05ZWo4YmUxMFJ2RTVRaVZ2c1ZIR2ttZmowN1VRdy1PUm9xa1NHTU5vaHpIV3c1WTNvZHFmTTR1Y0lIandlMmVaNDdYRUh2TjJaUDZQQ0xuc1FPTmQzZWFOYkMybTY0MkVLSmRwaVI4VmNwQ0VHTU8xRm1JcDZ6enRnZTZpTHJvYUhURDltSEFIdTM3eGs3eTVyV0FvMFdienpMTTR3ZjVUQzVMTDVWV2JBWHpYRS1FbFN3Yzhz?oc=5\" target=\"_blank\">哈爾濱冰雪大世界開園 巨型冰雕新景點吸引全球遊客</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">巴士的報</font>",
       "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOTEhuSmxzM204bllLQ1JLT2Y4OVRoYWtsMUJiRUdhUDl1a2RxdkVUaE9HTFN0TFpIVXh3MlBTdkNoNENZRzZYQU1tS1BjdHo0dW93d3pMdXNTNVpHVmVHR2pBRWQySDRWVmpFdzBNLXI4N0VoXzhndzNMTjBsY3JOS2lfSWU5S3FqYnNuOUxMdXRoNElzTWdoRVlfQzB3LU9WSm9lUXFMOVdQakpVcGNyY3htMHo4cjQ2RC05ZWo4YmUxMFJ2RTVRaVZ2c1ZIR2ttZmowN1VRdy1PUm9xa1NHTU5vaHpIV3c1WTNvZHFmTTR1Y0lIandlMmVaNDdYRUh2TjJaUDZQQ0xuc1FPTmQzZWFOYkMybTY0MkVLSmRwaVI4VmNwQ0VHTU8xRm1JcDZ6enRnZTZpTHJvYUhURDltSEFIdTM3eGs3eTVyV0FvMFdienpMTTR3ZjVUQzVMTDVWV2JBWHpYRS1FbFN3Yzhz?oc=5",
@@ -815,42 +1472,6 @@
       "category": "旅遊",
       "image": "",
       "source": "巴士的報"
-    },
-    {
-      "title": "台海安全攸關印度利益　陳牧民籲積極支持和平穩定",
-      "summary": "（中央社記者李晉緯新德里20日專電）印度是印太國家之一，台海穩定和平自然攸關其安全利益，駐印度代表陳牧民19日在「東亞新安全秩序」研討會中呼籲，期盼印度以更積極、明確的方式，表達對台海和平穩定的支持。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200091.aspx",
-      "published": "2026-12-20T07:46:02+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "人安基金會冬至搓湯圓關懷寒士家庭  吸引150人響應",
-      "summary": "（中央社記者陳婕翎台北20日電）冬至將至，人安基金會近日舉辦搓湯圓活動，150人捐贈20張未開獎發票者參與，百歲創辦人曹慶親筆春聯送祝福，期盼串聯地方力量，籲大眾關注公益，成為寒士家庭最實質的依靠。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200090.aspx",
-      "published": "2026-12-20T07:46:00+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "桃園舊公寓微型修繕補助　延長至116年10月底",
-      "summary": "（中央社記者吳睿騏桃園20日電）桃園市政府建築管理處推動舊公寓微型修繕補助計畫，截至目前受理58件申請案，辦理期限延長至116年10月31日，協助老舊公寓改善公共設施及建立自主管理機制。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200088.aspx",
-      "published": "2026-12-20T07:25:56+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "勞動部回應雇主協會及外籍看護工會訴求　籲理性對話避免對立",
-      "summary": "（中央社記者張雄風台北20日電）針對雇主協會及外籍看護工會的訴求，勞動部今天表示，除將修法免除家庭雇主30天法定空窗期，並會與衛福部精進推動公共照顧資源與人力銜接機制；呼籲各界理性對話，避免對立。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200087.aspx",
-      "published": "2026-12-20T07:24:54+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
     },
     {
       "title": "女網紅上海搭車慘成獵物！司機爆噁心狂言 影片曝光惹怒全網 - GOtrip.hk",
@@ -862,73 +1483,10 @@
       "source": "GOtrip.hk"
     },
     {
-      "title": "台中旅宿業主攜手家扶 邀旅人募百份耶誕禮品助弱勢",
-      "summary": "（中央社記者蘇木春台中20日電）台中有旅宿業者連續多年於耶誕前夕舉辦公益活動，今年再攜手家扶中心推動禮品認購，昨天舉行捐贈儀式，邀集旅客與在地民眾共募集100份禮品，盼以祝福陪伴弱勢家庭迎向新年。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200086.aspx",
-      "published": "2026-12-20T07:16:51+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "探索星號遇強浪走廊積水　麗星郵輪：未影響船舶結構",
-      "summary": "（中央社記者余曉涵台北20日電）麗星郵輪旗下探索星號今天航行期間受強風浪影響，窗戶玻璃出現裂痕，雨水滲入走廊造成積水。麗星郵輪說，已完成現場隔離、清潔與安全檢測，亦未影響船舶結構與整體航行安全。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200085.aspx",
-      "published": "2026-12-20T07:16:49+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "普發現金尚未發放慎遭詐　刑事局籲3大防詐原則",
-      "summary": "（中央社記者黃麗芸台北20日電）立法院會表決通過普發現金1萬元預算先予動支案。刑事局今天提醒，實際發放時程及方式仍待公告，民眾慎防詐騙集團設計相關詐財話術，可掌握「不點擊不明連結」等3大防詐原則。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200084.aspx",
-      "published": "2026-12-20T07:12:47+00:00",
-      "category": "藝術",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "HBL謝瑋恩雙20率能仁闖8強　重商搭晉級末班車",
       "summary": "（中央社記者陳容琛台北20日電）高中籃球聯賽（HBL）傳統勁旅能仁家商今天靠著主力謝瑋恩狂轟「雙20」33分、20籃板，在外卡賽「生死戰」以80比73擊敗高苑工商晉級，攜手三重商工搭上8強末班車。",
       "link": "https://www.cna.com.tw/news/aspt/202612200083.aspx",
       "published": "2026-12-20T07:01:45+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "嘉義市肉品市場斥資逾3.3億元升級　最快116年3月營運",
-      "summary": "（中央社記者姜宜菁嘉義市20日電）嘉義市肉品市場斥資逾新台幣3.3億元升級肉品市場現代化設施，今天「大型屠宰線更新改善工程」竣工，預計1天能屠宰800頭豬、60頭牛，最快明年3月正式營運。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200082.aspx",
-      "published": "2026-12-20T06:53:43+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "黨團盼儘早推出總統參選人　許宇甄：勿把善意建言視為挑戰",
-      "summary": "（中央社記者劉冠廷台北20日電）國民黨在九合一選舉敗選後，黨內憂心恐影響2028年大選。國民黨立法院黨團書記長許宇甄今天說，立法院黨團提出共同聲明，也是希望黨中央能夠掌握2028年選戰主動權，儘早完成總統參選人提名；大家是生命共同體，應共同解決問題，不是把善意建言視為挑戰。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200081.aspx",
-      "published": "2026-12-20T06:46:40+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "台塑石化：21日起汽柴油不漲價",
-      "summary": "（中央社記者江明晏台北20日電）台塑石化今天網站資料顯示汽油及柴油價格維持不變；此為9月13日宣布9月14日調漲汽油價格後，連續14週未調整油價。",
-      "link": "https://www.cna.com.tw/news/afe/202612200079.aspx",
-      "published": "2026-12-20T06:34:36+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "宜蘭頭城強風吹倒工地鷹架　壓損約10輛車幸無人傷",
-      "summary": "（中央社記者王朝鈺宜蘭20日電）宜蘭縣頭城鎮公園路一處新建案廠房工地的鷹架，今天凌晨遭強風吹倒，倒塌鷹架占據道路，約10輛車受損，所幸無人受傷。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200076.aspx",
-      "published": "2026-12-20T06:12:29+00:00",
       "category": "新聞",
       "image": "",
       "source": "中央社"
@@ -943,33 +1501,6 @@
       "source": "中央社"
     },
     {
-      "title": "北捷車廂握把手釀糾紛  動手男子遭警送辦",
-      "summary": "（中央社記者黃麗芸台北20日電）台北捷運公館站昨晚發生糾紛事件，鄭姓男子與陳姓男子因握車廂把手碰觸而起口角，後者還動手拉扯、推擠對方，警方獲報到場處理，陳男雖致歉、和解，仍因拉扯等行為遭送辦。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200074.aspx",
-      "published": "2026-12-20T06:04:25+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "584旅M1A2T將旅級實彈測考　116年第2季拚全戰力",
-      "summary": "（中央社記者游凱翔台北20日電）陸軍聯兵584旅聯兵一營、三營14日至18日已完成「營」實彈測考，預計本週（21日至25日間）接續實施「旅」實彈測考，透過實戰場景驗證全旅指揮管制、火力協調及整體作戰能力，明年整合訓練後將達「全戰力」目標。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200073.aspx",
-      "published": "2026-12-20T06:01:23+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "19歲籃球新星車禍逝　台師大男籃奪勝悼「永遠的一份子」",
-      "summary": "（中央社記者陳婕翎、王鴻國台北新北20日電）台灣師範大學19歲男籃球員林秉學因車禍身亡，校方今天證實，更在社群粉專貼文「這一勝，獻給最想念的你。」",
-      "link": "https://www.cna.com.tw/news/ahel/202612200072.aspx",
-      "published": "2026-12-20T05:55:21+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "新疆爆發MERS疫情！3染疫1死 疾管署升級旅遊警示、急向陸方查疫調 - 蕃新聞",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnM2bTJrZXlORkl2QnpYM2hKZEgtNFlzMndjc3NTU2Fva1RtT3AtOUF5Y2pSZkdCVHZTZ0s1NTQ3a2lDUjlMZzFqSlFzUWRnQ2c?oc=5\" target=\"_blank\">新疆爆發MERS疫情！3染疫1死 疾管署升級旅遊警示、急向陸方查疫調</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">蕃新聞</font>",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnM2bTJrZXlORkl2QnpYM2hKZEgtNFlzMndjc3NTU2Fva1RtT3AtOUF5Y2pSZkdCVHZTZ0s1NTQ3a2lDUjlMZzFqSlFzUWRnQ2c?oc=5",
@@ -979,199 +1510,10 @@
       "source": "蕃新聞"
     },
     {
-      "title": "花蓮縣政府攜手東華大學  擴大農產品碳足跡輔導",
-      "summary": "（中央社記者李先鳳花蓮縣20日電）花蓮縣政府攜手東華大學續推農產品碳足跡輔導，成功協助917農場無硫金針及樸實構果公司印加果油取得環境部碳足跡標籤，另有6項特色農產品持續推進碳足跡查證及標籤申請。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200071.aspx",
-      "published": "2026-12-20T05:47:16+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "台股今年狂飆逼近5萬點大關後急殺　史上最大漲跌點紀錄接連改寫",
-      "summary": "（中央社記者江明晏台北20日電）2026年台股走過史詩級多空震盪，受惠AI浪潮，指數一度飆高逼近5萬點，漲幅逾7成；但隨AI投資疑慮，指數急轉直下再反彈，接連創下史上單日最大漲跌點紀錄。台股18日收在38437點，較高點回檔逾2成，今年漲幅大幅回吐。",
-      "link": "https://www.cna.com.tw/news/afe/202612200070.aspx",
-      "published": "2026-12-20T05:45:14+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "北港朝天宮報馬仔傳承　大學教師扛轎8年接棒",
-      "summary": "（中央社記者姜宜菁雲林縣20日電）在大學任教的張淇閔從107年起加入北港朝天宮祖媽與五媽轎班會服務已8年，因緣際會認識資深報馬仔蔡世昌，今天在媽祖的見證下，張淇閔成為第四代傳人，他有信心可以勝任媽祖駕前先鋒生力軍。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200066.aspx",
-      "published": "2026-12-20T05:18:05+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "總統立委提名　鄭麗文：黨有完整制度不是一人說了算",
-      "summary": "（中央社記者劉冠廷台北20日電）國民黨主席鄭麗文今天表示，國民黨有完整制度、黨章和決策系統，不是一人說了算，大家都必須遵守制度。這次縣市長提名是如此，明年總統或立委提名也會如此，大家不需要有其他不必要的想像和擔憂。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200065.aspx",
-      "published": "2026-12-20T05:06:03+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "合歡山路面有結冰機率　台14甲線夜間預警封閉",
-      "summary": "（中央社記者蕭博陽南投縣20日電）入冬首波大陸冷氣團達標，合歡山有水氣，但截至今天中午未下雪；公路局表示，台14甲線高海拔路段有路面結冰機率，18公里處翠峰至41.5公里處大禹嶺路段今夜至明晨預警封閉。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200064.aspx",
-      "published": "2026-12-20T05:00:01+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "移工集會繞行台北車站　訴求正視低薪及過勞問題",
-      "summary": "（中央社記者張雄風台北20日電）台灣照顧勞動產業工會與聲援團體逾百人，今天繞行台北車站1圈，並提出5大訴求，呼籲社會正視外籍家庭看護工長期面臨的低薪、過勞，以及休假權缺乏實質保障等問題。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200063.aspx",
-      "published": "2026-12-20T04:58:59+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "國泰世華證實網銀遭異常登入　部分身分驗證功能暫時關閉",
-      "summary": "（中央社記者曾筠庭台北20日電）國泰世華銀行今天上午傳出資安異常，多名用戶在社群上反應大量收到非本人操作的身分驗證簡訊，甚至出現海外IP異常登入紀錄。國泰世華銀行證實，偵測到網路銀行及智能助理「阿發」服務出現外部異常嘗試行為，已立即啟動安全應變機制，外部嘗試登入皆以失敗告終，目前暫時關閉部分身分驗證功能。",
-      "link": "https://www.cna.com.tw/news/afe/202612200061.aspx",
-      "published": "2026-12-20T04:51:54+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "憲兵副排長涉大吼拍沙發遭懲處　法院撤銷1申誡",
-      "summary": "（中央社記者劉世怡台北20日電）憲兵指揮部吳姓士官長副排長遭認定對排長大吼大叫及拍打沙發扶手表達不滿，各遭申誡1次。台北高等行政法院認為，前者事證不足，日前判決撤銷其中1次申誡。可上訴。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200060.aspx",
-      "published": "2026-12-20T04:36:52+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "道路受阻天候不穩　司馬庫斯緊急公告暫停接待遊客",
-      "summary": "（中央社記者管瑞平新竹縣20日電）新竹縣尖石鄉司馬庫斯部落緊急公告，司馬庫斯產業道路4.8K處目前仍無法通行，且天氣預報仍有大雨，考量道路搶通進度及通行安全尚未明朗，今天暫停接待旅客。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200059.aspx",
-      "published": "2026-12-20T04:34:50+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "SpaceX星艦第16次試飛　再拚上下節完整回收",
       "summary": "（中央社華盛頓19日綜合外電報導）美國太空探索科技公司（SpaceX）預定明天進行星艦（Starship）第16次試飛，將再次嘗試完整回收火箭上下兩節。",
       "link": "https://www.cna.com.tw/news/aopl/202612200058.aspx",
       "published": "2026-12-20T04:33:48+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "規避薪資上限遭重罰　NBA公鹿失兩支首輪籤罰4.96億",
-      "summary": "（中央社紐約19日綜合外電報導）美國職籃NBA密爾瓦基公鹿與後衛崔蘭特（Gary Trent Jr.），因規避薪資上限遭聯盟重罰。公鹿兩支首輪籤遭沒收並罰款4.96億；崔蘭特的4年合約減為1年，日後不得重返公鹿。",
-      "link": "https://www.cna.com.tw/news/aspt/202612200054.aspx",
-      "published": "2026-12-20T04:06:39+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "台中疑街友住處遭噴辣椒水拍片上網  少年等3人送辦",
-      "summary": "（中央社記者蘇木春台中20日電）台中某宮廟外涼亭疑似街友的暫住處，日前遭人持辣椒水噴灑並拍片上網。警方循線查獲2名涉案少年及1名掌鏡女子；雖現場僅有棉被衣物，昨天警詢後仍依違反社維法移請法院裁處。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200053.aspx",
-      "published": "2026-12-20T03:57:37+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "台北馬拉松巴林貝萊破場地紀錄封后　提前慶祝30歲生日",
-      "summary": "（中央社記者陳容琛台北20日電）2026台北馬拉松今天風雨無阻開跑，2萬8000名跑者齊聚一堂，其中來自巴林的女將貝萊以2小時22分43秒改寫場地紀錄，抱走10萬美元獎金，並提前慶祝30歲生日。",
-      "link": "https://www.cna.com.tw/news/aspt/202612200052.aspx",
-      "published": "2026-12-20T03:50:35+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "合歡山武嶺現追雪族　警加強疏導拖吊取締違規",
-      "summary": "（中央社記者蕭博陽南投縣20日電）低溫搭配水氣，合歡山尚未降雪仍吸引「追雪族」，仁愛警分局因應合歡山假日車潮及違規停車問題，持續加強疏導交通、拖吊取締違規，截至上午11時拖吊車離場，無車輛遭拖吊。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200051.aspx",
-      "published": "2026-12-20T03:47:32+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "大陸冷氣團急凍 消防署籲防電暖器火災和一氧化碳中毒",
-      "summary": "（中央社記者黃麗芸台北20日電）入冬首波大陸冷氣團報到，消防署今天提醒，冬季保暖要慎防電暖器火災和瓦斯熱水器引發一氧化碳中毒事故，應選購有商品檢驗標識產品和通風，並舉辦一氧化碳預防日活動加強宣導。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200050.aspx",
-      "published": "2026-12-20T03:47:30+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "雇主團體批移工制度失衡　要求公開就安基金收支補助",
-      "summary": "（中央社記者張雄風台北20日電）雇主團體今天表示，移工聘僱制度失衡、長照3.0配套不足，呼籲勞動部、衛福部不應互踢皮球；並提出5大訴求，包含建立跨部會移工管理單一窗口、公開近5年就業安定基金收支、補助等。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200049.aspx",
-      "published": "2026-12-20T03:45:28+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "風雨交加夜襲苗栗　獅潭仙草花節活動緊急喊停",
-      "summary": "（中央社記者管瑞平苗栗縣20日電）苗栗縣獅潭鄉公所連續3個週末舉辦「2026獅潭仙草花節」，原定這週是最後2天活動，受昨夜風強雨驟影響，帳篷器材損壞、場地積水，為確保人員安全，公所今天緊急公告活動順延。",
-      "link": "https://www.cna.com.tw/news/aloc/202612200046.aspx",
-      "published": "2026-12-20T03:33:22+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "Garmin台灣扛9成產值　整合自製是企業DNA不吃「低成本鴉片」【專訪】",
-      "summary": "（中央社記者江明晏台北20日電）全球穿戴品牌Garmin在全球布局十多個製造據點，台灣卻掌握高達9成產值；繼台南擴廠後，Garmin近一年又在台中購地買廠，除因應新店寶高、林口廠區空間不足，也開發客製化檢測設備、供應全球工廠。",
-      "link": "https://www.cna.com.tw/news/afe/202612200035.aspx",
-      "published": "2026-12-20T03:20:59+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "台南強化麻豆區治水　海埔中排抽水站拚汛期運作",
-      "summary": "（中央社記者楊思瑞台南20日電）台南市政府獲經濟部水利署經費補助，推動麻豆區海埔中排抽水站治理工程，台南市長黃偉哲今天視察工程進度，要求明年汛期前優先完成2部抽水機組設置，強化區域排洪能力。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200031.aspx",
-      "published": "2026-12-20T03:00:50+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "疑疲勞駕駛轎車失控撞進桃園店家  釀1人受傷",
-      "summary": "（中央社記者吳睿騏桃園20日電）桃園市警局桃園分局今天表示，19日凌晨0時許，桃園區國豐三街發生轎車撞入店家事故，造成1名用餐民眾受傷，駕駛酒測值為零，疑疲勞駕駛，肇事原因及責任將由警方調查釐清。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200030.aspx",
-      "published": "2026-12-20T02:57:48+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "新北等5縣市防低溫　今明下探10度",
-      "summary": "（中央社記者張雄風台北20日電）中央氣象署今天上午發布低溫特報，大陸冷氣團影響，天氣偏冷，今天至明天上午桃園局部地區有持續攝氏10度左右氣溫發生的機會，新北、新竹、苗栗及金門局部地區防10度左右氣溫。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200029.aspx",
-      "published": "2026-12-20T02:57:46+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "台北馬拉松周庭印全馬國內男子奪冠　張芷瑄蟬聯女子冠軍",
-      "summary": "（中央社記者陳容琛台北20日電）世界田徑總會金標籤認證的2026台北馬拉松今天在風雨中開跑，其中「印帝」周庭印以2小時21分鐘32秒拿下全程馬拉松國內男子組冠軍，而張芷瑄則蟬聯國內女子冠軍。",
-      "link": "https://www.cna.com.tw/news/aspt/202612200028.aspx",
-      "published": "2026-12-20T02:55:44+00:00",
       "category": "新聞",
       "image": "",
       "source": "中央社"
@@ -1186,33 +1528,6 @@
       "source": "品傳媒"
     },
     {
-      "title": "MLB持續支持驕傲之夜　惟場上禁穿特殊主題球衣",
-      "summary": "（中央社洛杉磯19日綜合外電報導）美國職棒大聯盟主席曼佛瑞德宣布，禁止各隊球員在「驕傲之夜」穿戴相關主題特製球衣帽，理由是先前豁免條款「適得其反」引發爭議，但聯盟仍鼓勵各隊舉辦慶祝活動。",
-      "link": "https://www.cna.com.tw/news/aspt/202612200027.aspx",
-      "published": "2026-12-20T02:44:41+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "AI病歷3秒終結護理交班與紀錄痛點  陳志鴻讚智慧醫療應用",
-      "summary": "（中央社記者陳婕翎台北20日電）總統府健康台灣推動委員會副召集人陳志鴻指出，智慧醫療是智慧國家引擎，以北榮AI病歷3秒終結護理交班與紀錄痛點，期勉醫界5年489億元善用深耕計畫活水，有助於醫療轉型。",
-      "link": "https://www.cna.com.tw/news/ahel/202612200026.aspx",
-      "published": "2026-12-20T02:30:39+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "電動機車銷售不如預期　經部擬提高汰舊換購補助",
-      "summary": "（中央社記者曾筠庭台北20日電）近年電動機車銷售表現不如預期，經濟部規劃116年至119年推動新一期電動機車補助計畫，除提高淘汰老舊燃油機車換購電動機車的補助金額，也將老舊電動機車汰換後換購新車納入補助範圍，並持續補助業者設置充換電設施及機車行低碳轉型，盼強化電動機車使用環境。",
-      "link": "https://www.cna.com.tw/news/afe/202612200024.aspx",
-      "published": "2026-12-20T02:16:35+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "新疆新增3例MERS確診、1人死亡！疾管署提升旅遊疫情警示 返國14天內須留意症狀 - PChome Online 新聞",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcmw1bHZFd0t2MzcwWGpLY3NRYzc3ZXNteUQwcVB5SjFxb0l0X3pVMEl5SXBuZllYRXdXVU14MjB1MjVMZjY2Z0Y1djJ1ckIxRnVkUVlsLUhUYnp6UzE3M1Y4VXlLRVJZM05Eb1NLU0V1Rml4cUpFem1CaVp3WHpzcFlDaFVEUzRp?oc=5\" target=\"_blank\">新疆新增3例MERS確診、1人死亡！疾管署提升旅遊疫情警示 返國14天內須留意症狀</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PChome Online 新聞</font>",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcmw1bHZFd0t2MzcwWGpLY3NRYzc3ZXNteUQwcVB5SjFxb0l0X3pVMEl5SXBuZllYRXdXVU14MjB1MjVMZjY2Z0Y1djJ1ckIxRnVkUVlsLUhUYnp6UzE3M1Y4VXlLRVJZM05Eb1NLU0V1Rml4cUpFem1CaVp3WHpzcFlDaFVEUzRp?oc=5",
@@ -1220,42 +1535,6 @@
       "category": "旅遊",
       "image": "",
       "source": "PChome Online 新聞"
-    },
-    {
-      "title": "法國民眾抗議生活成本高漲　耶誕前夕7萬人走上街頭",
-      "summary": "（中央社巴黎19日綜合外電報導）法國各地民眾持續抗議生活成本高漲，耶誕前夕購物週末再度走上街頭。當局透過法院禁令阻止並驅離群眾，內政部數據顯示全國抗議人數約7萬3000人，並有數百人遭逮捕。",
-      "link": "https://www.cna.com.tw/news/asoc/202612200015.aspx",
-      "published": "2026-12-20T01:00:14+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "喬丹實戰球衣裁片親簽卡拍出555萬美元　創他單人卡最高價",
-      "summary": "（中央社華盛頓19日綜合外電報導）「籃球大帝」喬丹（Michael Jordan）一張1997至98年Upper Deck Game Jersey系列親筆簽名實戰球衣裁片卡以555萬美元（約新台幣1.84億元）成交，創下這位NBA名人堂球星單人卡的最高成交價。",
-      "link": "https://www.cna.com.tw/news/aspt/202612200010.aspx",
-      "published": "2026-12-19T23:58:03+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "美國會通過NASA授權法案　促擴大美台太空合作",
-      "summary": "（中央社記者侯姿瑩華盛頓19日專電）美國國會通過「2026年美國國家航空暨太空總署（NASA）授權法案」，內容包括要求相關單位協調，尋求與台灣擴大民用太空領域合作。推動相關立法倡議的FAPA表示，台灣在先進製造領域的優勢，有助強化美國太空產業的供應鏈韌性。",
-      "link": "https://www.cna.com.tw/news/aipl/202612200009.aspx",
-      "published": "2026-12-19T23:37:01+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "最後一記反拍畫下句點　瓦林卡揮別24年職業網球生涯",
-      "summary": "（中央社日內瓦19日綜合外電報導）生涯拿下3座大滿貫金盃的41歲瑞士網球名將瓦林卡（Stan Wawrinka），今天在日內瓦Palexpo展覽中心展現「最後一記反拍」後，正式高掛球拍退休，結束24年的職業生涯。",
-      "link": "https://www.cna.com.tw/news/aspt/202612200007.aspx",
-      "published": "2026-12-19T23:03:56+00:00",
-      "category": "藝術",
-      "image": "",
-      "source": "中央社"
     },
     {
       "title": "新疆爆MERS＋3例、1死 列旅遊警示一級 - 中時新聞網",
@@ -1276,24 +1555,6 @@
       "source": "UDN"
     },
     {
-      "title": "PLG勇士擊敗領航猿  開季6連勝平隊史紀錄",
-      "summary": "（中央社記者陳容琛台北19日電）台灣職籃P.LEAGUE+ 台北富邦勇士今天靠著台裔球星車侑城攻下17分，搭配洋將克羅馬挹注20分，終場以86比78擊敗桃園璞園領航猿，勇奪開季6連勝追平隊史紀錄。",
-      "link": "https://www.cna.com.tw/news/aspt/202612190173.aspx",
-      "published": "2026-12-19T13:35:11+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "城市盃青少棒賽開打  李宏軒開轟助雲林東和勝場開張",
-      "summary": "（中央社記者謝靜雯台北19日電）2026年台北城市盃青少棒賽今天開打，雲林東和國中首戰不敵北市長安國中，第2戰與屏東恆春國中交手，靠著隊長李宏軒2分砲帶起攻勢，以6比0勝場開張。",
-      "link": "https://www.cna.com.tw/news/aspt/202612190172.aspx",
-      "published": "2026-12-19T13:26:07+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "睽違11年中國再爆MERS！新疆3確診1死 疾管署提升旅遊警示 - Yahoo新聞",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AJBVV95cUxNZXVrYnV1Zmd2dGFJSGdzXzJzR09NcFBwOWM4Zk5wTzQyWHVWZ2ExMFE0akVLYVRMR0NvYmJDZ0h0eG5EeEUwZTZVdkFieDY1Z1lJLW40LVBVTFlhMlpBbGtwUnM3UmxHc3dubktDUVF3dXdLaVpfR0oyakV3NXQ5VUZ1Vnl3dWFWMElhdVMwNUhLX1ZUTmdPcWh2VnZsU0c4dWtRS0ZtdXo1M1NldmxMTEIxWV96clE3NkRRUEZhVnNxdkROaUhsb0l0OHdwSExGV2U4WnYtdVAxNHhaSTluSW5WaFdPZHIzZU5LVUczYWpoNzRwMnYxVUllMkp4aXpIX1RBLTFWdXplOG9jbS0ycWtaR1dBQkR6ZXRMOU9MelpZcVczck9xamhQQmY3Zk9kMVItSmd6VVJEVFJBMzdqRjVEQkxBTDBvejk1NkhfS3dtaEhZVmROY1Mwb2s?oc=5\" target=\"_blank\">睽違11年中國再爆MERS！新疆3確診1死 疾管署提升旅遊警示</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo新聞</font>",
       "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNZXVrYnV1Zmd2dGFJSGdzXzJzR09NcFBwOWM4Zk5wTzQyWHVWZ2ExMFE0akVLYVRMR0NvYmJDZ0h0eG5EeEUwZTZVdkFieDY1Z1lJLW40LVBVTFlhMlpBbGtwUnM3UmxHc3dubktDUVF3dXdLaVpfR0oyakV3NXQ5VUZ1Vnl3dWFWMElhdVMwNUhLX1ZUTmdPcWh2VnZsU0c4dWtRS0ZtdXo1M1NldmxMTEIxWV96clE3NkRRUEZhVnNxdkROaUhsb0l0OHdwSExGV2U4WnYtdVAxNHhaSTluSW5WaFdPZHIzZU5LVUczYWpoNzRwMnYxVUllMkp4aXpIX1RBLTFWdXplOG9jbS0ycWtaR1dBQkR6ZXRMOU9MelpZcVczck9xamhQQmY3Zk9kMVItSmd6VVJEVFJBMzdqRjVEQkxBTDBvejk1NkhfS3dtaEhZVmROY1Mwb2s?oc=5",
@@ -1301,24 +1562,6 @@
       "category": "旅遊",
       "image": "",
       "source": "Yahoo新聞"
-    },
-    {
-      "title": "連任民眾黨主席　黃國昌：吹響迎向2028集結號角",
-      "summary": "（中央社記者王承中台北19日電）民眾黨今天舉行第3屆黨主席選舉投票，現任黨主席黃國昌勝出。黃國昌表示，今天的選舉結果，是台灣民眾黨正式吹響迎向2028、開創新局的集結號角；他會延續創黨主席柯文哲教導的科學、理性、務實精神，帶領戰鬥團隊向光前行、實現目標。",
-      "link": "https://www.cna.com.tw/news/aipl/202612190168.aspx",
-      "published": "2026-12-19T12:11:57+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "空軍學官：擾台共機「量減質變」　東部空域活動增",
-      "summary": "（中央社記者吳書緯台北19日電）針對中共軍機今年在台海周邊活動情況，國防院學官陳冠豪空軍中校分析，擾台共機的日常總量下降，施壓集中在少數特定日期，聯合戰備警巡的編組日趨多元，在台灣東部空域活動也明顯增加，呈現「量減質變」態樣。",
-      "link": "https://www.cna.com.tw/news/aipl/202612190166.aspx",
-      "published": "2026-12-19T11:45:53+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
     },
     {
       "title": "新疆發現3例不明原因肺炎個案...疾管署升旅遊疫情建議至第一級「注意」 - 工商時報",
@@ -1339,15 +1582,6 @@
       "source": "公視新聞"
     },
     {
-      "title": "國3北上轉國1車禍　電動車翻落邊坡冒煙2傷",
-      "summary": "（中央社記者魯鋼駿新竹市19日電）國道3號北上轉國道1號新竹系統交流道口今天下午發生追撞事故，造成1輛電動車翻落護欄外邊坡並冒煙，駕駛受傷送醫，另輛車駕駛手部受傷未送醫。",
-      "link": "https://www.cna.com.tw/news/asoc/202612190160.aspx",
-      "published": "2026-12-19T10:39:39+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "陳偉殷出書談挫折與堅持　全力支持自己的孩子打球",
       "summary": "（中央社記者邱祖胤台北19日電）已退役的旅美職棒球星陳偉殷今天在台北「博客來書店」舉行個人新書發表會，他並暢談職業生涯中的無助與堅持，也談到支持孩子打球的心路歷程。",
       "link": "https://www.cna.com.tw/news/acul/202612190147.aspx",
@@ -1357,28 +1591,10 @@
       "source": "中央社"
     },
     {
-      "title": "轉型正義8件教案獲獎　教育部與9大學商討推在地課程",
-      "summary": "（中央社記者吳書緯台北19日電）辜寬敏基金會今天舉辦「2026轉型正義教案徵選」頒獎典禮，8件教案作品獲獎。教育部常務次長朱俊彰表示，「國家轉型正義教育行動綱領」明年進入第2期，盼結合在地脈絡增進學習動機，目前與9所大學討論推出在地課程。",
-      "link": "https://www.cna.com.tw/news/aipl/202612190131.aspx",
-      "published": "2026-12-19T09:02:33+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "微軟加速導入後量子加密技術　因應AI威脅",
       "summary": "（中央社華盛頓18日綜合外電報導）美國國家安全局（NSA）警告，人工智慧（AI）技術突破對密碼學構成重大威脅後，微軟（Microsoft）今天表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。",
       "link": "https://www.cna.com.tw/news/aopl/202612190125.aspx",
       "published": "2026-12-19T08:40:20+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "賴總統：推AI新十大建設　智慧醫院提升智慧國力",
-      "summary": "（中央社記者沈佩瑤台北19日電）總統賴清德今天出席公立醫院協會研討會時表示，台灣共19家醫院入選全球最佳智慧醫院，未來應擴大為國家級動能；政府正推動AI新十大建設，智慧醫院就是智慧國力的一環。",
-      "link": "https://www.cna.com.tw/news/aipl/202612190122.aspx",
-      "published": "2026-12-19T08:06:13+00:00",
       "category": "新聞",
       "image": "",
       "source": "中央社"
@@ -1429,15 +1645,6 @@
       "source": "中央社"
     },
     {
-      "title": "基隆地院天花板藏催淚瓦斯彈　初步排除人為報復",
-      "summary": "（中央社記者沈如峰基隆19日電）昨天在地下室1樓天花板發現2顆催淚瓦斯彈的台灣基隆地方法院今天說，催淚瓦斯彈年代久遠，且發現地點是非開放公共空間，初步排除人為蓄意報復可能，已由政風室調查釐清。",
-      "link": "https://www.cna.com.tw/news/asoc/202612190098.aspx",
-      "published": "2026-12-19T06:23:20+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "新疆爆發MERS疫情！3人確診1死　疾管署急升旅遊警示 | 生活 | CTWANT - CTWANT",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGZUNvbTF6dm1PWHB5TUlGbVFlY2FUWUlRNnpxR3NReXhFRWgzLWp4dkJZLUFfOFV1ZlZyRUZQRkR3SEF6aC01Skt5cmVydDjSAVRBVV95cUxPWlp5VG1sbkRsQjRZNkxodGd3b2FwLXNLUlZkWmRJYnRhX09DTmY2cXdWUmZWb1pRVm12VjRnWnUwdXhMSHdIOWtscUViQTlnVlV6MlQ?oc=5\" target=\"_blank\">新疆爆發MERS疫情！3人確診1死　疾管署急升旅遊警示 | 生活 | CTWANT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CTWANT</font>",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGZUNvbTF6dm1PWHB5TUlGbVFlY2FUWUlRNnpxR3NReXhFRWgzLWp4dkJZLUFfOFV1ZlZyRUZQRkR3SEF6aC01Skt5cmVydDjSAVRBVV95cUxPWlp5VG1sbkRsQjRZNkxodGd3b2FwLXNLUlZkWmRJYnRhX09DTmY2cXdWUmZWb1pRVm12VjRnWnUwdXhMSHdIOWtscUViQTlnVlV6MlQ?oc=5",
@@ -1465,15 +1672,6 @@
       "source": "東森新聞"
     },
     {
-      "title": "近9旬婦闖國道連遭2車碾斃　嘉義地檢署相驗為意外",
-      "summary": "（中央社記者黃國芳嘉義市19日電）近9旬吳姓婦人昨天不明原因闖入國道3號北上嘉義縣竹崎鄉路段被2車碾斃，台灣嘉義地方檢察署會同法醫相驗，死者全身碾壓傷及骨折、頭頸部開放性創傷死亡，死亡方式為意外。",
-      "link": "https://www.cna.com.tw/news/asoc/202612190087.aspx",
-      "published": "2026-12-19T05:32:56+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "中國新疆爆發MERS！3人確診1死亡 疾管署升級旅遊疫情警示 - Newtalk新聞",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzeHllLVR5ZUE4R1dsWi1ELVVqNFkyeFpDMVkyZXV2ZkhaempremRpaHJYaHgtYm9oRG1fb0ZlbDNtQVlLWW1yODVUTHEzeXVMQlVDbUlYMDhvU2c?oc=5\" target=\"_blank\">中國新疆爆發MERS！3人確診1死亡 疾管署升級旅遊疫情警示</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newtalk新聞</font>",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzeHllLVR5ZUE4R1dsWi1ELVVqNFkyeFpDMVkyZXV2ZkhaempremRpaHJYaHgtYm9oRG1fb0ZlbDNtQVlLWW1yODVUTHEzeXVMQlVDbUlYMDhvU2c?oc=5",
@@ -1490,15 +1688,6 @@
       "category": "旅遊",
       "image": "",
       "source": "台視新聞網"
-    },
-    {
-      "title": "新北某幼兒園拍畢業照遭伸狼爪　攝影師涉猥褻已羈押【獨家】",
-      "summary": "（中央社記者黃旭昇新北19日電）新北市某國民小學附設幼兒園拍畢業照時，受委託的攝影師涉趁拍攝過程不當碰觸多名幼童私密部位，經教師機警察覺異狀通報家長及警方，檢方以涉妨害性自主罪嫌聲請羈押獲准。",
-      "link": "https://www.cna.com.tw/news/asoc/202612190079.aspx",
-      "published": "2026-12-19T04:56:37+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
     },
     {
       "title": "中國11年來再現MERS釀1死！疾管署升旅遊警示 傳播途徑、症狀一次看 - 民報",
@@ -1573,6 +1762,15 @@
       "source": "ETtoday健康雲"
     },
     {
+      "title": "冰島，中國人的旅遊新歡 - PChome Online 新聞",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPMkx0Tm1yb0d6ZVlFbTROU1Z4NWpXRlJXWkEzcjNLZU40c1JjUVZXX0xGVHhQS0x1VkVXakVibFRQY3ExcnRHUUJZOVdzUlV0aG9OREF2NmhrUEJ3eU43eFQxUE50X0k3UUVjTGFFR2V3NDZzWmpNTnJveGpxSnZPLXlQajlFOFhCWlE?oc=5\" target=\"_blank\">冰島，中國人的旅遊新歡</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PChome Online 新聞</font>",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMkx0Tm1yb0d6ZVlFbTROU1Z4NWpXRlJXWkEzcjNLZU40c1JjUVZXX0xGVHhQS0x1VkVXakVibFRQY3ExcnRHUUJZOVdzUlV0aG9OREF2NmhrUEJ3eU43eFQxUE50X0k3UUVjTGFFR2V3NDZzWmpNTnJveGpxSnZPLXlQajlFOFhCWlE?oc=5",
+      "published": "2026-12-19T01:21:07+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "PChome Online 新聞"
+    },
+    {
       "title": "繼委內瑞拉後川普預告古巴2年內迎戲劇性發展！｜川普經濟制裁施壓古巴「某些政權即將垮台」｜相隔11年中國再現MERS疫情！疾管署提升新疆旅遊疫情警示｜2026/12/19 中央社全球晚間新聞 - 中央社 CNA",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE95cG5fTUFxdlZXSGl4S1NCeUJieTNyQzRkYzFtbXRYM3FrZkF1dmxuTlBMQXpadlhCQ1ZrbmFiemhNd0dNTGZuaWV0dnpVOUZPeFpGa1NRejUxSWc?oc=5\" target=\"_blank\">繼委內瑞拉後川普預告古巴2年內迎戲劇性發展！｜川普經濟制裁施壓古巴「某些政權即將垮台」｜相隔11年中國再現MERS疫情！疾管署提升新疆旅遊疫情警示｜2026/12/19 中央社全球晚間新聞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中央社 CNA</font>",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95cG5fTUFxdlZXSGl4S1NCeUJieTNyQzRkYzFtbXRYM3FrZkF1dmxuTlBMQXpadlhCQ1ZrbmFiemhNd0dNTGZuaWV0dnpVOUZPeFpGa1NRejUxSWc?oc=5",
@@ -1616,6 +1814,15 @@
       "category": "文化",
       "image": "",
       "source": "中央社"
+    },
+    {
+      "title": "刷完卡就稱\"被盜刷\" 前立委與中國旅遊團捲旅宿詐騙糾紛 羅志明駁斥 - Yahoo新聞",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gJBVV95cUxPSjAtOTdSWXBGMEpJY2VVcGZLSjdqOUFhRjdQcjFSaW5HcTZjV2JGUTdSN19qQ2NENEZFdExJeElueWZaM1c5YUVmM0JxeDJCcFB2R3pSWDJUNUctOENqdjlheHZiR2ZkVU5WUi1vQU5Bdk5tWDdMSnBidTZlWDdrVUdqWldzQU9QM2Nndy1MeWNVQ3hWQmo5VXdvVS1TZXB5RkhFRXJOR1pzMk5xWGRlWGJHX2dCRDdPYUNCek9Yc0NmX2U0UmYtRmxxejBDdFlnMVB1QS1BY05RLURETTZFbXB2eVZGNFhNYVBfWnRXZXZ2Wk1BY2Y5elU2a3N4dmZEdVV0NXN6YmptYkJPSDRVcGVUQWxQRWxnd0pVaXJranQ5dGtyUHFNeDNzRzdzOXhnV3JjeHIxbW9iN0FyTWM1anZHY0NXdXQ0R0VvMXBremZsQTFubHcxUV81a3Z6NzNNS2VRWEVpZlJzTWpXbXN2dHA0X2w0Zw?oc=5\" target=\"_blank\">刷完卡就稱\"被盜刷\" 前立委與中國旅遊團捲旅宿詐騙糾紛 羅志明駁斥</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo新聞</font>",
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPSjAtOTdSWXBGMEpJY2VVcGZLSjdqOUFhRjdQcjFSaW5HcTZjV2JGUTdSN19qQ2NENEZFdExJeElueWZaM1c5YUVmM0JxeDJCcFB2R3pSWDJUNUctOENqdjlheHZiR2ZkVU5WUi1vQU5Bdk5tWDdMSnBidTZlWDdrVUdqWldzQU9QM2Nndy1MeWNVQ3hWQmo5VXdvVS1TZXB5RkhFRXJOR1pzMk5xWGRlWGJHX2dCRDdPYUNCek9Yc0NmX2U0UmYtRmxxejBDdFlnMVB1QS1BY05RLURETTZFbXB2eVZGNFhNYVBfWnRXZXZ2Wk1BY2Y5elU2a3N4dmZEdVV0NXN6YmptYkJPSDRVcGVUQWxQRWxnd0pVaXJranQ5dGtyUHFNeDNzRzdzOXhnV3JjeHIxbW9iN0FyTWM1anZHY0NXdXQ0R0VvMXBremZsQTFubHcxUV81a3Z6NzNNS2VRWEVpZlJzTWpXbXN2dHA0X2w0Zw?oc=5",
+      "published": "2026-12-18T09:25:40+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "Yahoo新聞"
     },
     {
       "title": "法國凱布朗利博物館國寶級雕像　屏東縣立美術館展出",
@@ -1717,24 +1924,6 @@
       "source": "中央社"
     },
     {
-      "title": "印度女演員分享中國旅行所見所感：淩晨壹點的中國這麽安全！ - 風火輪傳媒有限公司",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9jY2pUOXMzVV9Rdl9uT1o4dGU0R3JtNm43bDBPX21DaUlXWXhfZ0dadGgtWjlkYVRTcVBCT0FLUVdNck8xV1NBMkItY0hERlZiSVBuRnpiU0RQR3I5V0lPakgxbWxZWm51c2RPZ0FwSl84amRV?oc=5\" target=\"_blank\">印度女演員分享中國旅行所見所感：淩晨壹點的中國這麽安全！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">風火輪傳媒有限公司</font>",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jY2pUOXMzVV9Rdl9uT1o4dGU0R3JtNm43bDBPX21DaUlXWXhfZ0dadGgtWjlkYVRTcVBCT0FLUVdNck8xV1NBMkItY0hERlZiSVBuRnpiU0RQR3I5V0lPakgxbWxZWm51c2RPZ0FwSl84amRV?oc=5",
-      "published": "2026-12-17T12:20:57+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "風火輪傳媒有限公司"
-    },
-    {
-      "title": "藝術展會聯手攝影博覽會  2027年登場秀多元創作能量",
-      "summary": "（中央社記者王寶兒台北17日電）ONE ART Taipei藝術展會首度聯手Photo ONE攝影博覽會，2027年1月同步展出，可讓觀眾一次飽覽海內外77家藝廊精選作品。台南新藝獎也另有展區，展現在地藝術家能量。",
-      "link": "https://www.cna.com.tw/news/acul/202612170334.aspx",
-      "published": "2026-12-17T11:55:53+00:00",
-      "category": "藝術",
-      "image": "",
-      "source": "中央社"
-    },
-    {
       "title": "印度女星在華旅遊大開眼界 驚嘆治安極好：凌晨女仔敢獨自踩單車 - 香港01",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyANBVV95cUxOWmNtNHlIM0s0YWtXVm9CLVBfWDk4OWZFUUIxQVk1VWNJeDgtQkNzbk5vRzJIM3VNMnQ4dURLNXdkeVNRTHFLWUFBR1lnRndfdzlNNklCalJScGdzQ0N0RGdHTnFmdzhnaDNlaXRZekE2MDBjcVBkenlFOW45RDRiOFZEd1V0YzM3aVdkeDFfU2wzWk1mNmVlS3JTSV94MVpjVmVYM1B4R19JM05mVzZNZWFJUUFSS3RXYzFiUFQ5dkpZVEV1NHdUVnl0Mk1XaDBnckhsYU9EMTBMalB5Um5ZMThwTFY3Mmdmbk53N0MxQlVIQjJ2Ym1TSWpHSGJmbFBJWVl0dWZQVVd1ckM4aWFCcmNsV0lBMDhPb3JEVk9MYmlyTF9UY1JTeDlRQzZvSTNiOTJaVS1FMnNvb09XVmtodlBHVkJ3STNOdVRaalkxNnZVOFctRVdsdGNWVnR1Vnl0NGlKV0VsTnRUWTlOXzlKTzE0YWl0c3NhajNJLWx3SGZMR2dsNUswMXBWcmptUVB6OUg3eWtLeDhvbElIWThSaUtGSXRRbU1lYWFjWFZ4NldmYUFQc0Ntc0YtRUxjM0pfS2pBb0RLNkk?oc=5\" target=\"_blank\">印度女星在華旅遊大開眼界 驚嘆治安極好：凌晨女仔敢獨自踩單車</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港01</font>",
       "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOWmNtNHlIM0s0YWtXVm9CLVBfWDk4OWZFUUIxQVk1VWNJeDgtQkNzbk5vRzJIM3VNMnQ4dURLNXdkeVNRTHFLWUFBR1lnRndfdzlNNklCalJScGdzQ0N0RGdHTnFmdzhnaDNlaXRZekE2MDBjcVBkenlFOW45RDRiOFZEd1V0YzM3aVdkeDFfU2wzWk1mNmVlS3JTSV94MVpjVmVYM1B4R19JM05mVzZNZWFJUUFSS3RXYzFiUFQ5dkpZVEV1NHdUVnl0Mk1XaDBnckhsYU9EMTBMalB5Um5ZMThwTFY3Mmdmbk53N0MxQlVIQjJ2Ym1TSWpHSGJmbFBJWVl0dWZQVVd1ckM4aWFCcmNsV0lBMDhPb3JEVk9MYmlyTF9UY1JTeDlRQzZvSTNiOTJaVS1FMnNvb09XVmtodlBHVkJ3STNOdVRaalkxNnZVOFctRVdsdGNWVnR1Vnl0NGlKV0VsTnRUWTlOXzlKTzE0YWl0c3NhajNJLWx3SGZMR2dsNUswMXBWcmptUVB6OUg3eWtLeDhvbElIWThSaUtGSXRRbU1lYWFjWFZ4NldmYUFQc0Ntc0YtRUxjM0pfS2pBb0RLNkk?oc=5",
@@ -1742,42 +1931,6 @@
       "category": "旅遊",
       "image": "",
       "source": "香港01"
-    },
-    {
-      "title": "天染工坊展創作協作精神　成果登工藝之夢特展",
-      "summary": "（中央社記者王寶兒台北17日電）工藝家陳景林和馬毓秀創立天染工坊，長年深耕纖維藝術，也建立台灣第一套天然染色資料庫，他們今年獲得台灣工藝獎協作獎肯定，其出版品與作品將在「2026工藝之夢」特展展出。",
-      "link": "https://www.cna.com.tw/news/acul/202612170316.aspx",
-      "published": "2026-12-17T11:14:14+00:00",
-      "category": "藝術",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "以文學連結宜蘭在地　飯店業者盼閱讀讓旅行變得不同",
-      "summary": "（中央社記者邱祖胤台北17日電）礁溪老爺酒店連續2年舉辦「閱讀與旅行」系列講座，今年最後一場、由樂評人焦元溥主講，將於18日登場。礁溪老爺酒店總經理唐伯川接受專訪表示，希望透過閱讀讓旅行變得不同。",
-      "link": "https://www.cna.com.tw/news/acul/202612170265.aspx",
-      "published": "2026-12-17T09:41:26+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "「航海王」交響音樂會　2027年3月台北小巨蛋登場",
-      "summary": "（中央社記者趙靜瑜台北17日電）動畫「航海王」交響音樂會2027年3月首度在台北小巨蛋演出，以全新編排重返舞台，聚焦「和之國」、「蛋頭島」與「艾爾巴夫」篇章，以交響樂團演奏搭配銀幕，重現經典畫面。",
-      "link": "https://www.cna.com.tw/news/acul/202612170256.aspx",
-      "published": "2026-12-17T09:23:06+00:00",
-      "category": "藝術",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "陸客不去日本了！中國遊客改去1國家「衝上1903萬人次」：自由行好玩， 美食多年輕人很愛去 - 風傳媒",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3dy05dFdfdTFwY0FUcXBadnhzR05SaXF6RUt5RDBkNHh0REhxVU5zNkIyZjIxcG9vNWFLa01SWGNGQ1RNQTFPYmtFdlhPc3lm?oc=5\" target=\"_blank\">陸客不去日本了！中國遊客改去1國家「衝上1903萬人次」：自由行好玩， 美食多年輕人很愛去</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">風傳媒</font>",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3dy05dFdfdTFwY0FUcXBadnhzR05SaXF6RUt5RDBkNHh0REhxVU5zNkIyZjIxcG9vNWFLa01SWGNGQ1RNQTFPYmtFdlhPc3lm?oc=5",
-      "published": "2026-12-17T05:56:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "風傳媒"
     },
     {
       "title": "台積電、三星電子齊加碼德州　打造美國半導體製造重鎮",
@@ -1834,15 +1987,6 @@
       "source": "中央社"
     },
     {
-      "title": "台網紅拍藏服寫真遭轟「文化挪用」道歉捐款 逆風網友搬出和服、旗袍反問1問題 - 鏡週刊Mirror Media",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5weXk4RGMxWlBRUXJaOFV2d2FQVW5paEw5ZXJqdVI1SDdMdFVrWUlPcmhNcm8wa3J4MlZWeUVjSi1zVldVeUdPQUNjaHlXOXl2eFFWbXNJd2hENTQ?oc=5\" target=\"_blank\">台網紅拍藏服寫真遭轟「文化挪用」道歉捐款 逆風網友搬出和服、旗袍反問1問題</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鏡週刊Mirror Media</font>",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5weXk4RGMxWlBRUXJaOFV2d2FQVW5paEw5ZXJqdVI1SDdMdFVrWUlPcmhNcm8wa3J4MlZWeUVjSi1zVldVeUdPQUNjaHlXOXl2eFFWbXNJd2hENTQ?oc=5",
-      "published": "2026-12-16T23:40:00+00:00",
-      "category": "文化",
-      "image": "",
-      "source": "鏡週刊Mirror Media"
-    },
-    {
       "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
       "summary": "（中央社聖保羅16日綜合外電報導）當前碳市場因專案延遲而無法如期交付碳抵換額度屢見不鮮，但巴西碳移除新創公司Mombak逆勢宣布，比原定時程提前整整兩年，全數交付完一級方程式賽車隊麥拉倫所簽約購買的碳權。",
       "link": "https://www.cna.com.tw/news/ait/202612170009.aspx",
@@ -1861,15 +2005,6 @@
       "source": "中央社"
     },
     {
-      "title": "刷完卡就稱「被盜刷」 前立委與中國旅遊團捲旅宿詐騙糾紛 - 民視新聞網",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWM1lOckt3ZmV0cVROZENaNERZZU1hdktxNlktUVpJZEJrYjhVY3NSbk9ibmNHeTNmYnZjX0ltSVVjODZRQVFxUFBOR0o5VXBmZWt1Tm1nSVpwakYta1Jkag?oc=5\" target=\"_blank\">刷完卡就稱「被盜刷」 前立委與中國旅遊團捲旅宿詐騙糾紛</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">民視新聞網</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWM1lOckt3ZmV0cVROZENaNERZZU1hdktxNlktUVpJZEJrYjhVY3NSbk9ibmNHeTNmYnZjX0ltSVVjODZRQVFxUFBOR0o5VXBmZWt1Tm1nSVpwakYta1Jkag?oc=5",
-      "published": "2026-12-16T10:15:50+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "民視新聞網"
-    },
-    {
       "title": "才喊暫時放下司法仇恨！陳佩琪談上海地鐵「4字」再槓賴清德 - 自由時報",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBQcnpNQ2NILUp4YTFVUWdCLVhGblpUN2lqTmdsbnFNVDM2R3RRNWZYTjBVaEJGTVRsTGZzWG1hM1FvQ25DdXd2N2dSVXZvLU1jaGRveWdSUEhmZ0ZZT2VKbl9GbUIta0dYZHfSAW9BVV95cUxQdkprX01ETXo4aXVrbTJzTFVjQmtvLXpPSGd3THFDZjNqOExOS1lYZlFyRmNVYnRmTnJiVnMtMWhlTkpWZF9sZGhTMXdrY0tKVWNaUVUwV2VuRWNSaEFtS0hqRHJQd1F5OXVDdXZmSU0?oc=5\" target=\"_blank\">才喊暫時放下司法仇恨！陳佩琪談上海地鐵「4字」再槓賴清德</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">自由時報</font>",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQcnpNQ2NILUp4YTFVUWdCLVhGblpUN2lqTmdsbnFNVDM2R3RRNWZYTjBVaEJGTVRsTGZzWG1hM1FvQ25DdXd2N2dSVXZvLU1jaGRveWdSUEhmZ0ZZT2VKbl9GbUIta0dYZHfSAW9BVV95cUxQdkprX01ETXo4aXVrbTJzTFVjQmtvLXpPSGd3THFDZjNqOExOS1lYZlFyRmNVYnRmTnJiVnMtMWhlTkpWZF9sZGhTMXdrY0tKVWNaUVUwV2VuRWNSaEFtS0hqRHJQd1F5OXVDdXZmSU0?oc=5",
@@ -1877,15 +2012,6 @@
       "category": "旅遊",
       "image": "",
       "source": "自由時報"
-    },
-    {
-      "title": "出國不去日泰韓！台灣人湧入1便宜國家「小吃平價美景震撼、行程豐富多元」： 自助跟團都好玩 - 風傳媒",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSaWFNZ2ZfNE9nMkpPd04yTUMzVE9nX1FaWnA2Z3hTbWs2THF4X3ljako5OEx0SDJnSHRxNl8td1dod3BRSTN2MXRMcF9mRFhf?oc=5\" target=\"_blank\">出國不去日泰韓！台灣人湧入1便宜國家「小吃平價美景震撼、行程豐富多元」： 自助跟團都好玩</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">風傳媒</font>",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSaWFNZ2ZfNE9nMkpPd04yTUMzVE9nX1FaWnA2Z3hTbWs2THF4X3ljako5OEx0SDJnSHRxNl8td1dod3BRSTN2MXRMcF9mRFhf?oc=5",
-      "published": "2026-12-16T06:58:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "風傳媒"
     },
     {
       "title": "圖解》何時開放上海居民到台北市旅遊？國台辦釋出5字通關密語，原來善意還在 | 楊騰凱 | 新聞 - 風傳媒",
@@ -1942,13 +2068,13 @@
       "source": "世界新聞網"
     },
     {
-      "title": "刷完卡就稱「被盜刷」 前立委與中國旅遊團捲入旅宿詐騙糾紛 - 自由時報",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5aNXAwemNCTTBNdnh6T0c3b0xKdkpQdjF2ZGhVclJhMERXT085bGlkNmlmQlozS1ItN1pmb1FBYm8tcEtOUWEyVWRHRFRVWDk5a3VRWWJqMVZySlBfLXZWZWEzSlZuNFlscFHSAW9BVV95cUxPeGhfNTZqRzBTYVVVam8xa3lpcVVyR3l2MGUtcTNmaVhRNWNZdGhBZVVVVjRYODI3VVJEeVk1RlJuSFhTeTdINlRyR3d5YU5MMWtHU3EtaEJDTHFHZWxJU2YyNFlsVXlYYThMdkJqbms?oc=5\" target=\"_blank\">刷完卡就稱「被盜刷」 前立委與中國旅遊團捲入旅宿詐騙糾紛</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">自由時報</font>",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aNXAwemNCTTBNdnh6T0c3b0xKdkpQdjF2ZGhVclJhMERXT085bGlkNmlmQlozS1ItN1pmb1FBYm8tcEtOUWEyVWRHRFRVWDk5a3VRWWJqMVZySlBfLXZWZWEzSlZuNFlscFHSAW9BVV95cUxPeGhfNTZqRzBTYVVVam8xa3lpcVVyR3l2MGUtcTNmaVhRNWNZdGhBZVVVVjRYODI3VVJEeVk1RlJuSFhTeTdINlRyR3d5YU5MMWtHU3EtaEJDTHFHZWxJU2YyNFlsVXlYYThMdkJqbms?oc=5",
+      "title": "刷完卡就稱「被盜刷」 前立委與中國旅遊團捲入旅宿詐騙糾紛 - Yahoo新聞",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggNBVV95cUxQOGZSSUlzMV9FRUVCcTNCM1BfMzFCa1lHMXExVElVWmlnSzVHc0t0eF9IVUNwbTF5cGl3a3RCWWtBeG4xZkJZa2lOTzNhLXhFdHlzak1HZTV2WDhWbmRQeHQwNnVQSjNVV0lMblpaX212cHYyYXNzV0NWaW41cnVJbXVvRWkwNWxJcjVkZDdxWDVMZHlVZmluMjZmNlVZYVgyLXRra1U2emNEVk92LWp1dlQ5VGM4eUQ4ekpFVk5sbkh2aThvaHNyYW5aWElwNU5icHhSdDNtZC1LZk1nM1RteDRsZk1EUG1ob00zOWpnd1VLc2o1VU5yNkVCY2x2Q01VTmJ3R19Bem9UbktIY3BKQTlncWFwclJVVGI3SFQydWZGN2JrYTVDWWo4MkhKdlhUaEUyOElWTDZfSkhXcjZXMmg2WFBxU0xjN1hiYXg3OUJNaUJCWVJYajNFMlc5XzZfd1dDLVdYdEZXWWphWGZIb05sTzFzdW1oUFpiTzhOWTRiUQ?oc=5\" target=\"_blank\">刷完卡就稱「被盜刷」 前立委與中國旅遊團捲入旅宿詐騙糾紛</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo新聞</font>",
+      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQOGZSSUlzMV9FRUVCcTNCM1BfMzFCa1lHMXExVElVWmlnSzVHc0t0eF9IVUNwbTF5cGl3a3RCWWtBeG4xZkJZa2lOTzNhLXhFdHlzak1HZTV2WDhWbmRQeHQwNnVQSjNVV0lMblpaX212cHYyYXNzV0NWaW41cnVJbXVvRWkwNWxJcjVkZDdxWDVMZHlVZmluMjZmNlVZYVgyLXRra1U2emNEVk92LWp1dlQ5VGM4eUQ4ekpFVk5sbkh2aThvaHNyYW5aWElwNU5icHhSdDNtZC1LZk1nM1RteDRsZk1EUG1ob00zOWpnd1VLc2o1VU5yNkVCY2x2Q01VTmJ3R19Bem9UbktIY3BKQTlncWFwclJVVGI3SFQydWZGN2JrYTVDWWo4MkhKdlhUaEUyOElWTDZfSkhXcjZXMmg2WFBxU0xjN1hiYXg3OUJNaUJCWVJYajNFMlc5XzZfd1dDLVdYdEZXWWphWGZIb05sTzFzdW1oUFpiTzhOWTRiUQ?oc=5",
       "published": "2026-12-15T22:11:47+00:00",
       "category": "旅遊",
       "image": "",
-      "source": "自由時報"
+      "source": "Yahoo新聞"
     },
     {
       "title": "紐約時報擴大與Google合作　授權AI產品使用新聞內容",
@@ -2023,24 +2149,6 @@
       "source": "世界新聞網"
     },
     {
-      "title": "昔核試基地成無人機實驗室　衛星照揭中國空戰布局",
-      "summary": "（中央社台北15日綜合外電報導）中國65年多前為發展核武而建的新疆馬蘭空軍基地，如今成了繁忙的無人機實驗室。衛星影像顯示，中國軍方不只投資廉價無人機，也押注可望徹底改變戰爭型態的新一代先進無人機。",
-      "link": "https://www.cna.com.tw/news/ait/202612150157.aspx",
-      "published": "2026-12-15T06:31:06+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "華爾街日報：美擬升高赴中旅遊警示 逼北京釋放在押公民 - 世界新聞網",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pVER4QU03NnpmdDRiNzFiRy03a0t2eVZZZVdCWk9KdFVzRl93UzZmaGZBQ0RDMWVOZ2d6cGdWaWpaTHFvNThSaVNoLTUtWWU2S1E5WEhZVHZpYWg4dnhzcHZxSVZKWG_SAWdBVV95cUxOaVREeEFNNzZ6ZnQ0YjcxYkctN2tLdnlWWWVXQlpPSnRVc0Zfd1M2ZmhmQUNEQzFlTmdnenBnVmlqWkxxbzU4UmlTaC01LVllNktROVhIWVR2aWFoOHZ4c3B2cUlWSlhv?oc=5\" target=\"_blank\">華爾街日報：美擬升高赴中旅遊警示 逼北京釋放在押公民</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">世界新聞網</font>",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pVER4QU03NnpmdDRiNzFiRy03a0t2eVZZZVdCWk9KdFVzRl93UzZmaGZBQ0RDMWVOZ2d6cGdWaWpaTHFvNThSaVNoLTUtWWU2S1E5WEhZVHZpYWg4dnhzcHZxSVZKWG_SAWdBVV95cUxOaVREeEFNNzZ6ZnQ0YjcxYkctN2tLdnlWWWVXQlpPSnRVc0Zfd1M2ZmhmQUNEQzFlTmdnenBnVmlqWkxxbzU4UmlTaC01LVllNktROVhIWVR2aWFoOHZ4c3B2cUlWSlhv?oc=5",
-      "published": "2026-12-15T06:25:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "世界新聞網"
-    },
-    {
       "title": "同程旅行：第二十八屆哈爾濱冰雪大世界官宣開園，開園首周門票預訂熱度較去年同期增長超158% - TradingView",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5zMFRaRTZONC1KNVdWODNBUk8yUXJVU1JvdTlfbGhIQWJhRGdyeHd4bTVNaEM5b3ZpQjV3NWRBQmlNdlhRSlhzNXBPcnlYOGRTWVIwVzVxRlptNDFUdVhjcGpZblZiUVFkWXc?oc=5\" target=\"_blank\">同程旅行：第二十八屆哈爾濱冰雪大世界官宣開園，開園首周門票預訂熱度較去年同期增長超158%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zMFRaRTZONC1KNVdWODNBUk8yUXJVU1JvdTlfbGhIQWJhRGdyeHd4bTVNaEM5b3ZpQjV3NWRBQmlNdlhRSlhzNXBPcnlYOGRTWVIwVzVxRlptNDFUdVhjcGpZblZiUVFkWXc?oc=5",
@@ -2057,33 +2165,6 @@
       "category": "旅遊",
       "image": "",
       "source": "風傳媒"
-    },
-    {
-      "title": "蘋果因隱私疑慮　無限期延後推出部分AI智慧手錶功能",
-      "summary": "（中央社加州古柏迪諾14日綜合外電報導）彭博（Bloomberg News）今天引述蘋果公司（Apple）發言人說法報導，蘋果因擔憂隱私問題，決定無限期延後在智慧手錶推出以人工智慧（AI）為基礎的聆聽及對話分析功能。",
-      "link": "https://www.cna.com.tw/news/ait/202612150098.aspx",
-      "published": "2026-12-15T04:02:57+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "Google升級Gemini Live　變身代理人邊聊邊辦事",
-      "summary": "（中央社記者吳家豪台北15日電）繼Meta在台灣推出人工智慧（AI）代理工具Muse後，Google今天宣布為多模態AI助理Gemini Live帶來史上最大幅度的升級，從過去「回答問題的好幫手」變成「幫你把事情辦妥的代理人」，不僅能預先設想用戶需求、同時處理多項任務，甚至能在用戶結束通話後繼續執行，並在有新進度時主動回報。",
-      "link": "https://www.cna.com.tw/news/ait/202612150094.aspx",
-      "published": "2026-12-15T03:53:49+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
-    },
-    {
-      "title": "蘋果衝刺服務營收　iCloud+訂閱在台納入影音與遊戲",
-      "summary": "（中央社記者吳家豪台北15日電）訂閱服務逐漸走進生活，如何充實內容吸引更多消費者，成為各業者的必修課題。蘋果公司（Apple）今天宣布擴大台灣的iCloud+訂閱服務，即日起台灣訂戶可透過現有訂閱使用影音服務Apple TV、遊戲服務Apple Arcade和無廣告電台Apple Music Select，無須額外付費。",
-      "link": "https://www.cna.com.tw/news/ait/202612150076.aspx",
-      "published": "2026-12-15T03:25:11+00:00",
-      "category": "新聞",
-      "image": "",
-      "source": "中央社"
     },
     {
       "title": "美擬提升中國旅遊警示 施壓北京釋囚 - 自由時報",
@@ -2167,15 +2248,6 @@
       "source": "巴士的報"
     },
     {
-      "title": "討論牆 | 赴中國旅遊有「禁團令」？ 梁文傑：只禁旅行社公開攬客，允許個人組團 - LINE TODAY",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aRDJNMHFRV3F0Y2o0MWpwZkxNMzhEUkFTUWhNY0VDOFU4YUZmV2xVUzExVDNWZ0xodko3QU4xWUJwRll5dENNeHZrUm9LOVZ6NExDSC16eE1KNlNYNU5ZdjB6YkE?oc=5\" target=\"_blank\">討論牆 | 赴中國旅遊有「禁團令」？ 梁文傑：只禁旅行社公開攬客，允許個人組團</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LINE TODAY</font>",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aRDJNMHFRV3F0Y2o0MWpwZkxNMzhEUkFTUWhNY0VDOFU4YUZmV2xVUzExVDNWZ0xodko3QU4xWUJwRll5dENNeHZrUm9LOVZ6NExDSC16eE1KNlNYNU5ZdjB6YkE?oc=5",
-      "published": "2026-12-10T13:52:29+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "LINE TODAY"
-    },
-    {
       "title": "張家界(000430.SZ)：參股公司擬增加大庸古城公司提質改造資金投入 - TradingView",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE95aU9YZWRMYlV2RTAtZDI4TWNRUnF2NXR6NUNrQ1FfMmtJdW1tbEpLOGM3X3JXVG1CWTN6d04xbVpRaU05clVmd0V0N1ZteUFuNjhOMFpldGhVeFBIX1BYclpUYkE2NV8wS1E?oc=5\" target=\"_blank\">張家界(000430.SZ)：參股公司擬增加大庸古城公司提質改造資金投入</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95aU9YZWRMYlV2RTAtZDI4TWNRUnF2NXR6NUNrQ1FfMmtJdW1tbEpLOGM3X3JXVG1CWTN6d04xbVpRaU05clVmd0V0N1ZteUFuNjhOMFpldGhVeFBIX1BYclpUYkE2NV8wS1E?oc=5",
@@ -2212,6 +2284,15 @@
       "source": "Yahoo新聞"
     },
     {
+      "title": "圖解》申辦「3種大陸證件」會被取消台灣身分！梁文傑證實132人踩雷：「別為了小利，去做這種蠢事」 | 楊騰凱 | 新聞 - 風傳媒",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QSEdibGcyODFoc1EwY2QtT3YxUlBidmFNMG9nQVFZbWFld18xakdIZWc1ZnA1enRQTjVxanJUT0hXYTBtQ3dMb2JjTlBuUQ?oc=5\" target=\"_blank\">圖解》申辦「3種大陸證件」會被取消台灣身分！梁文傑證實132人踩雷：「別為了小利，去做這種蠢事」 | 楊騰凱 | 新聞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">風傳媒</font>",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QSEdibGcyODFoc1EwY2QtT3YxUlBidmFNMG9nQVFZbWFld18xakdIZWc1ZnA1enRQTjVxanJUT0hXYTBtQ3dMb2JjTlBuUQ?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "風傳媒"
+    },
+    {
       "title": "為何很多長輩退休都喜歡去中國旅遊？內行曝4大關鍵原因， 比日本韓國更有吸引力 - 風傳媒",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE54ZmRLS2x2ajBRdHI5M2xVZWhpeFpCVkhtaUlBZnN3b2Ywd1dlcl82aEhGdmI2TnVkRmVkUmRFTm11Nk1rSFFEMGd2SXduaVNi?oc=5\" target=\"_blank\">為何很多長輩退休都喜歡去中國旅遊？內行曝4大關鍵原因， 比日本韓國更有吸引力</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">風傳媒</font>",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54ZmRLS2x2ajBRdHI5M2xVZWhpeFpCVkhtaUlBZnN3b2Ywd1dlcl82aEhGdmI2TnVkRmVkUmRFTm11Nk1rSFFEMGd2SXduaVNi?oc=5",
@@ -2219,6 +2300,24 @@
       "category": "旅遊",
       "image": "",
       "source": "風傳媒"
+    },
+    {
+      "title": "金門旅遊必訪！上海近代特展延至12/30 - 大成報",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBDeUgyRWQ1aU9OSjg2WVJwUDBqbnRJNXdtYXl1UDVNZ1h0UDR1Vk12ZzhUSWNzYU9BSlMxbW9pX3pRa1M3V2pOeW9uRmp3ZVkzMWpCN0gyaExGcTRnLWRoaUliRG5xeTIweVNjcm1LcWU?oc=5\" target=\"_blank\">金門旅遊必訪！上海近代特展延至12/30</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">大成報</font>",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDeUgyRWQ1aU9OSjg2WVJwUDBqbnRJNXdtYXl1UDVNZ1h0UDR1Vk12ZzhUSWNzYU9BSlMxbW9pX3pRa1M3V2pOeW9uRmp3ZVkzMWpCN0gyaExGcTRnLWRoaUliRG5xeTIweVNjcm1LcWU?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "大成報"
+    },
+    {
+      "title": "上海人妻陪法男旅遊 見鏡頭驚呼「別被我老公看到」 - on.cc東網",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV0dWa2ZLU1BzZjFMcU43M0xycE9VWmhGLVNKc3hOQjY0R2VwU041NUlnTm12ai1ncklrS0dzX2lRdDYxd280amJCTlozczAtR3o4TENodDRIZFlGQmVVMkJJVU1xUnVoR2ZIQjZ3WTU4bjJPVTZXQXozdjNQR2wzUFVxcEVXX3NBYTR3?oc=5\" target=\"_blank\">上海人妻陪法男旅遊 見鏡頭驚呼「別被我老公看到」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">on.cc東網</font>",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV0dWa2ZLU1BzZjFMcU43M0xycE9VWmhGLVNKc3hOQjY0R2VwU041NUlnTm12ai1ncklrS0dzX2lRdDYxd280amJCTlozczAtR3o4TENodDRIZFlGQmVVMkJJVU1xUnVoR2ZIQjZ3WTU4bjJPVTZXQXozdjNQR2wzUFVxcEVXX3NBYTR3?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "on.cc東網"
     },
     {
       "title": "旅遊冷知識｜點解日本飛返香港要耐啲？天文台拆解航程差1小時真相！ - U Travel",
@@ -2239,22 +2338,13 @@
       "source": "www.hkcna.hk"
     },
     {
-      "title": "金門旅遊必訪！上海近代特展延至12/30 - 大成報",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBDeUgyRWQ1aU9OSjg2WVJwUDBqbnRJNXdtYXl1UDVNZ1h0UDR1Vk12ZzhUSWNzYU9BSlMxbW9pX3pRa1M3V2pOeW9uRmp3ZVkzMWpCN0gyaExGcTRnLWRoaUliRG5xeTIweVNjcm1LcWU?oc=5\" target=\"_blank\">金門旅遊必訪！上海近代特展延至12/30</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">大成報</font>",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDeUgyRWQ1aU9OSjg2WVJwUDBqbnRJNXdtYXl1UDVNZ1h0UDR1Vk12ZzhUSWNzYU9BSlMxbW9pX3pRa1M3V2pOeW9uRmp3ZVkzMWpCN0gyaExGcTRnLWRoaUliRG5xeTIweVNjcm1LcWU?oc=5",
-      "published": "2026-12-09T15:59:24+00:00",
+      "title": "養羊的爺爺 七彩的大地 雲南旅遊見聞 - g4.village.tw",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9WYjNzTl9NaDdZWnRSN3ptUThNMmhJVW1sQlk1d1hocEhNcjZ0Q1JZbEVXNzRtaEJaR3Z6M2RKc0dLSmQzTzhDekx6RlNiT0s2bjE0X3JtM1ZPVVRKQzZUOThvNjY0d3ZUQTVuMg?oc=5\" target=\"_blank\">養羊的爺爺 七彩的大地 雲南旅遊見聞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">g4.village.tw</font>",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WYjNzTl9NaDdZWnRSN3ptUThNMmhJVW1sQlk1d1hocEhNcjZ0Q1JZbEVXNzRtaEJaR3Z6M2RKc0dLSmQzTzhDekx6RlNiT0s2bjE0X3JtM1ZPVVRKQzZUOThvNjY0d3ZUQTVuMg?oc=5",
+      "published": "2026-12-09T15:38:24+00:00",
       "category": "旅遊",
       "image": "",
-      "source": "大成報"
-    },
-    {
-      "title": "中國海航控股低空經濟布局落地，景區文旅場景率先突圍 - BigGo 財經",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE90VHYwcC1YUF9HMWVZeDh0V1BFajU0NUFWVm5NQkFKRnU5bjF1SHVJLTdvSV9Fd2ZPTERscjh6QjJqTHlRTDFtTUo0ckt1TFBzZ3Z6UUhiSE96S0JKQ0N5MUZCYmVsZE5FTktuYWlVOHdMSFpNeF9RYkVR?oc=5\" target=\"_blank\">中國海航控股低空經濟布局落地，景區文旅場景率先突圍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo 財經</font>",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90VHYwcC1YUF9HMWVZeDh0V1BFajU0NUFWVm5NQkFKRnU5bjF1SHVJLTdvSV9Fd2ZPTERscjh6QjJqTHlRTDFtTUo0ckt1TFBzZ3Z6UUhiSE96S0JKQ0N5MUZCYmVsZE5FTktuYWlVOHdMSFpNeF9RYkVR?oc=5",
-      "published": "2026-12-09T14:55:00+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "BigGo 財經"
+      "source": "g4.village.tw"
     },
     {
       "title": "養羊的爺爺 七彩的大地 雲南旅遊見聞 - 新媒體經紀人",
@@ -2266,6 +2356,51 @@
       "source": "新媒體經紀人"
     },
     {
+      "title": "圖解》禁團令終於退場了？邱垂正釋出善意，民眾可委託旅行社出團遊大陸！國台辦收到訊號，盼取消「這2件事」 - 風傳媒",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DWERHQUdXajJ0d2QwSFgyX1gxNmZuZnhjUllQX1lnX2dpWnRkN0dfNTMwcGxHYk9nekNKVU5WOUQweUJ2bndIR2h6ZVQxZw?oc=5\" target=\"_blank\">圖解》禁團令終於退場了？邱垂正釋出善意，民眾可委託旅行社出團遊大陸！國台辦收到訊號，盼取消「這2件事」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">風傳媒</font>",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DWERHQUdXajJ0d2QwSFgyX1gxNmZuZnhjUllQX1lnX2dpWnRkN0dfNTMwcGxHYk9nekNKVU5WOUQweUJ2bndIR2h6ZVQxZw?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "風傳媒"
+    },
+    {
+      "title": "圖解》陸客來台露出曙光！國台辦釋出重磅試探訊號，要推動「這兩地」陸客到台灣自由行，這次台灣敢接招嗎？ - 風傳媒",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGczlfY3IyS3hCZU54OUNiSTN0RTJmamVXanNxVkdDRlIydndsam5JMUFsMzg0ZmJhTXVuQW1aRXdha3BmZ05GcmZ3Unh5QQ?oc=5\" target=\"_blank\">圖解》陸客來台露出曙光！國台辦釋出重磅試探訊號，要推動「這兩地」陸客到台灣自由行，這次台灣敢接招嗎？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">風傳媒</font>",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGczlfY3IyS3hCZU54OUNiSTN0RTJmamVXanNxVkdDRlIydndsam5JMUFsMzg0ZmJhTXVuQW1aRXdha3BmZ05GcmZ3Unh5QQ?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "風傳媒"
+    },
+    {
+      "title": "養羊的爺爺 七彩的大地 雲南旅遊見聞 - 民安救護車",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MdWl4V0lBcnpIaGhEaGVydllkTGNZQVZiOGxVVjM5RXdCckJ1cHp2REczNkJlZFRtNVZHdTR0eWpQRzJFTmRXM0pmd0VQT3pBTEVFbXJVVXFGT2V0SXVBRzhfb2tFZjQ?oc=5\" target=\"_blank\">養羊的爺爺 七彩的大地 雲南旅遊見聞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">民安救護車</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MdWl4V0lBcnpIaGhEaGVydllkTGNZQVZiOGxVVjM5RXdCckJ1cHp2REczNkJlZFRtNVZHdTR0eWpQRzJFTmRXM0pmd0VQT3pBTEVFbXJVVXFGT2V0SXVBRzhfb2tFZjQ?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "民安救護車"
+    },
+    {
+      "title": "新疆維吾爾自治區文旅廳確定12家景區為國家4A級旅遊景區 - 觀點網",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTUGJDejJnblhJeGc1UVRTM1M2cTY2bC11MlB5SmlKTDdjRmFhdzI2cFZnQVloX0JudUswdTlBaWFDNkFQYktlOWxLNzlDNjBmMWhISFJDX3hIX3ZraU52UWwtbGw?oc=5\" target=\"_blank\">新疆維吾爾自治區文旅廳確定12家景區為國家4A級旅遊景區</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">觀點網</font>",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTUGJDejJnblhJeGc1UVRTM1M2cTY2bC11MlB5SmlKTDdjRmFhdzI2cFZnQVloX0JudUswdTlBaWFDNkFQYktlOWxLNzlDNjBmMWhISFJDX3hIX3ZraU52UWwtbGw?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "觀點網"
+    },
+    {
+      "title": "中國海航控股低空經濟布局落地，景區文旅場景率先突圍 - BigGo 財經",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE90VHYwcC1YUF9HMWVZeDh0V1BFajU0NUFWVm5NQkFKRnU5bjF1SHVJLTdvSV9Fd2ZPTERscjh6QjJqTHlRTDFtTUo0ckt1TFBzZ3Z6UUhiSE96S0JKQ0N5MUZCYmVsZE5FTktuYWlVOHdMSFpNeF9RYkVR?oc=5\" target=\"_blank\">中國海航控股低空經濟布局落地，景區文旅場景率先突圍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo 財經</font>",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90VHYwcC1YUF9HMWVZeDh0V1BFajU0NUFWVm5NQkFKRnU5bjF1SHVJLTdvSV9Fd2ZPTERscjh6QjJqTHlRTDFtTUo0ckt1TFBzZ3Z6UUhiSE96S0JKQ0N5MUZCYmVsZE5FTktuYWlVOHdMSFpNeF9RYkVR?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "category": "財經",
+      "image": "",
+      "source": "BigGo 財經"
+    },
+    {
       "title": "去中國旅遊小心！出國新制9/1起實施「違規重罰50000元」？ 陸委會正式回應了 - 風傳媒",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE02Q2diZjhieE9DWXFCS1lzUGQtWnpUSm5Wek9LakFQVVJKVzhUWHN3YjhKSVZ4UEZ4cDhSTlFGNVVNT1FaSmktT2wxMlBOczc2?oc=5\" target=\"_blank\">去中國旅遊小心！出國新制9/1起實施「違規重罰50000元」？ 陸委會正式回應了</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">風傳媒</font>",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02Q2diZjhieE9DWXFCS1lzUGQtWnpUSm5Wek9LakFQVVJKVzhUWHN3YjhKSVZ4UEZ4cDhSTlFGNVVNT1FaSmktT2wxMlBOczc2?oc=5",
@@ -2273,6 +2408,15 @@
       "category": "旅遊",
       "image": "",
       "source": "風傳媒"
+    },
+    {
+      "title": "「甲亢哥」 IShowSpeed 生涯第二度前往中國旅遊！88 層無護欄高空流利中文問候粉絲吸破1400萬人朝聖 - 台灣達人秀TTshow",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE14c2dPWEdLVk54RGJranhZVHZTYl9wdjk2ZU9XOXU3bGdtelF5NFBrb0NPQnhlWVpENDY2OXRHU2s2cnAzSmpYUXVZSms?oc=5\" target=\"_blank\">「甲亢哥」 IShowSpeed 生涯第二度前往中國旅遊！88 層無護欄高空流利中文問候粉絲吸破1400萬人朝聖</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">台灣達人秀TTshow</font>",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14c2dPWEdLVk54RGJranhZVHZTYl9wdjk2ZU9XOXU3bGdtelF5NFBrb0NPQnhlWVpENDY2OXRHU2s2cnAzSmpYUXVZSms?oc=5",
+      "published": "2026-12-08T08:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "台灣達人秀TTshow"
     },
     {
       "title": "哈爾濱冰雪旅遊 向全球遊客發出冬日邀約 - 世界新聞網",
@@ -2291,15 +2435,6 @@
       "category": "旅遊",
       "image": "",
       "source": "星島頭條"
-    },
-    {
-      "title": "「甲亢哥」 IShowSpeed 生涯第二度前往中國旅遊！88 層無護欄高空流利中文問候粉絲吸破1400萬人朝聖 - 台灣達人秀TTshow",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE14c2dPWEdLVk54RGJranhZVHZTYl9wdjk2ZU9XOXU3bGdtelF5NFBrb0NPQnhlWVpENDY2OXRHU2s2cnAzSmpYUXVZSms?oc=5\" target=\"_blank\">「甲亢哥」 IShowSpeed 生涯第二度前往中國旅遊！88 層無護欄高空流利中文問候粉絲吸破1400萬人朝聖</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">台灣達人秀TTshow</font>",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14c2dPWEdLVk54RGJranhZVHZTYl9wdjk2ZU9XOXU3bGdtelF5NFBrb0NPQnhlWVpENDY2OXRHU2s2cnAzSmpYUXVZSms?oc=5",
-      "published": "2026-12-08T07:19:15+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "台灣達人秀TTshow"
     },
     {
       "title": "陸客不去日韓了！中國人改衝1地「暴增到3500萬人」，行程豐富便宜好玩、 台灣人也愛去 - 風傳媒",
@@ -2392,15 +2527,6 @@
       "source": "民視新聞網"
     },
     {
-      "title": "上海IELTS老師赴泰旅遊失聯 疑遭綁架曾訴「倒大霉了」 - 香港經濟日報HKET",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wJBVV95cUxNa0xTcnNISlZIdWpXTnJBeWVsWFJ3MGdzOFhDZlZZOFJsVm1YSHdrZ1dXYWR2Tlhaanlxby1MMC1NR3VxSEd4M1hkVnlrRmtXTlE4N2xsTk8wQjQtN0pxNnN6TktwTDBRbEVkWEFNWGpHUE9uQ2ZjaHA1ZXBwYVhYMlR5eTFXNS01SFk0dWplU0N3NGU3VHI4Q1ZzaTFRTV9hOWVjbVpGYlBwQ09OM1ZmdHRYemRwYlNCTUZnb09pTDRyZHFXaGt6NV95TUVDZ1JfUGZCSktscnROWHFjZ0NwQnBUMzdEYVBidDkyNTFKaW1BX1pJUnpNLUh6LTJRS2hFMUxEeGFDT3VSa3RRMFM3U2FDNEhiRmdKblpvd0lpNjR2SldHb2hVa1hDSDJJa015QkY5SGloa2c0VVRobjhHZTVKWG1zTUppT2pCSHYyMk0waGN5TEtCX0lVWGJfOTctbTVv?oc=5\" target=\"_blank\">上海IELTS老師赴泰旅遊失聯 疑遭綁架曾訴「倒大霉了」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港經濟日報HKET</font>",
-      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNa0xTcnNISlZIdWpXTnJBeWVsWFJ3MGdzOFhDZlZZOFJsVm1YSHdrZ1dXYWR2Tlhaanlxby1MMC1NR3VxSEd4M1hkVnlrRmtXTlE4N2xsTk8wQjQtN0pxNnN6TktwTDBRbEVkWEFNWGpHUE9uQ2ZjaHA1ZXBwYVhYMlR5eTFXNS01SFk0dWplU0N3NGU3VHI4Q1ZzaTFRTV9hOWVjbVpGYlBwQ09OM1ZmdHRYemRwYlNCTUZnb09pTDRyZHFXaGt6NV95TUVDZ1JfUGZCSktscnROWHFjZ0NwQnBUMzdEYVBidDkyNTFKaW1BX1pJUnpNLUh6LTJRS2hFMUxEeGFDT3VSa3RRMFM3U2FDNEhiRmdKblpvd0lpNjR2SldHb2hVa1hDSDJJa015QkY5SGloa2c0VVRobjhHZTVKWG1zTUppT2pCSHYyMk0waGN5TEtCX0lVWGJfOTctbTVv?oc=5",
-      "published": "2026-12-05T04:20:00+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "香港經濟日報HKET"
-    },
-    {
       "title": "影音／上海帥氣雅思教師泰國旅遊失蹤！ 失聯前驚傳求救「被盯上了」 - TVBS新聞",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3U0djOFlwV0Jic2ZZeW5sUUEyRDBONEJESDlNUWdWN21vZ2ZoWXpSX243YzVHcXM4QV9Tbi1keDFRUWJGRTF5WmlVdmgzc2s?oc=5\" target=\"_blank\">影音／上海帥氣雅思教師泰國旅遊失蹤！ 失聯前驚傳求救「被盯上了」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TVBS新聞</font>",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3U0djOFlwV0Jic2ZZeW5sUUEyRDBONEJESDlNUWdWN21vZ2ZoWXpSX243YzVHcXM4QV9Tbi1keDFRUWJGRTF5WmlVdmgzc2s?oc=5",
@@ -2417,6 +2543,24 @@
       "category": "旅遊",
       "image": "",
       "source": "LINE TODAY"
+    },
+    {
+      "title": "真的是工讀生？中國景區「偶裝扮大雕、吊掛活人」網苦笑：這就是體面工作 - 民視新聞網",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jYlNscVZtOFBpdFJnUVRobE9Hc2l2Z2FfMEVHYU5uWnlBbXFLX2NybXF2TXBpeWxmdGFndFI0WElkczFRNFZsWmIzcGNTeE9TVElWY3BZRTAyYk5kNlNTMQ?oc=5\" target=\"_blank\">真的是工讀生？中國景區「偶裝扮大雕、吊掛活人」網苦笑：這就是體面工作</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">民視新聞網</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jYlNscVZtOFBpdFJnUVRobE9Hc2l2Z2FfMEVHYU5uWnlBbXFLX2NybXF2TXBpeWxmdGFndFI0WElkczFRNFZsWmIzcGNTeE9TVElWY3BZRTAyYk5kNlNTMQ?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "民視新聞網"
+    },
+    {
+      "title": "中國景區「吊掛活人」攬客！網苦笑：這就是體面工作 - Yahoo新聞",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAJBVV95cUxNaUhucUxaRTB5Y3hYTmN4c0FvSFJTS0xzVzYtbDhPcjhNN3FPOGxnRUxnWUN6aVdoUV9wd3ZLXzYwOXo4RXFfeDMzMWxZU2RLSEdMTVRLZ0dPb0JzazZrTHc2ckVUTTc0QjRVN2E2MjB4UnZycUJkd3ZULW9ZZ2lwRklsMEJMNkE2X1FUU2NPLVo0OTFLZWhBNXZ4aGhXaTJ6M1l1SG1FSnVWazBZalJoS1ljV29QWHVfazlDbjVUTWM2TldzMDJKVUsxNFdFZ0Q5TWNoWFdGZUdCODNwcEt5b1B2enVwUmtMRHIwWHE2NklFN2lTMXRNY1ozZl93dGhOMXVkM3dJQmRLMTIxeVNPUjQ0aXVObm5nWGJ3eVJ6bDVJa2M0S0ItcGFXWGxDRlN4Q3pBdDZMN2oxaUZSMXF6UlREVjc4Slp5?oc=5\" target=\"_blank\">中國景區「吊掛活人」攬客！網苦笑：這就是體面工作</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo新聞</font>",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNaUhucUxaRTB5Y3hYTmN4c0FvSFJTS0xzVzYtbDhPcjhNN3FPOGxnRUxnWUN6aVdoUV9wd3ZLXzYwOXo4RXFfeDMzMWxZU2RLSEdMTVRLZ0dPb0JzazZrTHc2ckVUTTc0QjRVN2E2MjB4UnZycUJkd3ZULW9ZZ2lwRklsMEJMNkE2X1FUU2NPLVo0OTFLZWhBNXZ4aGhXaTJ6M1l1SG1FSnVWazBZalJoS1ljV29QWHVfazlDbjVUTWM2TldzMDJKVUsxNFdFZ0Q5TWNoWFdGZUdCODNwcEt5b1B2enVwUmtMRHIwWHE2NklFN2lTMXRNY1ozZl93dGhOMXVkM3dJQmRLMTIxeVNPUjQ0aXVObm5nWGJ3eVJ6bDVJa2M0S0ItcGFXWGxDRlN4Q3pBdDZMN2oxaUZSMXF6UlREVjc4Slp5?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
+      "category": "旅遊",
+      "image": "",
+      "source": "Yahoo新聞"
     },
     {
       "title": "赴中國大陸資訊登錄 從裁罰轉為輔導 安全管理與市場需求應並存！ - UDN",
@@ -2509,22 +2653,13 @@
       "source": "大公文匯網"
     },
     {
-      "title": "當選縣市長登陸第一人 陳玉珍赴北京見宋濤：爭取擴大陸客赴金旅遊 - UDN",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE14Y1k2WDBWbGM1eEJUM1plOHZ4UzNXZ2VTbXp5YjJxbGZqbldPVTQyeWFJaV9DUGFYdnFGWlhYT0RJc3NrT1gyQmlIR0RoLXpmbFln0gFYQVVfeXFMT3AtV0tWUjZqN05DTS13dFJuQ3M0bEFhV1F6LXduN1BsUjJBdFlwaGo1U1dIalVLQmdJV01MN1p6enUxb0xZRTVXQ2ZDTjkzb2t4RjhSMkYyVw?oc=5\" target=\"_blank\">當選縣市長登陸第一人 陳玉珍赴北京見宋濤：爭取擴大陸客赴金旅遊</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UDN</font>",
+      "title": "當選縣市長登陸第一人 陳玉珍赴北京見宋濤：爭取擴大陸客赴金旅遊 - udn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE14Y1k2WDBWbGM1eEJUM1plOHZ4UzNXZ2VTbXp5YjJxbGZqbldPVTQyeWFJaV9DUGFYdnFGWlhYT0RJc3NrT1gyQmlIR0RoLXpmbFln0gFYQVVfeXFMT3AtV0tWUjZqN05DTS13dFJuQ3M0bEFhV1F6LXduN1BsUjJBdFlwaGo1U1dIalVLQmdJV01MN1p6enUxb0xZRTVXQ2ZDTjkzb2t4RjhSMkYyVw?oc=5\" target=\"_blank\">當選縣市長登陸第一人 陳玉珍赴北京見宋濤：爭取擴大陸客赴金旅遊</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">udn</font>",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14Y1k2WDBWbGM1eEJUM1plOHZ4UzNXZ2VTbXp5YjJxbGZqbldPVTQyeWFJaV9DUGFYdnFGWlhYT0RJc3NrT1gyQmlIR0RoLXpmbFln0gFYQVVfeXFMT3AtV0tWUjZqN05DTS13dFJuQ3M0bEFhV1F6LXduN1BsUjJBdFlwaGo1U1dIalVLQmdJV01MN1p6enUxb0xZRTVXQ2ZDTjkzb2t4RjhSMkYyVw?oc=5",
       "published": "2026-11-30T08:00:00+00:00",
       "category": "旅遊",
       "image": "",
-      "source": "UDN"
-    },
-    {
-      "title": "金門準縣長陳玉珍訪北京 籲擴大中國人民金門旅遊、反映翔安機場噪音 - 自由時報",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBGcUZlMllLU3pkOUNoOTFTMG1TcEp3LXZyOEdWd3FXUE5yYjJIVG9CNS1rN3lJY0QxeGsyNlNNUVVxNDc2QVExR2p3RWVDLWpyNmNEUl9jaHRUSXh2azF5eFhISmRQcmthSWfSAW9BVV95cUxOaERyZEtmT2Q5akFhM3dBcGlqQ2hwa0FoYjJESm11djU3TDRBUUxwdnllRG5jUUgwNGFSX1RoWVRhckl3anprWndDczU0VTUyek1DdTNkVmZXekhONVJDYzR2X2ppSWNac1U0OUhvX1E?oc=5\" target=\"_blank\">金門準縣長陳玉珍訪北京 籲擴大中國人民金門旅遊、反映翔安機場噪音</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">自由時報</font>",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGcUZlMllLU3pkOUNoOTFTMG1TcEp3LXZyOEdWd3FXUE5yYjJIVG9CNS1rN3lJY0QxeGsyNlNNUVVxNDc2QVExR2p3RWVDLWpyNmNEUl9jaHRUSXh2azF5eFhISmRQcmthSWfSAW9BVV95cUxOaERyZEtmT2Q5akFhM3dBcGlqQ2hwa0FoYjJESm11djU3TDRBUUxwdnllRG5jUUgwNGFSX1RoWVRhckl3anprWndDczU0VTUyek1DdTNkVmZXekhONVJDYzR2X2ppSWNac1U0OUhvX1E?oc=5",
-      "published": "2026-11-30T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "自由時報"
+      "source": "udn"
     },
     {
       "title": "擁有800間客房的動物主題飯店北京親子旅遊新亮點- 兩岸 - 工商時報",
@@ -2642,141 +2777,6 @@
       "category": "旅遊",
       "image": "",
       "source": "風傳媒"
-    },
-    {
-      "title": "有片／獨旅上海遭司機性騷「摸一下奶子、本來想X妳」 女網紅：險出大事 - 鏡週刊Mirror Media",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE10Yjd5ejRIY0lQeDJBOERaTnpObnZNQXVDeVZ4RXhzUk1HVDYyLVhUYmJoV0FNNjhVeGR5c0VaWGtpQ1hrOF9DQjE2anl3dWNtX2dlZ0EwOGx4cWc?oc=5\" target=\"_blank\">有片／獨旅上海遭司機性騷「摸一下奶子、本來想X妳」 女網紅：險出大事</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鏡週刊Mirror Media</font>",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10Yjd5ejRIY0lQeDJBOERaTnpObnZNQXVDeVZ4RXhzUk1HVDYyLVhUYmJoV0FNNjhVeGR5c0VaWGtpQ1hrOF9DQjE2anl3dWNtX2dlZ0EwOGx4cWc?oc=5",
-      "published": "2026-11-23T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "鏡週刊Mirror Media"
-    },
-    {
-      "title": "陸客不去日韓了！中國人改衝「台灣1縣市」湧入破15萬人：景點特別美食多、 自由行便利 - 風傳媒",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ub3B0V1RxcWRhV3VuT1ZldjJHOXV0VDdTOUQwVWlUMmF6ZEZPYm44MVVUQnNMSnFRMS1VbExnbmFJbDNJTVRaRDBXckg5eG56?oc=5\" target=\"_blank\">陸客不去日韓了！中國人改衝「台灣1縣市」湧入破15萬人：景點特別美食多、 自由行便利</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">風傳媒</font>",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ub3B0V1RxcWRhV3VuT1ZldjJHOXV0VDdTOUQwVWlUMmF6ZEZPYm44MVVUQnNMSnFRMS1VbExnbmFJbDNJTVRaRDBXckg5eG56?oc=5",
-      "published": "2026-11-23T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "風傳媒"
-    },
-    {
-      "title": "北朝鮮・平壌國際マラソン大會 來年10月開催＝北京旅行會社 - 韓聯社",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9jQWNtRVdMazZER1hmaFZFOVdpc3dLY1ZpcmN3T2xLZ0ZCSEE0MzBxa3VwU3hwdGppRXMwSlNQZzN6V1NSZ1hlSUpVTGhKakRYYjA4cnoyTzl3T2tCMWFJU29ka3E4T0hfMEhzd0JlMDE5TDRaRm1sWg?oc=5\" target=\"_blank\">北朝鮮・平壌國際マラソン大會 來年10月開催＝北京旅行會社</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">韓聯社</font>",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jQWNtRVdMazZER1hmaFZFOVdpc3dLY1ZpcmN3T2xLZ0ZCSEE0MzBxa3VwU3hwdGppRXMwSlNQZzN6V1NSZ1hlSUpVTGhKakRYYjA4cnoyTzl3T2tCMWFJU29ka3E4T0hfMEhzd0JlMDE5TDRaRm1sWg?oc=5",
-      "published": "2026-11-22T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "韓聯社"
-    },
-    {
-      "title": "旅遊拍出「人生照片」！　情侶感動到提前結婚 | 國際 | CTWANT - CTWANT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TUzRXazFETnJLTmJPNHRWWXZ3U1BvYXlqak5pMEpoczBKN1pzMWdXQXpZV1NNejNmb1Z1TFJGUDNtaTBLcko5MVE0UlJ6R0HSAVRBVV95cUxOdUhVUV95eDV4d1VtLTRZcEMxQ0ZNa3VLTVFNblVZRUFETVoydXQ0OGVWZTRlVWZJRGRaUTdvbHE0UXlBbFVUYzR4cVNrRGxnN0t0UUQ?oc=5\" target=\"_blank\">旅遊拍出「人生照片」！　情侶感動到提前結婚 | 國際 | CTWANT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CTWANT</font>",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TUzRXazFETnJLTmJPNHRWWXZ3U1BvYXlqak5pMEpoczBKN1pzMWdXQXpZV1NNejNmb1Z1TFJGUDNtaTBLcko5MVE0UlJ6R0HSAVRBVV95cUxOdUhVUV95eDV4d1VtLTRZcEMxQ0ZNa3VLTVFNblVZRUFETVoydXQ0OGVWZTRlVWZJRGRaUTdvbHE0UXlBbFVUYzR4cVNrRGxnN0t0UUQ?oc=5",
-      "published": "2026-11-21T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "CTWANT"
-    },
-    {
-      "title": "中國重登全球最大出境旅遊市場 海外消費逼近2800億美元超越美國 - 商傳媒 - SUN MEDIA",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgNBVV95cUxOQlY5YXZ0ejhSbk9rNG5pMms0b3ZWZGdobGFMSFpoX05fNWZTT3c2ZkxKX3ZEYzloWjJWUHVqZF9Nc28tcHJ5bVNZYkt0VU1tQVJvZWNPclBCeG5MZWpHVWtQOW5yd1FkOTRLVG5GSkxqZVlJQ292N3VfeGp6N3BGSFVGNEs2WTNiVV9pLTBLd1F4VmxsSkg5ZjZjNVVnVk1LZFZuT1dteDJLZEx0cFozdDJWMTBGN3U4ajFEMmhSODRnSkhReklmQnVIbXdwVnNzdnRJTmVuU1ZSMXFpNkhIY0R1WXVJSV9ScWZoZHBvSlFJS0g3VU9QNmVvZVBtSkJuOVhCM1BsWEx1MWFuSEdLdmRVUl9zUEZzMUI3eEJOeGNnWWxHSXlTdGY4R3hfZWxHUTJQTFdVTWdxOXVGTnRRLTFDRmIwbjJSNFNHNWprMXhSckVTQjdCbkFjc0pkRWJkbkk0S185T25zNUJ1eDNQWHByN1JCak9ubVR0eFYwNzd0Mk54ajhwUHFCTFlLUEVGS0FMdHdHdDBldWllOElMTnphbnQ3aHJ4VXFrWUNR?oc=5\" target=\"_blank\">中國重登全球最大出境旅遊市場 海外消費逼近2800億美元超越美國</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">商傳媒 - SUN MEDIA</font>",
-      "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOQlY5YXZ0ejhSbk9rNG5pMms0b3ZWZGdobGFMSFpoX05fNWZTT3c2ZkxKX3ZEYzloWjJWUHVqZF9Nc28tcHJ5bVNZYkt0VU1tQVJvZWNPclBCeG5MZWpHVWtQOW5yd1FkOTRLVG5GSkxqZVlJQ292N3VfeGp6N3BGSFVGNEs2WTNiVV9pLTBLd1F4VmxsSkg5ZjZjNVVnVk1LZFZuT1dteDJLZEx0cFozdDJWMTBGN3U4ajFEMmhSODRnSkhReklmQnVIbXdwVnNzdnRJTmVuU1ZSMXFpNkhIY0R1WXVJSV9ScWZoZHBvSlFJS0g3VU9QNmVvZVBtSkJuOVhCM1BsWEx1MWFuSEdLdmRVUl9zUEZzMUI3eEJOeGNnWWxHSXlTdGY4R3hfZWxHUTJQTFdVTWdxOXVGTnRRLTFDRmIwbjJSNFNHNWprMXhSckVTQjdCbkFjc0pkRWJkbkk0S185T25zNUJ1eDNQWHByN1JCak9ubVR0eFYwNzd0Mk54ajhwUHFCTFlLUEVGS0FMdHdHdDBldWllOElMTnphbnQ3aHJ4VXFrWUNR?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "商傳媒 - SUN MEDIA"
-    },
-    {
-      "title": "中國開放出境旅遊市場 南韓旅行社獲准在當地直接招攬旅客 - 商傳媒",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwNBVV95cUxQbkpkZmkzdURzaDRsM1dQdloxRkpzb1M3cHpQdldpV0dpLUZfVEpER0t2RzlMOWl0c3ViVXhXT2d5LXZ3RDB1VEFXbm1SX1lkMXBYaE5zRzdENHBCTWFXU3IzeXd4cjVmYjU3T3prUzlHN3E2MXl0T1R6cFl0cENjTndtX3hLN0h1Q1hoMFVGS2hucHlYXzhZczctSTVTLU9MYnVTaHVvWlZ5Ty1UXzB3TmhyVVNQUDFXbHVocUtvNVV5NFUxRWFxRFRYeEV0RUF3czVGYXBOdVNZTmctQ18zZXJrZkhqYlpnVVVyMUxsWTJPanVSSFMtZjUwdmE4dzFKTnJqem9Cb3A2eXRCM1NrZ0Y5bkw1bkZTWHlwTVhTaEctNTFUakowR1lRSzduMU9rcGZvbUNNTDQyNUpTU0dGOUNxamxRTkJ5a2ZrNlNYcm01cE1MWVluR3llY3g3TTN2QVF2WkxiODFkR1NvblUwZEo5aERKZXJZTWlQWFNrb3NydE9zZ09WQmxrdVZiRElQTHJlZGNhNWFlQTA?oc=5\" target=\"_blank\">中國開放出境旅遊市場 南韓旅行社獲准在當地直接招攬旅客</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">商傳媒</font>",
-      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQbkpkZmkzdURzaDRsM1dQdloxRkpzb1M3cHpQdldpV0dpLUZfVEpER0t2RzlMOWl0c3ViVXhXT2d5LXZ3RDB1VEFXbm1SX1lkMXBYaE5zRzdENHBCTWFXU3IzeXd4cjVmYjU3T3prUzlHN3E2MXl0T1R6cFl0cENjTndtX3hLN0h1Q1hoMFVGS2hucHlYXzhZczctSTVTLU9MYnVTaHVvWlZ5Ty1UXzB3TmhyVVNQUDFXbHVocUtvNVV5NFUxRWFxRFRYeEV0RUF3czVGYXBOdVNZTmctQ18zZXJrZkhqYlpnVVVyMUxsWTJPanVSSFMtZjUwdmE4dzFKTnJqem9Cb3A2eXRCM1NrZ0Y5bkw1bkZTWHlwTVhTaEctNTFUakowR1lRSzduMU9rcGZvbUNNTDQyNUpTU0dGOUNxamxRTkJ5a2ZrNlNYcm01cE1MWVluR3llY3g3TTN2QVF2WkxiODFkR1NvblUwZEo5aERKZXJZTWlQWFNrb3NydE9zZ09WQmxrdVZiRElQTHJlZGNhNWFlQTA?oc=5",
-      "published": "2026-11-20T03:38:55+00:00",
-      "category": "財經",
-      "image": "",
-      "source": "商傳媒"
-    },
-    {
-      "title": "首來族看過來！第一站心動出發 美麗中華新手旅行城市清單 - 《旅奇傳媒》TR Omnimedia",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GX0ZhQ1U0b2JRNmcxZ1NhY1paakdDdzBtSFpWOURvZ2RuaEZldEpyc3N1aU1nenRKV19JNGcwRWZtZXBYM08zSTM1clZ3T1Bud2dhMjdVa1A?oc=5\" target=\"_blank\">首來族看過來！第一站心動出發 美麗中華新手旅行城市清單</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">《旅奇傳媒》TR Omnimedia</font>",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GX0ZhQ1U0b2JRNmcxZ1NhY1paakdDdzBtSFpWOURvZ2RuaEZldEpyc3N1aU1nenRKV19JNGcwRWZtZXBYM08zSTM1clZ3T1Bud2dhMjdVa1A?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "《旅奇傳媒》TR Omnimedia"
-    },
-    {
-      "title": "與國泰假期一起探索新疆冬日雪境 | 國泰 HK - Cathay Pacific",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNNWhKMUFNdy1vamMxbHI4Q1B1OF9UYkI0MTNrcXk2TVdQMWF6b1d0cDlqcnlQTDlyNGVkUFNIbm5oV0MwOVVRYThHdU9WN1Q5WDRCaDN3MHVGSzQ5ZDhPUmtJc1dZandWTDNJZTFoV0d6Y0lNQjEzWXdzR2ZYa1pkbTlnTWxqM2VWTlk3U3QxSG14eTJnOTFFUFQ2T3V0LVJERHFBaA?oc=5\" target=\"_blank\">與國泰假期一起探索新疆冬日雪境 | 國泰 HK</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cathay Pacific</font>",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNWhKMUFNdy1vamMxbHI4Q1B1OF9UYkI0MTNrcXk2TVdQMWF6b1d0cDlqcnlQTDlyNGVkUFNIbm5oV0MwOVVRYThHdU9WN1Q5WDRCaDN3MHVGSzQ5ZDhPUmtJc1dZandWTDNJZTFoV0d6Y0lNQjEzWXdzR2ZYa1pkbTlnTWxqM2VWTlk3U3QxSG14eTJnOTFFUFQ2T3V0LVJERHFBaA?oc=5",
-      "published": "2026-11-18T04:38:04+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "Cathay Pacific"
-    },
-    {
-      "title": "吳怡霈北京旅遊被嚇壞！百貨公司景象讓她超焦慮- 娛樂 - 中時新聞網",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1ILWhIRHJjZGR6bEJ4Nl9Wd3RVWmwzcC1HMFJNN2pZVUItLTU4UXR1V21mN2lEWGt0ZU1LTmpwN1VKQUhGMDlwc29GaEZINU5ZQU5od2EteUN4QWRLQ29RbUx2XzNHVFlwNkJPZllB?oc=5\" target=\"_blank\">吳怡霈北京旅遊被嚇壞！百貨公司景象讓她超焦慮- 娛樂</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ILWhIRHJjZGR6bEJ4Nl9Wd3RVWmwzcC1HMFJNN2pZVUItLTU4UXR1V21mN2lEWGt0ZU1LTmpwN1VKQUhGMDlwc29GaEZINU5ZQU5od2EteUN4QWRLQ29RbUx2XzNHVFlwNkJPZllB?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "中時新聞網"
-    },
-    {
-      "title": "南韓女星遊上海「機場突被公安帶走」！ 只問一句話險被警棍圍毆 - TVBS新聞",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE90REVTZHdiREJLUjlmS2h2NkdJOTctc1JOd3F6N1lMeXJ2WE1ITGp0Q2tIcDgzODNQeU52SVZKZng5akNBMGhWTF8zSW5GdDJvRFJ5NFhJX2NBcGlPUE1BNVY4RQ?oc=5\" target=\"_blank\">南韓女星遊上海「機場突被公安帶走」！ 只問一句話險被警棍圍毆</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TVBS新聞</font>",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90REVTZHdiREJLUjlmS2h2NkdJOTctc1JOd3F6N1lMeXJ2WE1ITGp0Q2tIcDgzODNQeU52SVZKZng5akNBMGhWTF8zSW5GdDJvRFJ5NFhJX2NBcGlPUE1BNVY4RQ?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "TVBS新聞"
-    },
-    {
-      "title": "日客嫌中國高鐵貴似新幹線 被提醒里數長1.7倍即改口：速度太快 - 香港01",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitANBVV95cUxPZENuMWotbmpkeklqWmt5bjZZOUFJZzZEcEpaaHVyQ28xOXlTeVA1NUpSNTRJMnZQdkU1dEZfd21VTkFrR3RoZnhJNXFOc013M3Z3UHBNbS1zSFJBWjhCTGUwa2hzSWxWVkFjVW9ZOEttTUZmem1hN1l5cDRXUkdZTEExMzdfcWc4bFF3WTl2RFpZNm5hOTE4Q0ROU3pEeU9nS3V0VHFKMUdfNFpNQm5QOVdqMGZtWUtjYW5NNDJCSUNkTmVZR1paOFRna2FtMEpiQzFNZk9sREZITW9SZnM1b1dtd3hKWnVBVUVtQWkwZXgxNlZJenhtYllXU1VBeEc5SmxUWnR0NkJNX09rOEtaeksxbERqMXo2QzFpSG5aWVVzc1FyZnVlMnNocVV5UmFuSExRcnptTDdaWVFKd21zbjRiSHIyVnI1VEw4d1ZRajZjZUZURHQ5bXhQYkFVZU02a21wcUktbXpmZE8wQjdSZTRaWTJxZTNmMmlwbjlRWXozc1hralFWTW04WURWeVV2U0tIdExlZDhYU1B0cncxRTBqSk1neWpUY2Naa3d0QS1zUGVv?oc=5\" target=\"_blank\">日客嫌中國高鐵貴似新幹線 被提醒里數長1.7倍即改口：速度太快</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港01</font>",
-      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxPZENuMWotbmpkeklqWmt5bjZZOUFJZzZEcEpaaHVyQ28xOXlTeVA1NUpSNTRJMnZQdkU1dEZfd21VTkFrR3RoZnhJNXFOc013M3Z3UHBNbS1zSFJBWjhCTGUwa2hzSWxWVkFjVW9ZOEttTUZmem1hN1l5cDRXUkdZTEExMzdfcWc4bFF3WTl2RFpZNm5hOTE4Q0ROU3pEeU9nS3V0VHFKMUdfNFpNQm5QOVdqMGZtWUtjYW5NNDJCSUNkTmVZR1paOFRna2FtMEpiQzFNZk9sREZITW9SZnM1b1dtd3hKWnVBVUVtQWkwZXgxNlZJenhtYllXU1VBeEc5SmxUWnR0NkJNX09rOEtaeksxbERqMXo2QzFpSG5aWVVzc1FyZnVlMnNocVV5UmFuSExRcnptTDdaWVFKd21zbjRiSHIyVnI1VEw4d1ZRajZjZUZURHQ5bXhQYkFVZU02a21wcUktbXpmZE8wQjdSZTRaWTJxZTNmMmlwbjlRWXozc1hralFWTW04WURWeVV2U0tIdExlZDhYU1B0cncxRTBqSk1neWpUY2Naa3d0QS1zUGVv?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "香港01"
-    },
-    {
-      "title": "日本客吐槽中國高鐵「收費過高」 親搭後改口：太快了，簡直不敢信 - 世界新聞網",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vdzFZaGFSWC1wWEZsOWRTanFDOFlnZlVXWV9Ha2JUZG1Hc3BDQ0pfanFraGJIb2JzSEllRW45Vkw0Y3hid3ZNOTRUOGQtYXc4X1p3enVudTdZLXN1RjBvSEx30gFnQVVfeXFMTnBvQVNVUkQ0REY3NndpREx4RmtibUtDS2huaENvQ3RKVkxrV2dsRmEwWmhjRzZSMHZhVVJyQUlPeFY5TmI0aFozbHhYY0JIQTZ0Z0JCQWZ1ZFR3RkFIX3JUX3FranlZaw?oc=5\" target=\"_blank\">日本客吐槽中國高鐵「收費過高」 親搭後改口：太快了，簡直不敢信</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">世界新聞網</font>",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vdzFZaGFSWC1wWEZsOWRTanFDOFlnZlVXWV9Ha2JUZG1Hc3BDQ0pfanFraGJIb2JzSEllRW45Vkw0Y3hid3ZNOTRUOGQtYXc4X1p3enVudTdZLXN1RjBvSEx30gFnQVVfeXFMTnBvQVNVUkQ0REY3NndpREx4RmtibUtDS2huaENvQ3RKVkxrV2dsRmEwWmhjRzZSMHZhVVJyQUlPeFY5TmI0aFozbHhYY0JIQTZ0Z0JCQWZ1ZFR3RkFIX3JUX3FranlZaw?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "世界新聞網"
-    },
-    {
-      "title": "里長赴中旅遊：台灣《反滲透法》為何「查辦多、定罪少」？ - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJc19xeFdLSE9WLW1EU1gtNDNhTlhNbjBzZ2tPcnE5T08wc1VnVFNDV25PVlVxd3RxY0VMeTg1Zy1DSWl0MGpad202bk42emtGNjJHV2JsbXQtMTBGWTJJaERsUlJia2vSAWxBVV95cUxPczRMYXJUcGNWTmVqZERKNmV2V25DV2FPajNmdFhrWmNQeFlSY01DVlZQQ0tZUWswS2duOU10UzNmMWcxVGpqbE9zN0QtbVZLdm5aVURTdWR3N1dNSWwzQ1dJeHJ0ekpKQklweDU?oc=5\" target=\"_blank\">里長赴中旅遊：台灣《反滲透法》為何「查辦多、定罪少」？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJc19xeFdLSE9WLW1EU1gtNDNhTlhNbjBzZ2tPcnE5T08wc1VnVFNDV25PVlVxd3RxY0VMeTg1Zy1DSWl0MGpad202bk42emtGNjJHV2JsbXQtMTBGWTJJaERsUlJia2vSAWxBVV95cUxPczRMYXJUcGNWTmVqZERKNmV2V25DV2FPajNmdFhrWmNQeFlSY01DVlZQQ0tZUWswS2duOU10UzNmMWcxVGpqbE9zN0QtbVZLdm5aVURTdWR3N1dNSWwzQ1dJeHJ0ekpKQklweDU?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "BBC"
-    },
-    {
-      "title": "台灣地方選舉倒數：「里長」赴中接受旅遊招待為何受到關注？ - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92dFk4RHQ4SHVsMVNHVTVsN0pfZ09aQVh4Q3h3czZabEpZdlFQMWVKNUFQT0V1MU5rT19YcjZib1dxSEtJOVItSGZ6UVFWbHRXUzFBNkFpdFVLVFk5S0xUMkQ3cGtVOTjSAWxBVV95cUxQWHRhNV9OYjBPaUZUZVhoaTJtY0g0X05mZG5xWlVIRmlLc3pjbGg1LWQwZmFURUZ5QUpOVnppX1JLbHh4OHNFcjVJV21JRm9ERmQycDVHejdGVmFSdFhrekRWTG9PWnJsd0pEd3E?oc=5\" target=\"_blank\">台灣地方選舉倒數：「里長」赴中接受旅遊招待為何受到關注？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92dFk4RHQ4SHVsMVNHVTVsN0pfZ09aQVh4Q3h3czZabEpZdlFQMWVKNUFQT0V1MU5rT19YcjZib1dxSEtJOVItSGZ6UVFWbHRXUzFBNkFpdFVLVFk5S0xUMkQ3cGtVOTjSAWxBVV95cUxQWHRhNV9OYjBPaUZUZVhoaTJtY0g0X05mZG5xWlVIRmlLc3pjbGg1LWQwZmFURUZ5QUpOVnppX1JLbHh4OHNFcjVJV21JRm9ERmQycDVHejdGVmFSdFhrekRWTG9PWnJsd0pEd3E?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "BBC"
-    },
-    {
-      "title": "中國成渝中線高鐵成都站主體結構完工 - www.hkcna.hk",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5aZllPYzhfMUZVa0ZUN0JzSmZ0VmdvcDNxZXFpdENncXB5SHVkRkdhVlpBR1hQY2dWeW9uQ250emVqQXFJWWNmdXBaOUwzRWlwLXFiTTZvT3hYQmIwMS1EcFhndlhrTy0yRkg2Z2NtUQ?oc=5\" target=\"_blank\">中國成渝中線高鐵成都站主體結構完工</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.hkcna.hk</font>",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aZllPYzhfMUZVa0ZUN0JzSmZ0VmdvcDNxZXFpdENncXB5SHVkRkdhVlpBR1hQY2dWeW9uQ250emVqQXFJWWNmdXBaOUwzRWlwLXFiTTZvT3hYQmIwMS1EcFhndlhrTy0yRkg2Z2NtUQ?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "category": "旅遊",
-      "image": "",
-      "source": "www.hkcna.hk"
     }
   ]
 }
